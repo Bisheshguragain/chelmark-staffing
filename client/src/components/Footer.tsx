@@ -10,7 +10,7 @@ export default function Footer() {
   return (
     <footer className="bg-[#0A1F44] text-white py-12 md:py-16">
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
           {/* Company Info */}
           <div>
             <div className="flex items-center gap-2 mb-4">
@@ -46,6 +46,15 @@ export default function Footer() {
               <li><a href="#fm" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark FM</a></li>
               <li><a href="#security" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Security</a></li>
               <li><a href="#hospitality" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Hospitality</a></li>
+            </ul>
+          </div>
+
+          {/* Legal */}
+          <div>
+            <h4 className="font-bold text-base mb-4">Legal</h4>
+            <ul className="space-y-2 text-sm">
+              <li><a href="/privacy" className="text-gray-300 hover:text-[#C1121F] transition-colors">Privacy Policy</a></li>
+              <li><a href="/terms" className="text-gray-300 hover:text-[#C1121F] transition-colors">Terms of Business</a></li>
             </ul>
           </div>
 

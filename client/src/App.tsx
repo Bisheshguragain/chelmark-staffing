@@ -11,6 +11,8 @@ import Sectors from "./pages/Sectors";
 import JobListings from "./pages/JobListings";
 import JobDetail from "./pages/JobDetail";
 import About from "./pages/About";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfBusiness from "./pages/TermsOfBusiness";
 
 /**
  * Chelmark Staffing Ltd - App Theme Configuration
@@ -27,7 +29,9 @@ function Router() {
       <Route path={"/about"} component={About} />
       <Route path={"/jobs"} component={JobListings} />
       <Route path={"/job/:id"} component={JobDetail} />
-      <Route path={"/contact"} component={Contact} />
+      <Route path={"contact"} component={Contact} />
+      <Route path={"privacy"} component={PrivacyPolicy} />
+      <Route path={"terms"} component={TermsOfBusiness} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
