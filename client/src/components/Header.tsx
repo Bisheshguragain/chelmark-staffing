@@ -1,0 +1,84 @@
+import { useState } from 'react';
+import { Menu, X } from 'lucide-react';
+
+/**
+ * Header Component - Chelmark Staffing Ltd
+ * Design: Corporate Minimalism with Strategic Boldness
+ * Navy background with white text, red accents on hover
+ */
+export default function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const navLinks = [
+    { label: 'Home', href: '/' },
+    { label: 'Sectors', href: '/sectors' },
+    { label: 'About', href: '/#about' },
+    { label: 'Contact', href: '/contact' },
+  ];
+
+  return (
+    <header className="fixed top-0 left-0 right-0 bg-[#0A1F44] text-white shadow-premium z-50">
+      <div className="container flex items-center justify-between py-4 md:py-5">
+        {/* Logo */}
+        <div className="flex items-center gap-3">
+          <div className="w-10 h-10 bg-white rounded-sm flex items-center justify-center font-bold text-[#0A1F44] text-lg relative overflow-hidden">
+            <span className="absolute w-full h-full flex items-center justify-center">C</span>
+            <span className="absolute right-0 top-0 w-2 h-full bg-[#C1121F]"></span>
+          </div>
+          <div className="hidden md:block">
+            <h1 className="text-lg font-bold leading-none">Chelmark</h1>
+            <p className="text-xs text-gray-300">Staffing Ltd</p>
+          </div>
+        </div>
+
+        {/* Desktop Navigation */}
+        <nav className="hidden md:flex items-center gap-8">
+          {navLinks.map((link) => (
+            <a
+              key={link.label}
+              href={link.href}
+              className="text-sm font-medium transition-colors duration-300 hover:text-[#C1121F]"
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+
+        {/* CTA Button */}
+        <a href="/contact" className="hidden md:block px-6 py-2 bg-[#C1121F] text-white font-semibold rounded-sm transition-all duration-300 hover:bg-white hover:text-[#C1121F] text-center">
+          Get Started
+        </a>
+
+        {/* Mobile Menu Toggle */}
+        <button
+          className="md:hidden p-2 hover:bg-white/10 rounded-sm transition-colors"
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          aria-label="Toggle menu"
+        >
+          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
+      </div>
+
+      {/* Mobile Navigation */}
+      {isMenuOpen && (
+        <nav className="md:hidden bg-[#0A1F44] border-t border-white/10 py-4">
+          <div className="container flex flex-col gap-4">
+            {navLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                className="text-sm font-medium py-2 transition-colors duration-300 hover:text-[#C1121F]"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {link.label}
+              </a>
+            ))}
+            <a href="/contact" className="w-full px-6 py-2 bg-[#C1121F] text-white font-semibold rounded-sm transition-all duration-300 hover:bg-white hover:text-[#C1121F] mt-2 block text-center">
+              Get Started
+            </a>
+          </div>
+        </nav>
+      )}
+    </header>
+  );
+}

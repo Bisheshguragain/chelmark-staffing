@@ -1,25 +1,273 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { ArrowRight, CheckCircle, Users, Zap, Shield } from 'lucide-react';
 
 /**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Best Practices, Design Guide and Common Pitfalls
+ * Home Page - Chelmark Staffing Ltd
+ * Design: Corporate Minimalism with Strategic Boldness
+ * Hero section with asymmetric layout, sector cards, features, and CTA
  */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
+  const sectors = [
+    {
+      id: 'care',
+      name: 'Chelmark Care',
+      description: 'Healthcare and elderly care staffing solutions with compassionate, qualified professionals.',
+      image: '/sector-care.jpg',
+      color: 'from-blue-50 to-white',
+      roles: ['Care Workers', 'Nurses', 'Support Staff'],
+    },
+    {
+      id: 'education',
+      name: 'Chelmark Education',
+      description: 'Educational staffing expertise across schools and learning institutions nationwide.',
+      image: '/sector-education.jpg',
+      color: 'from-green-50 to-white',
+      roles: ['Teachers', 'Support Staff', 'Administrators'],
+    },
+    {
+      id: 'fm',
+      name: 'Chelmark FM',
+      description: 'Facilities Management professionals for corporate and commercial environments.',
+      image: '/sector-security.jpg',
+      color: 'from-amber-50 to-white',
+      roles: ['Facilities Managers', 'Cleaners', 'Maintenance'],
+    },
+    {
+      id: 'security',
+      name: 'Chelmark Security',
+      description: 'Professional security personnel for corporate, retail, and event security needs.',
+      image: '/sector-security.jpg',
+      color: 'from-slate-50 to-white',
+      roles: ['Security Guards', 'Supervisors', 'Event Security'],
+    },
+    {
+      id: 'hospitality',
+      name: 'Chelmark Hospitality',
+      description: 'Hospitality and service professionals for hotels, restaurants, and events.',
+      image: '/sector-hospitality.jpg',
+      color: 'from-orange-50 to-white',
+      roles: ['Chefs', 'Waitstaff', 'Hotel Staff'],
+    },
+  ];
+
+  const features = [
+    {
+      icon: Zap,
+      title: 'Rapid Delivery',
+      description: 'Fast-track placements with our streamlined recruitment process. Get qualified staff when you need them.',
+    },
+    {
+      icon: Shield,
+      title: 'Compliance First',
+      description: 'Rigorous vetting and compliance checks ensure institutional trust and regulatory adherence.',
+    },
+    {
+      icon: Users,
+      title: 'Multi-Sector Expertise',
+      description: 'Specialized knowledge across five key sectors with deep industry understanding.',
+    },
+  ];
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
-      </main>
+    <div className="min-h-screen bg-white">
+      <Header />
+
+      {/* Hero Section */}
+      <section id="home" className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white relative overflow-hidden">
+        {/* Decorative accent */}
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#C1121F] opacity-5 rounded-full -mr-48 -mt-48"></div>
+        
+        <div className="container relative z-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            {/* Left: Text Content */}
+            <div className="space-y-6">
+              <div className="space-y-2">
+                <div className="inline-block px-4 py-2 bg-[#C1121F] rounded-sm text-sm font-semibold">
+                  UK's Premier Recruitment Agency
+                </div>
+                <h1 className="text-5xl md:text-6xl font-bold leading-tight">
+                  Reliable Staffing.<br />
+                  <span className="text-[#C1121F]">Rapid Delivery.</span>
+                </h1>
+              </div>
+              
+              <p className="text-lg text-gray-300 max-w-lg">
+                Chelmark Staffing Ltd specializes in five key sectors—Care, Education, Facilities Management, Security, and Hospitality—delivering qualified professionals across the UK with institutional trust and operational speed.
+              </p>
+
+              <div className="flex flex-col sm:flex-row gap-4 pt-4">
+                <a href="/sectors" className="btn-secondary flex items-center justify-center gap-2">
+                  Explore Sectors <ArrowRight size={18} />
+                </a>
+                <a href="/contact" className="btn-outline text-white border-white hover:bg-white hover:text-[#0A1F44] flex items-center justify-center">
+                  Contact Us
+                </a>
+              </div>
+
+              <div className="pt-6 border-t border-white/20 flex gap-8">
+                <div>
+                  <p className="text-3xl font-bold text-[#C1121F]">5</p>
+                  <p className="text-sm text-gray-400">Specialized Sectors</p>
+                </div>
+                <div>
+                  <p className="text-3xl font-bold text-[#C1121F]">UK</p>
+                  <p className="text-sm text-gray-400">Nationwide Coverage</p>
+                </div>
+              </div>
+            </div>
+
+            {/* Right: Hero Image */}
+            <div className="relative hidden md:block">
+              <div className="relative z-10 rounded-sm overflow-hidden shadow-premium">
+                <img
+                  src="/hero-main.jpg"
+                  alt="Chelmark Staffing Team"
+                  className="w-full h-96 object-cover"
+                />
+              </div>
+              {/* Accent bar */}
+              <div className="absolute -left-4 top-1/2 w-1 h-48 bg-[#C1121F] rounded-full blur-sm"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Features Section */}
+      <section className="py-16 md:py-24 bg-[#F2F3F5]">
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0A1F44] mb-4">
+              Why Choose Chelmark
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              We combine Saturn's stability with Mars's speed—institutional trust paired with rapid execution.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {features.map((feature, index) => {
+              const Icon = feature.icon;
+              return (
+                <div
+                  key={index}
+                  className="bg-white p-8 rounded-sm shadow-premium hover:shadow-lg transition-shadow duration-300 relative overflow-hidden group"
+                >
+                  <div className="absolute top-0 left-0 w-1 h-full bg-[#C1121F] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+                  
+                  <div className="mb-4 inline-block p-3 bg-[#0A1F44] rounded-sm">
+                    <Icon size={24} className="text-[#C1121F]" />
+                  </div>
+                  
+                  <h3 className="text-xl font-bold text-[#0A1F44] mb-3">
+                    {feature.title}
+                  </h3>
+                  
+                  <p className="text-gray-600">
+                    {feature.description}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Sectors Section */}
+      <section id="sectors" className="py-16 md:py-24 bg-white">
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0A1F44] mb-4">
+              Our Specialized Sectors
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Deep expertise across five key industries, each with dedicated teams and sector-specific knowledge.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {sectors.map((sector) => (
+              <div
+                key={sector.id}
+                className="sector-card group cursor-pointer"
+              >
+                {/* Image */}
+                <div className="relative h-48 overflow-hidden bg-gray-200">
+                  <img
+                    src={sector.image}
+                    alt={sector.name}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                </div>
+
+                {/* Content */}
+                <div className="p-6 relative">
+                  <div className="absolute top-0 left-0 w-1 h-full bg-[#C1121F]"></div>
+                  
+                  <div className="inline-block px-3 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm mb-3">
+                    {sector.name.split(' ')[1]}
+                  </div>
+
+                  <h3 className="text-xl font-bold text-[#0A1F44] mb-2">
+                    {sector.name}
+                  </h3>
+
+                  <p className="text-gray-600 text-sm mb-4">
+                    {sector.description}
+                  </p>
+
+                  <div className="space-y-2 mb-4">
+                    {sector.roles.map((role, idx) => (
+                      <div key={idx} className="flex items-center gap-2 text-sm text-gray-700">
+                        <CheckCircle size={16} className="text-[#C1121F] flex-shrink-0" />
+                        {role}
+                      </div>
+                    ))}
+                  </div>
+
+                  <button className="w-full py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm transition-all duration-300 hover:bg-[#0A1F44] hover:text-white flex items-center justify-center gap-2">
+                    Learn More <ArrowRight size={16} />
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section id="contact" className="py-16 md:py-24 bg-[#0A1F44] text-white relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#C1121F] opacity-5 rounded-full -mr-48 -mt-48"></div>
+        
+        <div className="container relative z-10 text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            Ready to Find Your Next Team Member?
+          </h2>
+          
+          <p className="text-lg text-gray-300 max-w-2xl mx-auto mb-8">
+            Contact Chelmark Staffing Ltd today. We're committed to rapid delivery and institutional compliance.
+          </p>
+
+              <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+            <a href="/contact" className="btn-secondary">
+              Get in Touch
+            </a>
+            <a
+              href="tel:01212690130"
+              className="btn-outline text-white border-white hover:bg-white hover:text-[#0A1F44]"
+            >
+              Call: 0121 269 0130
+            </a>
+          </div>
+
+          <p className="text-gray-400 text-sm">
+            Email: <a href="mailto:info@chelmark.co.uk" className="text-[#C1121F] hover:underline">info@chelmark.co.uk</a>
+          </p>
+        </div>
+      </section>
+
+      <Footer />
     </div>
   );
 }
