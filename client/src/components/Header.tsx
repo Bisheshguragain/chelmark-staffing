@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Phone, Mail, MapPin } from 'lucide-react';
 
 /**
  * Header Component - Chelmark Staffing Ltd
  * Design: Corporate Minimalism with Strategic Boldness
- * Navy background with white text, red accents on hover
+ * Two-tier header: top info bar with contact details, bottom with logo and navigation
  */
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -12,12 +12,34 @@ export default function Header() {
   const navLinks = [
     { label: 'Home', href: '/' },
     { label: 'Sectors', href: '/sectors' },
+    { label: 'About', href: '/about' },
     { label: 'Jobs', href: '/jobs' },
     { label: 'Contact', href: '/contact' },
   ];
 
   return (
     <header className="fixed top-0 left-0 right-0 bg-[#0A1F44] text-white shadow-premium z-50">
+      {/* Top Info Bar */}
+      <div className="bg-[#0A1F44] border-b border-white/10 hidden md:block">
+        <div className="container flex items-center justify-between py-3 text-sm">
+          <div className="flex items-center gap-8">
+            <a href="tel:01212690130" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors">
+              <Phone size={16} className="text-[#C1121F]" />
+              <span className="font-semibold">0121 269 0130</span>
+            </a>
+            <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors">
+              <Mail size={16} className="text-[#C1121F]" />
+              <span className="font-semibold">info@chelmark.co.uk</span>
+            </a>
+          </div>
+          <div className="flex items-center gap-2 text-gray-200">
+            <MapPin size={16} className="text-[#C1121F]" />
+            <span className="font-semibold">Suite 20, Neals Corner, 2 Bath Road, Hounslow, TW3 3HJ</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Main Header */}
       <div className="container flex items-center justify-between py-4 md:py-5">
         {/* Logo */}
         <div className="flex items-center gap-3">
@@ -26,7 +48,7 @@ export default function Header() {
             <span className="absolute right-0 top-0 w-2 h-full bg-[#C1121F]"></span>
           </div>
           <div className="hidden md:block">
-            <h1 className="text-lg font-bold leading-none">Chelmark</h1>
+            <h1 className="text-xl font-bold leading-none">Chelmark</h1>
             <p className="text-xs text-gray-300">Staffing Ltd</p>
           </div>
         </div>
@@ -63,6 +85,23 @@ export default function Header() {
       {isMenuOpen && (
         <nav className="md:hidden bg-[#0A1F44] border-t border-white/10 py-4">
           <div className="container flex flex-col gap-4">
+            {/* Mobile Contact Info */}
+            <div className="border-b border-white/10 pb-4 mb-2">
+              <a href="tel:01212690130" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors mb-2">
+                <Phone size={16} className="text-[#C1121F]" />
+                <span className="text-sm font-semibold">0121 269 0130</span>
+              </a>
+              <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors mb-2">
+                <Mail size={16} className="text-[#C1121F]" />
+                <span className="text-sm font-semibold">info@chelmark.co.uk</span>
+              </a>
+              <div className="flex items-start gap-2 text-gray-200 mt-2">
+                <MapPin size={16} className="text-[#C1121F] flex-shrink-0 mt-0.5" />
+                <span className="text-xs font-semibold">Suite 20, Neals Corner, 2 Bath Road, Hounslow, TW3 3HJ</span>
+              </div>
+            </div>
+
+            {/* Navigation Links */}
             {navLinks.map((link) => (
               <a
                 key={link.label}

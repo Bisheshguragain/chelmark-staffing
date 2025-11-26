@@ -9,6 +9,7 @@ import Contact from "./pages/Contact";
 import Sectors from "./pages/Sectors";
 import JobListings from "./pages/JobListings";
 import JobDetail from "./pages/JobDetail";
+import About from "./pages/About";
 
 
 function Router() {
@@ -16,6 +17,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/sectors" component={Sectors} />
+      <Route path="/about" component={About} />
       <Route path="/jobs" component={JobListings} />
       <Route path="/job/:id" component={JobDetail} />
       <Route path="/contact" component={Contact} />

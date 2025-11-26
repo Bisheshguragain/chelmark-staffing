@@ -236,6 +236,94 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Testimonials Section */}
+      <section className="py-16 md:py-24 bg-[#F2F3F5]">
+        <div className="container">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#0A1F44] mb-4">
+              Trusted by Leading Organizations
+            </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Hear from employers across our specialized sectors
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="bg-white p-8 rounded-sm border-l-4 border-[#C1121F] shadow-premium">
+              <div className="flex gap-1 mb-6">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-[#C1121F] text-lg">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 text-lg mb-8 italic leading-relaxed">
+                "Chelmark Care transformed our staffing challenges. Within weeks, we had a reliable team of qualified nurses and care workers. Their vetting process is thorough and their support is exceptional."
+              </p>
+              <div className="border-t border-gray-300 pt-6">
+                <p className="font-bold text-[#0A1F44]">Margaret Thompson</p>
+                <p className="text-sm text-gray-600">Operations Director, Riverside Care Home</p>
+                <div className="mt-3 inline-block px-3 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm">
+                  Care
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-sm border-l-4 border-[#C1121F] shadow-premium">
+              <div className="flex gap-1 mb-6">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-[#C1121F] text-lg">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 text-lg mb-8 italic leading-relaxed">
+                "As a growing education trust, we needed flexible staffing solutions. Chelmark Education provided qualified teachers and teaching assistants on short notice. Their professionalism is outstanding."
+              </p>
+              <div className="border-t border-gray-300 pt-6">
+                <p className="font-bold text-[#0A1F44]">David Chen</p>
+                <p className="text-sm text-gray-600">Head of HR, Westfield Education Trust</p>
+                <div className="mt-3 inline-block px-3 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm">
+                  Education
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-sm border-l-4 border-[#C1121F] shadow-premium">
+              <div className="flex gap-1 mb-6">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-[#C1121F] text-lg">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 text-lg mb-8 italic leading-relaxed">
+                "Chelmark FM manages our facilities staffing with precision. From cleaners to facility managers, every placement has been professional and reliable. They truly understand our sector."
+              </p>
+              <div className="border-t border-gray-300 pt-6">
+                <p className="font-bold text-[#0A1F44]">Sarah Mitchell</p>
+                <p className="text-sm text-gray-600">Facilities Manager, Central London Corporate Hub</p>
+                <div className="mt-3 inline-block px-3 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm">
+                  Facilities Management
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-sm border-l-4 border-[#C1121F] shadow-premium">
+              <div className="flex gap-1 mb-6">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-[#C1121F] text-lg">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 text-lg mb-8 italic leading-relaxed">
+                "Security staffing is critical for us. Chelmark Security provides vetted, professional guards with exceptional reliability. Their 24/7 support has been invaluable to our operations."
+              </p>
+              <div className="border-t border-gray-300 pt-6">
+                <p className="font-bold text-[#0A1F44]">James Patterson</p>
+                <p className="text-sm text-gray-600">Security Director, Premier Events London</p>
+                <div className="mt-3 inline-block px-3 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm">
+                  Security
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section id="contact" className="py-16 md:py-24 bg-[#0A1F44] text-white relative overflow-hidden">
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#C1121F] opacity-5 rounded-full -mr-48 -mt-48"></div>
