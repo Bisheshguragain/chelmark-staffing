@@ -23,25 +23,19 @@ export default function Header() {
       <div className="bg-[#0A1F44] border-b border-white/10">
         <div className="container">
           {/* Desktop Layout - Full width info bar */}
-          <div className="hidden sm:flex items-center justify-between py-3 text-xs sm:text-sm gap-4 flex-wrap">
-            <div className="flex items-center gap-4 sm:gap-8 flex-wrap">
-              <a href="tel:01212690130" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors whitespace-nowrap">
-                <Phone size={16} className="text-[#C1121F] flex-shrink-0" />
-                <span className="font-semibold">0121 269 0130</span>
-              </a>
-              <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors whitespace-nowrap">
-                <Mail size={16} className="text-[#C1121F] flex-shrink-0" />
-                <span className="font-semibold">info@chelmark.co.uk</span>
-              </a>
-            </div>
-            <div className="flex items-center gap-2 text-gray-200 w-full sm:w-auto">
-              <MapPin size={16} className="text-[#C1121F] flex-shrink-0" />
-              <span className="font-semibold text-xs sm:text-sm">Suite 20, Neals Corner, 2 Bath Road, Hounslow, TW3 3HJ</span>
-            </div>
+          <div className="hidden sm:flex items-center justify-start py-3 text-xs sm:text-sm gap-8 flex-wrap">
+            <a href="tel:01212690130" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors whitespace-nowrap">
+              <Phone size={16} className="text-[#C1121F] flex-shrink-0" />
+              <span className="font-semibold">0121 269 0130</span>
+            </a>
+            <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors whitespace-nowrap">
+              <Mail size={16} className="text-[#C1121F] flex-shrink-0" />
+              <span className="font-semibold">info@chelmark.co.uk</span>
+            </a>
           </div>
 
           {/* Mobile Layout - Compact info bar */}
-          <div className="sm:hidden py-2 flex items-center justify-between gap-2 flex-wrap">
+          <div className="sm:hidden py-2 flex items-center justify-start gap-4 flex-wrap">
             <a href="tel:01212690130" className="flex items-center gap-1 text-gray-200 hover:text-[#C1121F] transition-colors text-xs">
               <Phone size={14} className="text-[#C1121F]" />
               <span className="font-semibold">0121 269 0130</span>
@@ -50,10 +44,6 @@ export default function Header() {
               <Mail size={14} className="text-[#C1121F]" />
               <span className="font-semibold">info@chelmark.co.uk</span>
             </a>
-            <div className="flex items-center gap-1 text-gray-200 text-xs w-full">
-              <MapPin size={14} className="text-[#C1121F] flex-shrink-0" />
-              <span className="font-semibold text-xs truncate">Suite 20, Hounslow, TW3 3HJ</span>
-            </div>
           </div>
         </div>
       </div>
@@ -66,9 +56,8 @@ export default function Header() {
             <span className="absolute w-full h-full flex items-center justify-center">C</span>
             <span className="absolute right-0 top-0 w-2 h-full bg-[#C1121F]"></span>
           </div>
-          <div className="hidden sm:block">
-            <h1 className="text-lg sm:text-xl font-bold leading-none">Chelmark</h1>
-            <p className="text-xs text-gray-300">Staffing Ltd</p>
+          <div className="hidden md:block">
+            <h1 className="text-lg sm:text-xl font-bold leading-none">Chelmark Staffing</h1>
           </div>
           <div className="sm:hidden">
             <h1 className="text-base font-bold leading-none">Chelmark</h1>
