@@ -1,6 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { MapPin, Briefcase, Clock, DollarSign, CheckCircle, ArrowLeft, Share2, Loader2 } from 'lucide-react';
+import { MapPin, Briefcase, Clock, CheckCircle, ArrowLeft, Share2, Loader2 } from 'lucide-react';
 import { useState } from 'react';
 import { useLocation } from 'wouter';
 import { parseCVData } from '@/lib/cvExtractor';
@@ -21,7 +21,6 @@ interface Job {
   sectorLabel: string;
   location: string;
   type: 'Full-time' | 'Part-time' | 'Temporary' | 'Contract';
-  salary: string;
   description: string;
   fullDescription: string;
   requirements: string[];
@@ -38,7 +37,6 @@ const jobListings: Record<string, Job> = {
     sectorLabel: 'Chelmark Care',
     location: 'Birmingham, West Midlands',
     type: 'Full-time',
-    salary: '£22,000 - £25,000 per annum',
     description: 'We are seeking compassionate and dedicated Care Workers for a well-established residential care home. You will provide direct care and support to elderly residents, ensuring their dignity and independence.',
     fullDescription: `We are seeking compassionate and dedicated Care Workers for a well-established residential care home in Birmingham. This is an excellent opportunity to join a supportive team and make a meaningful difference in the lives of elderly residents.
 
@@ -84,7 +82,6 @@ This role offers the chance to develop your skills in a professional setting wit
     sectorLabel: 'Chelmark Care',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£28,000 - £35,000 per annum',
     description: 'Join our team as a Registered Nurse in a busy NHS hospital. Provide high-quality patient care, work collaboratively with healthcare teams, and make a real difference in patients\' lives.',
     fullDescription: `We are recruiting Registered Nurses for a busy NHS hospital in London. This is an exciting opportunity to work in a dynamic healthcare environment where you'll deliver high-quality patient care and contribute to positive patient outcomes.
 
@@ -130,7 +127,6 @@ This role offers exposure to diverse clinical experiences, ongoing professional 
     sectorLabel: 'Chelmark Education',
     location: 'Manchester, Greater Manchester',
     type: 'Full-time',
-    salary: '£26,000 - £32,000 per annum',
     description: 'Inspire young minds as a Primary School Teacher. Lead engaging lessons, support student development, and create a positive learning environment.',
     fullDescription: `We are seeking an enthusiastic Primary School Teacher for a well-regarded primary school in Manchester. This is an excellent opportunity to make a real impact on children's education and development.
 
@@ -176,7 +172,6 @@ This role is ideal for a passionate educator looking to advance their career in 
     sectorLabel: 'Chelmark Education',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£18,000 - £21,000 per annum',
     description: 'Support student learning and development as a Teaching Assistant. Work with teachers to create inclusive, engaging classroom experiences.',
     fullDescription: `We are recruiting Teaching Assistants for a progressive secondary school in London. This is a rewarding opportunity to support student learning and make a positive difference in young people's lives.
 
@@ -222,7 +217,6 @@ This position is ideal for someone passionate about education and committed to s
     sectorLabel: 'Chelmark FM',
     location: 'Birmingham, West Midlands',
     type: 'Full-time',
-    salary: '£30,000 - £38,000 per annum',
     description: 'Manage facilities operations for a large corporate building. Oversee maintenance, health and safety, and vendor management.',
     fullDescription: `We are seeking an experienced Facilities Manager for a large corporate office in Birmingham. This is an excellent opportunity to lead facilities operations and ensure a safe, efficient working environment.
 
@@ -268,7 +262,6 @@ This role is ideal for a proactive professional with strong leadership and organ
     sectorLabel: 'Chelmark FM',
     location: 'London, Greater London',
     type: 'Part-time',
-    salary: '£11.50 - £13.50 per hour',
     description: 'Maintain cleanliness and hygiene standards in commercial buildings. Work as part of a professional cleaning team.',
     fullDescription: `We are recruiting Commercial Cleaners for various office buildings across London. This is a flexible opportunity to work with a professional cleaning team and maintain high standards of cleanliness.
 
@@ -314,7 +307,6 @@ This role is ideal for reliable, detail-oriented individuals seeking flexible wo
     sectorLabel: 'Chelmark Security',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£24,000 - £28,000 per annum',
     description: 'Provide professional security services for a prestigious corporate building. Monitor access, conduct patrols, respond to incidents, and maintain a safe environment.',
     fullDescription: `We are recruiting Security Guards for a prestigious corporate building in London. This is an excellent opportunity to work in a professional security role where you'll make a real difference in maintaining safety and security.
 
@@ -360,7 +352,6 @@ This role requires professionalism, vigilance, and excellent communication skill
     sectorLabel: 'Chelmark Security',
     location: 'Various UK Locations',
     type: 'Temporary',
-    salary: '£12.50 - £15.00 per hour',
     description: 'Join our team for high-profile events and conferences. Provide security, manage crowds, and ensure attendee safety at major venues.',
     fullDescription: `We are recruiting Event Security Staff for high-profile events and conferences across the UK. This is a dynamic role perfect for those seeking flexible, varied work in the security industry.
 
@@ -406,7 +397,6 @@ This temporary role offers flexibility and the opportunity to work at prestigiou
     sectorLabel: 'Chelmark Hospitality',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£28,000 - £36,000 per annum',
     description: 'Lead our kitchen team in a prestigious fine dining establishment. Create exceptional dishes, manage food costs, and maintain the highest culinary standards.',
     fullDescription: `We are seeking an experienced Chef for a prestigious fine dining restaurant in London. This is an exciting opportunity to lead a kitchen team and showcase your culinary expertise in a world-class establishment.
 
@@ -452,7 +442,6 @@ This role is ideal for a passionate, creative chef looking to advance their care
     sectorLabel: 'Chelmark Hospitality',
     location: 'Edinburgh, Scotland',
     type: 'Full-time',
-    salary: '£19,000 - £22,000 per annum',
     description: 'Maintain high standards of cleanliness and guest comfort in a luxury hotel. Ensure guest rooms and common areas are immaculate.',
     fullDescription: `We are recruiting Hotel Housekeepers for a luxury hotel in Edinburgh. This is an excellent opportunity to work in a professional hospitality environment where attention to detail and guest service are paramount.
 
@@ -650,10 +639,6 @@ export default function JobDetail() {
                 <div className="flex items-center gap-2">
                   <MapPin size={18} className="text-[#C1121F]" />
                   {job.location}
-                </div>
-                <div className="flex items-center gap-2">
-                  <DollarSign size={18} className="text-[#C1121F]" />
-                  {job.salary}
                 </div>
                 <div className="flex items-center gap-2">
                   <Clock size={18} className="text-[#C1121F]" />
@@ -954,7 +939,6 @@ export default function JobDetail() {
                   <p className="text-sm text-gray-600 mb-3">{similarJob.description}</p>
                   <div className="flex items-center justify-between text-sm">
                     <span className="text-gray-500">{similarJob.location}</span>
-                    <span className="text-[#C1121F] font-semibold">{similarJob.salary}</span>
                   </div>
                 </a>
               ))}

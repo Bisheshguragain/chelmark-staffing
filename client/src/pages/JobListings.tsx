@@ -16,7 +16,6 @@ interface Job {
   sectorLabel: string;
   location: string;
   type: 'Full-time' | 'Part-time' | 'Temporary' | 'Contract';
-  salary: string;
   description: string;
   requirements: string[];
   benefits: string[];
@@ -31,7 +30,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Care',
     location: 'Birmingham, West Midlands',
     type: 'Full-time',
-    salary: '£22,000 - £25,000 per annum',
     description: 'We are seeking compassionate and dedicated Care Workers for a well-established residential care home. You will provide direct care and support to elderly residents, ensuring their dignity and independence.',
     requirements: [
       'Level 2 or 3 Health and Social Care qualification',
@@ -50,7 +48,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Care',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£28,000 - £35,000 per annum',
     description: 'Join our team as a Registered Nurse in a busy NHS hospital. Provide high-quality patient care, work collaboratively with healthcare teams, and make a real difference in patients\' lives.',
     requirements: [
       'NMC registration',
@@ -69,7 +66,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Education',
     location: 'Manchester, Greater Manchester',
     type: 'Full-time',
-    salary: '£26,000 - £32,000 per annum',
     description: 'Seeking an enthusiastic Primary School Teacher to deliver engaging lessons across Key Stage 1 or 2. Create a positive learning environment and inspire young minds.',
     requirements: [
       'Qualified Teacher Status (QTS)',
@@ -88,7 +84,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Education',
     location: 'Leeds, West Yorkshire',
     type: 'Full-time',
-    salary: '£18,000 - £21,000 per annum',
     description: 'Support secondary school students in their learning journey. Work with teachers to deliver lessons, provide one-on-one support, and help create an inclusive classroom environment.',
     requirements: [
       'Level 2 or 3 qualification',
@@ -107,7 +102,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark FM',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£32,000 - £40,000 per annum',
     description: 'Manage all aspects of facilities operations for a large corporate office. Oversee maintenance, cleaning, security, and vendor management to ensure a safe and efficient workplace.',
     requirements: [
       'Facilities Management qualification or equivalent experience',
@@ -126,7 +120,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark FM',
     location: 'Bristol, South West',
     type: 'Part-time',
-    salary: '£11.50 - £13.00 per hour',
     description: 'Join our cleaning team for a commercial office building. Maintain high standards of cleanliness in office spaces, restrooms, and common areas.',
     requirements: [
       'Experience in commercial cleaning',
@@ -145,7 +138,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Security',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£24,000 - £28,000 per annum',
     description: 'Provide professional security services for a prestigious corporate building. Monitor access, conduct patrols, respond to incidents, and maintain a safe environment.',
     requirements: [
       'SIA Door Supervisor or Security Guard license',
@@ -164,7 +156,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Security',
     location: 'Various UK Locations',
     type: 'Temporary',
-    salary: '£12.50 - £15.00 per hour',
     description: 'Join our team for high-profile events and conferences. Provide security, manage crowds, and ensure attendee safety at major venues.',
     requirements: [
       'SIA license (preferred)',
@@ -183,7 +174,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Hospitality',
     location: 'London, Greater London',
     type: 'Full-time',
-    salary: '£28,000 - £36,000 per annum',
     description: 'Lead our kitchen team in a prestigious fine dining establishment. Create exceptional dishes, manage food costs, and maintain the highest culinary standards.',
     requirements: [
       'Culinary qualification or equivalent experience',
@@ -202,7 +192,6 @@ const jobListings: Job[] = [
     sectorLabel: 'Chelmark Hospitality',
     location: 'Edinburgh, Scotland',
     type: 'Full-time',
-    salary: '£19,000 - £22,000 per annum',
     description: 'Maintain the highest standards of cleanliness and comfort in a luxury hotel. Prepare rooms, handle guest requests, and contribute to exceptional guest experiences.',
     requirements: [
       'Experience in hotel housekeeping',
@@ -465,10 +454,6 @@ export default function JobListings() {
                             <div className="flex items-center gap-2">
                               <MapPin size={16} className="text-[#C1121F]" />
                               {job.location}
-                            </div>
-                            <div className="flex items-center gap-2">
-                              <Briefcase size={16} className="text-[#C1121F]" />
-                              {job.salary}
                             </div>
                             <div className="flex items-center gap-2">
                               <Clock size={16} className="text-[#C1121F]" />
