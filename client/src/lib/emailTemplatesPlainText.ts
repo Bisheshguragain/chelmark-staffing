@@ -39,10 +39,11 @@ Office: Suite 20, Neals Corner, 2 Bath Road, Hounslow, TW3 3HJ
 Serving the UK with professional staffing solutions
   `,
 
-/**
+  /**
    * Job Application Notification Email - Sent to Recruitment Team
+   * Now includes all form fields: experience, cover letter, and CV filename
    */
-  jobApplicationNotificationWithDrive: (candidateName: string, candidateEmail: string, phone: string, jobTitle: string, sector: string, experience: string, cvLink?: string) => `
+  jobApplicationNotificationWithDrive: (candidateName: string, candidateEmail: string, phone: string, jobTitle: string, sector: string, experience: string, coverLetter?: string, cvFileName?: string, cvLink?: string) => `
 CHELMARK STAFFING - RECRUITMENT TEAM NOTIFICATION
 ==================================================
 
@@ -62,12 +63,17 @@ Job Title: ${jobTitle}
 Sector: ${sector}
 Applied Date: ${new Date().toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}
 
-CANDIDATE EXPERIENCE
-====================
+RELEVANT EXPERIENCE
+===================
 ${experience || 'No experience details provided'}
+
+COVER LETTER
+============
+${coverLetter && coverLetter.trim() ? coverLetter : '(No cover letter provided)'}
 
 CV DOCUMENT
 ===========
+Filename: ${cvFileName || 'Unknown'}
 ${cvLink ? `Google Drive Link: ${cvLink}` : 'CV file uploaded to Google Drive'}
 
 NEXT STEPS

@@ -618,7 +618,8 @@ export default function JobDetail() {
         job.sectorLabel,
         formData.experience,
         cvFile,
-        googleDriveLink
+        googleDriveLink,
+        formData.coverLetter
       );
 
       setSubmitted(true);

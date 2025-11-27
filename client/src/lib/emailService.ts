@@ -120,6 +120,7 @@ async function sendJobApplicationWithCV(
   jobTitle: string,
   sector: string,
   experience: string,
+  coverLetter: string,
   cvFile: File,
   googleDriveLink?: string
 ) {
@@ -127,14 +128,18 @@ async function sendJobApplicationWithCV(
     // Convert file to base64
     const fileBase64 = await fileToBase64(cvFile);
 
-    // Build message with Google Drive link if available
-    let message = `New Job Application\n\nCandidate Name: ${candidateName}\nEmail: ${candidateEmail}\nPhone: ${phone}\nJob Title: ${jobTitle}\nSector: ${sector}\n\nExperience:\n${experience}\n\nCV File: ${cvFile.name}`;
-
-    if (googleDriveLink) {
-      message += `\n\nGoogle Drive Link:\n${googleDriveLink}`;
-    }
-
-    message += `\n\nPlease review the CV and contact the candidate if interested.`;
+    // Use the updated template with all form fields
+    const teamTextMessage = plainTextEmailTemplates.jobApplicationNotificationWithDrive(
+      candidateName,
+      candidateEmail,
+      phone,
+      jobTitle,
+      sector,
+      experience,
+      coverLetter,
+      cvFile.name,
+      googleDriveLink
+    );
 
     const response = await emailjs.send(
       EMAILJS_SERVICE_ID,
@@ -144,7 +149,7 @@ async function sendJobApplicationWithCV(
         to_name: 'Chelmark Staffing',
         from_name: candidateName,
         subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
-        message,
+        message: teamTextMessage,
         contact_type: 'job_application',
         job_title: jobTitle,
         sector,
@@ -173,7 +178,8 @@ export async function sendJobApplicationEmail(
   sector: string,
   experience: string,
   cvFile?: File,
-  googleDriveLink?: string
+  googleDriveLink?: string,
+  coverLetter?: string
 ) {
   // Send confirmation to candidate with plain text template
   const candidateTextMessage = plainTextEmailTemplates.jobApplicationConfirmation(
@@ -201,6 +207,7 @@ export async function sendJobApplicationEmail(
       jobTitle,
       sector,
       experience,
+      coverLetter || '',
       cvFile,
       googleDriveLink
     );
@@ -213,7 +220,10 @@ export async function sendJobApplicationEmail(
     phone,
     jobTitle,
     sector,
-    experience
+    experience,
+    coverLetter || '',
+    'N/A',
+    googleDriveLink
   );
 
   return sendEmail({
