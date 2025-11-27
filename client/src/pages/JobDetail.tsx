@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import { MapPin, Briefcase, Clock, CheckCircle, ArrowLeft, Share2, Loader2 } from 'lucide-react';
 import { useState } from 'react';
 import { useLocation } from 'wouter';
-import { parseCVData } from '@/lib/cvExtractor';
+
 import { sendJobApplicationEmail } from '@/lib/emailService';
 import { toast } from 'sonner';
 
@@ -499,7 +499,7 @@ export default function JobDetail() {
   const [cvFile, setCvFile] = useState<File | null>(null);
   const [cvFileName, setCvFileName] = useState('');
   const [cvError, setCvError] = useState('');
-  const [isExtracting, setIsExtracting] = useState(false);
+  const [isLoading, setIsLoading] = useState(false);
 
   const [captchaToken, setCaptchaToken] = useState('');
   const [submitted, setSubmitted] = useState(false);
@@ -530,7 +530,7 @@ export default function JobDetail() {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleCVUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
+  const handleCVUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
 
@@ -552,36 +552,13 @@ export default function JobDetail() {
     setCvFile(file);
     setCvFileName(file.name);
     setCvError('');
-
-    setIsExtracting(true);
-    try {
-      const extractedData = await parseCVData(file);
-      
-      if (extractedData.fullName) {
-        setFormData(prev => ({ ...prev, fullName: extractedData.fullName || '' }));
-      }
-      if (extractedData.email) {
-        setFormData(prev => ({ ...prev, email: extractedData.email || '' }));
-      }
-      if (extractedData.phone) {
-        setFormData(prev => ({ ...prev, phone: extractedData.phone || '' }));
-      }
-      if (extractedData.experience) {
-        setFormData(prev => ({ ...prev, experience: extractedData.experience || '' }));
-      }
-    } catch (err) {
-      console.error('Error extracting CV data:', err);
-    } finally {
-      setIsExtracting(false);
-    }
   };
 
   const handleCaptchaChange = (token: string) => {
-  const [isLoading, setIsLoading] = useState(false);
     setCaptchaToken(token);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
     if (!captchaToken) {
@@ -594,17 +571,39 @@ export default function JobDetail() {
       return;
     }
 
-    console.log('Application submitted:', { jobId, ...formData, cvFile: cvFile.name, captcha: captchaToken });
-    setSubmitted(true);
+    setIsLoading(true);
     setError('');
-    setTimeout(() => {
-      setFormData({ fullName: '', email: '', phone: '', resume: '', coverLetter: '', experience: '' });
-      setCvFile(null);
-      setCvFileName('');
-      setCvError('');
-      setCaptchaToken('');
-      setSubmitted(false);
-    }, 3000);
+
+    try {
+      // Send application with CV attachment
+      await sendJobApplicationEmail(
+        formData.fullName,
+        formData.email,
+        formData.phone,
+        job.title,
+        job.sectorLabel,
+        formData.experience,
+        cvFile
+      );
+
+      setSubmitted(true);
+      toast.success('Application submitted successfully! We will review your CV and contact you soon.');
+      
+      setTimeout(() => {
+        setFormData({ fullName: '', email: '', phone: '', resume: '', coverLetter: '', experience: '' });
+        setCvFile(null);
+        setCvFileName('');
+        setCvError('');
+        setCaptchaToken('');
+        setSubmitted(false);
+      }, 3000);
+    } catch (err) {
+      console.error('Error submitting application:', err);
+      setError('Failed to submit application. Please try again.');
+      toast.error('Failed to submit application. Please try again.');
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -808,31 +807,16 @@ export default function JobDetail() {
                           onChange={handleCVUpload}
                           accept=".pdf,.doc,.docx,.txt"
                           className="hidden"
-                          disabled={isExtracting}
                         />
-                        <label htmlFor="cvUpload" className={`flex items-center justify-center w-full px-4 py-8 border-2 border-dashed rounded-sm transition-colors ${
-                          isExtracting
-                            ? 'border-gray-300 bg-gray-100 cursor-not-allowed'
-                            : 'border-gray-300 bg-gray-50 cursor-pointer hover:bg-gray-100 hover:border-[#C1121F]'
-                        }`}>
+                        <label htmlFor="cvUpload" className="flex items-center justify-center w-full px-4 py-8 border-2 border-dashed rounded-sm transition-colors border-gray-300 bg-gray-50 cursor-pointer hover:bg-gray-100 hover:border-[#C1121F]">
                           <div className="text-center">
-                            {isExtracting ? (
-                              <>
-                                <Loader2 className="mx-auto h-12 w-12 text-[#C1121F] animate-spin" />
-                                <p className="mt-2 text-sm text-gray-600 font-semibold">Extracting CV information...</p>
-                                <p className="text-xs text-gray-500 mt-1">Please wait while we analyze your CV</p>
-                              </>
-                            ) : (
-                              <>
-                                <svg className="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48">
-                                  <path d="M28 8H12a4 4 0 00-4 4v20a4 4 0 004 4h24a4 4 0 004-4V20m-8-12l-4-4m0 0l-4 4m4-4v12" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                                </svg>
-                                <p className="mt-2 text-sm text-gray-600">
-                                  <span className="font-semibold text-[#C1121F]">Click to upload</span> or drag and drop
-                                </p>
-                                <p className="text-xs text-gray-500 mt-1">PDF, Word, or TXT (Max 5MB)</p>
-                              </>
-                            )}
+                            <svg className="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48">
+                              <path d="M28 8H12a4 4 0 00-4 4v20a4 4 0 004 4h24a4 4 0 004-4V20m-8-12l-4-4m0 0l-4 4m4-4v12" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
+                            <p className="mt-2 text-sm text-gray-600">
+                              <span className="font-semibold text-[#C1121F]">Click to upload</span> or drag and drop
+                            </p>
+                            <p className="text-xs text-gray-500 mt-1">PDF, Word, or TXT (Max 5MB)</p>
                           </div>
                         </label>
                       </div>
@@ -844,7 +828,7 @@ export default function JobDetail() {
                             </svg>
                             <div className="flex-1">
                               <span className="text-sm text-green-700 font-semibold block">{cvFileName}</span>
-                              <span className="text-xs text-green-600">Information extracted and form pre-filled</span>
+                              <span className="text-xs text-green-600">CV ready to submit</span>
                             </div>
                           </div>
                           <button
@@ -866,11 +850,7 @@ export default function JobDetail() {
                           <p className="text-sm text-red-700">{cvError}</p>
                         </div>
                       )}
-                      {!cvError && cvFileName && (
-                        <div className="mt-2 p-2 bg-blue-50 border border-blue-200 rounded-sm">
-                          <p className="text-xs text-blue-700">Your CV has been analyzed and form fields have been pre-filled. You can edit any information as needed.</p>
-                        </div>
-                      )}
+
                     </div>
 
                     <div className="bg-white p-3 rounded-sm border-2 border-gray-300">
@@ -902,9 +882,17 @@ export default function JobDetail() {
 
                     <button
                       type="submit"
-                      className="w-full bg-[#C1121F] text-white font-bold py-3 rounded-sm hover:bg-[#A00D1A] transition-colors"
+                      disabled={isLoading}
+                      className="w-full bg-[#C1121F] text-white font-bold py-3 px-4 rounded-sm hover:bg-red-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                     >
-                      Submit Application
+                      {isLoading ? (
+                        <>
+                          <Loader2 size={18} className="animate-spin" />
+                          Submitting...
+                        </>
+                      ) : (
+                        'Submit Application'
+                      )}
                     </button>
 
                     <p className="text-xs text-gray-600 text-center">

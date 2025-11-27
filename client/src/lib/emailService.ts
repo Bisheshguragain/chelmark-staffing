@@ -102,7 +102,66 @@ ${message}
 }
 
 /**
- * Send job application email
+ * Convert File to Base64 string
+ */
+function fileToBase64(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.readAsDataURL(file);
+    reader.onload = () => {
+      const result = reader.result as string;
+      // Extract base64 part after the comma
+      const base64 = result.split(',')[1];
+      resolve(base64);
+    };
+    reader.onerror = error => reject(error);
+  });
+}
+
+/**
+ * Send job application with CV attachment to recruitment team
+ */
+async function sendJobApplicationWithCV(
+  candidateName: string,
+  candidateEmail: string,
+  phone: string,
+  jobTitle: string,
+  sector: string,
+  experience: string,
+  cvFile: File
+) {
+  try {
+    // Convert file to base64
+    const fileBase64 = await fileToBase64(cvFile);
+
+    const response = await emailjs.send(
+      EMAILJS_SERVICE_ID,
+      EMAILJS_TEMPLATE_ID,
+      {
+        to_email: 'info@chelmark.co.uk',
+        to_name: 'Chelmark Staffing',
+        from_name: candidateName,
+        subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
+        message: `New Job Application with CV Attachment\n\nCandidate Name: ${candidateName}\nEmail: ${candidateEmail}\nPhone: ${phone}\nJob Title: ${jobTitle}\nSector: ${sector}\n\nExperience:\n${experience}\n\nCV File: ${cvFile.name}\n\nPlease review the attached CV and contact the candidate if interested.`,
+        contact_type: 'job_application',
+        job_title: jobTitle,
+        sector,
+        phone,
+        experience,
+        cv_filename: cvFile.name,
+        cv_base64: fileBase64,
+        cv_type: cvFile.type,
+      }
+    );
+    return { success: true, data: response };
+  } catch (error) {
+    console.error('Error sending job application with CV:', error);
+    return { success: false, error };
+  }
+}
+
+/**
+ * Send job application email with CV attachment
  */
 export async function sendJobApplicationEmail(
   candidateName: string,
@@ -110,7 +169,8 @@ export async function sendJobApplicationEmail(
   phone: string,
   jobTitle: string,
   sector: string,
-  experience: string
+  experience: string,
+  cvFile?: File
 ) {
   // Send confirmation to candidate with branded HTML template
   const candidateHtmlMessage = emailTemplates.jobApplicationConfirmation(
@@ -129,7 +189,20 @@ export async function sendJobApplicationEmail(
     sector,
   });
 
-  // Send notification to recruitment team with branded HTML template
+  // Send application with CV to recruitment team
+  if (cvFile) {
+    return sendJobApplicationWithCV(
+      candidateName,
+      candidateEmail,
+      phone,
+      jobTitle,
+      sector,
+      experience,
+      cvFile
+    );
+  }
+
+  // Fallback if no CV (shouldn't happen)
   const teamHtmlMessage = emailTemplates.jobApplicationNotification(
     candidateName,
     candidateEmail,
