@@ -1,4 +1,5 @@
 import emailjs from '@emailjs/browser';
+import { emailTemplates } from './emailTemplates';
 
 // EmailJS Configuration
 const EMAILJS_PUBLIC_KEY = '1dL0ikBWR_O90uYSf';
@@ -65,6 +66,22 @@ export async function sendContactEmail(
 ) {
   const subject = `${contactType === 'candidate' ? '[CANDIDATE INQUIRY]' : '[EMPLOYER INQUIRY]'} - New Contact from ${name}`;
 
+  // Send confirmation to user with branded HTML template
+  const confirmationHtml = emailTemplates.contactInquiryConfirmation(
+    name,
+    contactType
+  );
+
+  await sendEmail({
+    to_email: email,
+    to_name: name,
+    from_name: 'Chelmark Staffing',
+    subject: 'We Received Your Inquiry',
+    message: confirmationHtml,
+    contact_type: contactType,
+  });
+
+  // Send inquiry to recruitment team
   return sendEmail({
     to_email: 'info@chelmark.co.uk',
     to_name: 'Chelmark Staffing',
@@ -95,47 +112,39 @@ export async function sendJobApplicationEmail(
   sector: string,
   experience: string
 ) {
-  // Send confirmation to candidate
+  // Send confirmation to candidate with branded HTML template
+  const candidateHtmlMessage = emailTemplates.jobApplicationConfirmation(
+    candidateName,
+    jobTitle,
+    sector
+  );
+
   await sendEmail({
     to_email: candidateEmail,
     to_name: candidateName,
     from_name: 'Chelmark Staffing',
     subject: `Application Received - ${jobTitle}`,
-    message: `
-Dear ${candidateName},
-
-Thank you for applying for the ${jobTitle} position at Chelmark Staffing!
-
-We have received your application and will review it carefully. Our team will contact you within 24-48 hours if your profile matches our requirements.
-
-Position: ${jobTitle}
-Sector: ${sector}
-
-Best regards,
-Chelmark Staffing Team
-    `,
+    message: candidateHtmlMessage,
     job_title: jobTitle,
     sector,
   });
 
-  // Send notification to recruitment team
+  // Send notification to recruitment team with branded HTML template
+  const teamHtmlMessage = emailTemplates.jobApplicationNotification(
+    candidateName,
+    candidateEmail,
+    phone,
+    jobTitle,
+    sector,
+    experience
+  );
+
   return sendEmail({
     to_email: 'info@chelmark.co.uk',
     to_name: 'Chelmark Staffing',
     from_name: candidateName,
     subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
-    message: `
-New Job Application Received
-
-Candidate Name: ${candidateName}
-Email: ${candidateEmail}
-Phone: ${phone}
-Job Title: ${jobTitle}
-Sector: ${sector}
-Experience: ${experience}
-
-Please review the application and contact the candidate if interested.
-    `,
+    message: teamHtmlMessage,
     job_title: jobTitle,
     sector,
     phone,
