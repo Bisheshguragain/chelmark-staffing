@@ -51,18 +51,9 @@ export default function Header() {
       {/* Main Header */}
       <div className="container flex items-center justify-between py-4 md:py-5">
         {/* Logo */}
-        <div className="flex items-center gap-2 sm:gap-3">
-          <div className="w-10 h-10 bg-white rounded-sm flex items-center justify-center font-bold text-[#0A1F44] text-lg relative overflow-hidden flex-shrink-0">
-            <span className="absolute w-full h-full flex items-center justify-center">C</span>
-            <span className="absolute right-0 top-0 w-2 h-full bg-[#C1121F]"></span>
-          </div>
-          <div className="hidden md:block">
-            <h1 className="text-lg sm:text-xl font-bold leading-none">Chelmark Staffing</h1>
-          </div>
-          <div className="sm:hidden">
-            <h1 className="text-base font-bold leading-none">Chelmark</h1>
-          </div>
-        </div>
+        <a href="/" className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity">
+          <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-12 sm:h-14 w-auto object-contain" />
+        </a>
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-8">

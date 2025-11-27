@@ -13,13 +13,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
           {/* Company Info */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 bg-white rounded-sm flex items-center justify-center font-bold text-[#0A1F44] text-sm relative overflow-hidden">
-                <span>C</span>
-                <span className="absolute right-0 top-0 w-1 h-full bg-[#C1121F]"></span>
-              </div>
-              <span className="font-bold text-lg">Chelmark Staffing</span>
-            </div>
+            <a href="/" className="inline-block mb-4 hover:opacity-80 transition-opacity">
+              <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-10 w-auto object-contain" />
+            </a>
             <p className="text-gray-300 text-sm mb-4">
               Premier UK recruitment agency specializing in five key sectors: Care, Education, Facilities Management, Security, and Hospitality.
             </p>
