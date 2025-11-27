@@ -1,5 +1,5 @@
 import emailjs from '@emailjs/browser';
-import { emailTemplates } from './emailTemplates';
+import { plainTextEmailTemplates } from './emailTemplatesPlainText';
 
 // EmailJS Configuration
 const EMAILJS_PUBLIC_KEY = '1dL0ikBWR_O90uYSf';
@@ -66,8 +66,8 @@ export async function sendContactEmail(
 ) {
   const subject = `${contactType === 'candidate' ? '[CANDIDATE INQUIRY]' : '[EMPLOYER INQUIRY]'} - New Contact from ${name}`;
 
-  // Send confirmation to user with branded HTML template
-  const confirmationHtml = emailTemplates.contactInquiryConfirmation(
+  // Send confirmation to user with plain text template
+  const confirmationText = plainTextEmailTemplates.contactInquiryConfirmation(
     name,
     contactType
   );
@@ -77,7 +77,7 @@ export async function sendContactEmail(
     to_name: name,
     from_name: 'Chelmark Staffing',
     subject: 'We Received Your Inquiry',
-    message: confirmationHtml,
+    message: confirmationText,
     contact_type: contactType,
   });
 
@@ -87,15 +87,7 @@ export async function sendContactEmail(
     to_name: 'Chelmark Staffing',
     from_name: name,
     subject,
-    message: `
-Contact Type: ${contactType === 'candidate' ? 'Candidate' : 'Employer'}
-Name: ${name}
-Email: ${email}
-Phone: ${phone}
-
-Message:
-${message}
-    `,
+    message: `Contact Type: ${contactType === 'candidate' ? 'Candidate' : 'Employer'}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}`,
     contact_type: contactType,
     phone,
   });
@@ -172,8 +164,8 @@ export async function sendJobApplicationEmail(
   experience: string,
   cvFile?: File
 ) {
-  // Send confirmation to candidate with branded HTML template
-  const candidateHtmlMessage = emailTemplates.jobApplicationConfirmation(
+  // Send confirmation to candidate with plain text template
+  const candidateTextMessage = plainTextEmailTemplates.jobApplicationConfirmation(
     candidateName,
     jobTitle,
     sector
@@ -184,7 +176,7 @@ export async function sendJobApplicationEmail(
     to_name: candidateName,
     from_name: 'Chelmark Staffing',
     subject: `Application Received - ${jobTitle}`,
-    message: candidateHtmlMessage,
+    message: candidateTextMessage,
     job_title: jobTitle,
     sector,
   });
@@ -203,7 +195,7 @@ export async function sendJobApplicationEmail(
   }
 
   // Fallback if no CV (shouldn't happen)
-  const teamHtmlMessage = emailTemplates.jobApplicationNotification(
+  const teamTextMessage = plainTextEmailTemplates.jobApplicationNotification(
     candidateName,
     candidateEmail,
     phone,
@@ -217,7 +209,7 @@ export async function sendJobApplicationEmail(
     to_name: 'Chelmark Staffing',
     from_name: candidateName,
     subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
-    message: teamHtmlMessage,
+    message: teamTextMessage,
     job_title: jobTitle,
     sector,
     phone,
