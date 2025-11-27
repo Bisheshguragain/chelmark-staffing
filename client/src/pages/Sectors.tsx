@@ -56,7 +56,7 @@ export default function Sectors() {
       name: 'Chelmark FM',
       tagline: 'Facilities Management Professionals',
       description: 'Chelmark FM delivers skilled facilities management professionals for corporate offices, commercial properties, and public sector facilities.',
-      image: '/sector-security.jpg',
+      image: '/sector-fm.jpg',
       roles: [
         'Facilities Managers',
         'Cleaners & Housekeeping',
@@ -218,9 +218,9 @@ export default function Sectors() {
                   </div>
 
                   {/* CTA */}
-                  <button className="btn-secondary mt-8">
+                  <a href="/contact" className="btn-secondary mt-8 inline-block">
                     Get Started with {sector.name.split(' ')[1]}
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>

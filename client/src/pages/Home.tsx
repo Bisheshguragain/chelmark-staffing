@@ -29,7 +29,7 @@ export default function Home() {
       id: 'fm',
       name: 'Chelmark FM',
       description: 'Facilities Management professionals for corporate and commercial environments.',
-      image: '/sector-security.jpg',
+      image: '/sector-fm.jpg',
       color: 'from-amber-50 to-white',
       roles: ['Facilities Managers', 'Cleaners', 'Maintenance'],
     },
@@ -234,9 +234,9 @@ export default function Home() {
                     ))}
                   </div>
 
-                  <button className="w-full py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm transition-all duration-300 hover:bg-[#0A1F44] hover:text-white flex items-center justify-center gap-2">
+                  <a href="/sectors" className="w-full py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm transition-all duration-300 hover:bg-[#0A1F44] hover:text-white flex items-center justify-center gap-2">
                     Learn More <ArrowRight size={16} />
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}

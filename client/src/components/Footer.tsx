@@ -41,12 +41,12 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-base mb-4">Our Sectors</h4>
             <ul className="space-y-2 text-sm">
-              <li><a href="#care" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Care</a></li>
-              <li><a href="#education" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Education</a></li>
-              <li><a href="#fm" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark FM</a></li>
-              <li><a href="#security" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Security</a></li>
-              <li><a href="#hospitality" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Hospitality</a></li>
-              <li><a href="#technology" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Technology</a></li>
+              <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Care</a></li>
+              <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Education</a></li>
+              <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark FM</a></li>
+              <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Security</a></li>
+              <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Hospitality</a></li>
+              <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Technology</a></li>
             </ul>
           </div>
 
