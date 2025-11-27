@@ -46,6 +46,7 @@ export default function Footer() {
               <li><a href="#fm" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark FM</a></li>
               <li><a href="#security" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Security</a></li>
               <li><a href="#hospitality" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Hospitality</a></li>
+              <li><a href="#technology" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Technology</a></li>
             </ul>
           </div>
 

@@ -49,6 +49,14 @@ export default function Home() {
       color: 'from-orange-50 to-white',
       roles: ['Chefs', 'Waitstaff', 'Hotel Staff'],
     },
+    {
+      id: 'technology',
+      name: 'Chelmark Technology',
+      description: 'IT and technology professionals for software development, infrastructure, and digital solutions.',
+      image: '/sector-education.jpg',
+      color: 'from-purple-50 to-white',
+      roles: ['Software Developers', 'IT Support', 'Systems Engineers'],
+    },
   ];
 
   const features = [
@@ -93,7 +101,7 @@ export default function Home() {
               </div>
               
               <p className="text-lg text-gray-300 max-w-lg">
-                Chelmark Staffing Ltd specializes in five key sectors—Care, Education, Facilities Management, Security, and Hospitality—delivering qualified professionals across the UK with institutional trust and operational speed.
+                Chelmark Staffing Ltd specializes in six key sectors—Care, Education, Facilities Management, Security, Hospitality, and Technology—delivering qualified professionals across the UK with institutional trust and operational speed.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">

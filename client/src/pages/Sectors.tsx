@@ -114,6 +114,27 @@ export default function Sectors() {
         'Industry expertise',
       ],
     },
+    {
+      id: 'technology',
+      name: 'Chelmark Technology',
+      tagline: 'IT & Technology Solutions',
+      description: 'Chelmark Technology connects businesses with skilled IT and technology professionals for software development, infrastructure management, and digital transformation initiatives.',
+      image: '/sector-education.jpg',
+      roles: [
+        'Software Developers',
+        'Full Stack Engineers',
+        'Systems Administrators',
+        'IT Support Specialists',
+        'Database Administrators',
+        'Cloud Engineers',
+      ],
+      benefits: [
+        'Certified technology professionals',
+        'Latest tech stack expertise',
+        'Agile methodology knowledge',
+        'Rapid onboarding support',
+      ],
+    },
   ];
 
   return (
@@ -125,7 +146,7 @@ export default function Sectors() {
         <div className="container text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Sectors</h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Deep expertise across five key industries. Each sector has dedicated teams with specialized knowledge and industry understanding.
+            Deep expertise across six key industries. Each sector has dedicated teams with specialized knowledge and industry understanding.
           </p>
         </div>
       </section>
