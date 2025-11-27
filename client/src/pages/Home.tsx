@@ -82,7 +82,7 @@ export default function Home() {
       <Header />
 
       {/* Hero Section */}
-      <section id="home" className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white relative overflow-hidden">
+      <section id="home" className="pt-40 pb-16 md:pt-52 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white relative overflow-hidden">
         {/* Decorative accent */}
         <div className="absolute top-0 right-0 w-96 h-96 bg-[#C1121F] opacity-5 rounded-full -mr-48 -mt-48"></div>
         
