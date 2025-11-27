@@ -1,19 +1,21 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { MapPin, Briefcase, Clock, DollarSign, CheckCircle, ArrowLeft, Share2 } from 'lucide-react';
+import { MapPin, Briefcase, Clock, DollarSign, CheckCircle, ArrowLeft, Share2, Loader } from 'lucide-react';
 import { useState } from 'react';
 import { useLocation } from 'wouter';
+import { parseCVData } from '@/lib/cvExtractor';
 
 /**
  * Job Detail Page - Chelmark Staffing Ltd
  * Design: Corporate Minimalism with Strategic Boldness
  * Detailed job information with application form
+ * Enhanced with CV extraction and auto-fill functionality
  */
 
 interface Job {
   id: string;
   title: string;
-  sector: 'care' | 'education' | 'fm' | 'security' | 'hospitality';
+  sector: 'care' | 'education' | 'fm' | 'security' | 'hospitality' | 'technology';
   sectorLabel: string;
   location: string;
   type: 'Full-time' | 'Part-time' | 'Temporary' | 'Contract';
@@ -98,26 +100,26 @@ This role offers exposure to diverse clinical experiences, ongoing professional 
       'DBS clearance',
     ],
     responsibilities: [
-      'Assess and monitor patient health status',
-      'Plan and deliver individualized patient care',
-      'Administer medications and treatments as prescribed',
-      'Maintain accurate and timely patient records',
-      'Collaborate with multidisciplinary teams',
-      'Provide emotional support to patients and families',
-      'Ensure infection control and safety protocols',
-      'Participate in ward rounds and clinical meetings',
+      'Assess patient needs and develop care plans',
+      'Provide direct patient care and monitoring',
+      'Administer medications and treatments',
+      'Communicate with multidisciplinary teams',
+      'Maintain accurate patient records',
+      'Support patient education and discharge planning',
+      'Maintain infection control and safety standards',
+      'Contribute to ward operations and team meetings',
     ],
     benefits: [
-      'Competitive NHS salary with progression',
-      'Comprehensive pension scheme',
-      'Professional development and training',
+      'Competitive NHS salary with annual increments',
+      'Comprehensive training and professional development',
+      'Pension scheme',
+      'Staff wellbeing programs',
       'Flexible working arrangements',
-      'Staff health and wellbeing programs',
-      'Access to staff facilities',
+      'Career progression opportunities',
+      'Access to study leave',
       'Supportive team environment',
-      'Career advancement opportunities',
     ],
-    postedDate: '2025-11-22',
+    postedDate: '2025-11-19',
   },
   'education-001': {
     id: 'education-001',
@@ -127,179 +129,179 @@ This role offers exposure to diverse clinical experiences, ongoing professional 
     location: 'Manchester, Greater Manchester',
     type: 'Full-time',
     salary: '£26,000 - £32,000 per annum',
-    description: 'Seeking an enthusiastic Primary School Teacher to deliver engaging lessons across Key Stage 1 or 2. Create a positive learning environment and inspire young minds.',
-    fullDescription: `We are seeking an enthusiastic and dedicated Primary School Teacher for a well-regarded primary school in Manchester. This is an excellent opportunity to join a supportive school community and inspire young learners.
+    description: 'Inspire young minds as a Primary School Teacher. Lead engaging lessons, support student development, and create a positive learning environment.',
+    fullDescription: `We are seeking an enthusiastic Primary School Teacher for a well-regarded primary school in Manchester. This is an excellent opportunity to make a real impact on children's education and development.
 
-You will deliver engaging, well-planned lessons across Key Stage 1 or 2, creating a positive and inclusive learning environment where all children can thrive. Working collaboratively with colleagues, you'll contribute to the school's mission of educational excellence and personal development.
+You will deliver engaging lessons across the curriculum, support student progress, and create a positive, inclusive learning environment. Working with a supportive team, you'll contribute to the school's mission of nurturing confident, curious learners.
 
-The school values creativity, innovation, and a child-centered approach to teaching. If you're passionate about education and committed to making a difference in children's lives, we'd like to hear from you.`,
+This role is ideal for a passionate educator looking to advance their career in a dynamic school setting.`,
     requirements: [
-      'Qualified Teacher Status (QTS) or equivalent',
-      'DBS clearance (or willingness to obtain)',
-      'Minimum 2 years teaching experience',
-      'Subject expertise in core subjects (English, Maths, Science)',
-      'Strong classroom management skills',
-      'Passion for education and child development',
-      'Excellent communication skills',
-      'Ability to work collaboratively',
+      'Qualified Teacher Status (QTS)',
+      'Experience teaching primary age children',
+      'Strong subject knowledge across the curriculum',
+      'Excellent classroom management skills',
+      'Ability to differentiate teaching for diverse learners',
+      'Commitment to safeguarding and child protection',
+      'Strong communication and teamwork abilities',
+      'DBS clearance',
     ],
     responsibilities: [
-      'Plan and deliver high-quality lessons',
-      'Assess and monitor student progress',
-      'Create a positive and inclusive classroom environment',
-      'Maintain detailed records and reports',
+      'Plan and deliver engaging lessons',
+      'Assess student progress and provide feedback',
+      'Maintain accurate records of student achievement',
       'Communicate with parents and carers',
-      'Participate in school events and activities',
-      'Contribute to school development initiatives',
-      'Safeguard student wellbeing and safety',
+      'Contribute to school events and activities',
+      'Support school policies and procedures',
+      'Participate in professional development',
+      'Collaborate with colleagues on curriculum planning',
     ],
     benefits: [
-      'Competitive salary on the main pay scale',
-      'Defined benefit pension scheme',
+      'Competitive salary on main pay scale',
+      'Pension scheme',
       'Professional development opportunities',
-      'School holidays and flexible working',
-      'Supportive school culture',
-      'Access to staff facilities',
-      'Career progression opportunities',
-      'Collaborative and inclusive environment',
+      'Supportive school community',
+      'Access to training and resources',
+      'Career progression pathways',
+      'Staff wellbeing support',
+      'Flexible working where possible',
     ],
     postedDate: '2025-11-21',
   },
   'education-002': {
     id: 'education-002',
-    title: 'Teaching Assistant - Secondary School',
+    title: 'Teaching Assistant',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Leeds, West Yorkshire',
+    location: 'London, Greater London',
     type: 'Full-time',
     salary: '£18,000 - £21,000 per annum',
-    description: 'Support secondary school students in their learning journey. Work with teachers to deliver lessons, provide one-on-one support, and help create an inclusive classroom environment.',
-    fullDescription: `We are recruiting Teaching Assistants for a thriving secondary school in Leeds. This is a rewarding opportunity to support student learning and contribute to a positive school environment.
+    description: 'Support student learning and development as a Teaching Assistant. Work with teachers to create inclusive, engaging classroom experiences.',
+    fullDescription: `We are recruiting Teaching Assistants for a progressive secondary school in London. This is a rewarding opportunity to support student learning and make a positive difference in young people's lives.
 
-As a Teaching Assistant, you'll work alongside teachers to deliver lessons, provide targeted support to students who need additional help, and contribute to creating an inclusive classroom. You'll have the opportunity to develop your skills and knowledge while making a real difference in young people's lives.
+You will work alongside teachers to deliver lessons, support individual and small group learning, and help create an inclusive classroom environment. Your role will involve assisting with lesson preparation, managing classroom resources, and providing pastoral support to students.
 
-This role is ideal for someone passionate about education and committed to supporting student success.`,
+This position is ideal for someone passionate about education and committed to supporting student success.`,
     requirements: [
-      'Level 2 or 3 qualification (or equivalent experience)',
-      'DBS clearance (or willingness to obtain)',
+      'Level 2 qualification or equivalent experience',
       'Experience working with young people',
-      'Good communication and interpersonal skills',
-      'Patience, empathy, and a positive attitude',
-      'Ability to follow instructions and work as part of a team',
-      'Basic IT skills',
+      'Strong communication and interpersonal skills',
+      'Ability to work collaboratively with teachers',
+      'Patience and empathy with diverse learners',
       'Commitment to safeguarding',
+      'Good organizational skills',
+      'DBS clearance',
     ],
     responsibilities: [
-      'Support teachers in lesson delivery',
-      'Provide one-on-one or small group support to students',
-      'Help manage classroom behavior and routines',
-      'Prepare learning materials and resources',
-      'Monitor and record student progress',
-      'Assist with school events and activities',
-      'Support students with special educational needs',
-      'Maintain confidentiality and professional standards',
+      'Support lesson delivery and classroom management',
+      'Work with individual and small groups of students',
+      'Prepare classroom materials and resources',
+      'Assist with student assessments and record-keeping',
+      'Provide pastoral support and guidance',
+      'Help create an inclusive learning environment',
+      'Communicate with parents and teachers',
+      'Contribute to school events and activities',
     ],
     benefits: [
       'Competitive hourly rate',
       'Pension scheme eligibility',
-      'Training and development opportunities',
-      'School holidays',
-      'Supportive school culture',
-      'Career progression to teacher training',
-      'Access to staff facilities',
-      'Inclusive and welcoming environment',
+      'Professional development opportunities',
+      'Supportive school environment',
+      'Training and induction provided',
+      'Career progression to higher-level roles',
+      'Staff wellbeing programs',
+      'Flexible scheduling where possible',
     ],
-    postedDate: '2025-11-19',
+    postedDate: '2025-11-20',
   },
   'fm-001': {
     id: 'fm-001',
-    title: 'Facilities Manager - Corporate Office',
+    title: 'Facilities Manager',
     sector: 'fm',
     sectorLabel: 'Chelmark FM',
-    location: 'London, Greater London',
+    location: 'Birmingham, West Midlands',
     type: 'Full-time',
-    salary: '£32,000 - £40,000 per annum',
-    description: 'Manage all aspects of facilities operations for a large corporate office. Oversee maintenance, cleaning, security, and vendor management to ensure a safe and efficient workplace.',
-    fullDescription: `We are seeking an experienced Facilities Manager for a large corporate office in London. This is a key role responsible for managing all aspects of facilities operations to ensure a safe, efficient, and welcoming workplace.
+    salary: '£30,000 - £38,000 per annum',
+    description: 'Manage facilities operations for a large corporate building. Oversee maintenance, health and safety, and vendor management.',
+    fullDescription: `We are seeking an experienced Facilities Manager for a large corporate office in Birmingham. This is an excellent opportunity to lead facilities operations and ensure a safe, efficient working environment.
 
-You will oversee maintenance, cleaning, security, and vendor management, working with internal teams and external contractors. Your role will be crucial in maintaining building standards, managing budgets, and ensuring compliance with health and safety regulations.
+You will be responsible for managing building maintenance, health and safety compliance, vendor relationships, and budget management. Working with a small team, you'll ensure the facility meets the highest standards of cleanliness, safety, and functionality.
 
-This is an excellent opportunity for an experienced facilities professional to lead operations in a dynamic corporate environment.`,
+This role is ideal for a proactive professional with strong leadership and organizational skills.`,
     requirements: [
-      'Facilities Management qualification or equivalent experience (5+ years)',
-      'Strong organizational and project management skills',
-      'Experience with budget management and cost control',
+      'Facilities management qualification or equivalent experience',
+      'Minimum 5 years in facilities management role',
       'Knowledge of health and safety regulations',
-      'Leadership and team management experience',
-      'Excellent communication skills',
+      'Experience with building maintenance systems',
+      'Budget management experience',
+      'Strong communication and leadership skills',
       'Problem-solving and decision-making abilities',
-      'Proficiency with facilities management software',
+      'Computer literacy and systems knowledge',
     ],
     responsibilities: [
       'Oversee daily facilities operations',
-      'Manage maintenance and repair schedules',
-      'Supervise cleaning and housekeeping staff',
-      'Manage vendor relationships and contracts',
-      'Monitor and control facilities budgets',
-      'Ensure compliance with health and safety standards',
-      'Respond to facilities issues and emergencies',
-      'Plan and implement facilities improvements',
+      'Manage maintenance contracts and vendors',
+      'Ensure health and safety compliance',
+      'Manage facilities budget and costs',
+      'Supervise facilities team members',
+      'Respond to maintenance issues and emergencies',
+      'Implement improvements and efficiency measures',
+      'Maintain accurate records and documentation',
     ],
     benefits: [
       'Competitive salary with performance bonuses',
-      'Company car allowance',
-      'Comprehensive pension scheme',
+      'Pension scheme',
       'Professional development opportunities',
       'Health and wellbeing programs',
+      'Career progression pathways',
       'Flexible working arrangements',
-      'Career progression opportunities',
+      'Staff discounts and benefits',
       'Supportive management team',
     ],
     postedDate: '2025-11-22',
   },
   'fm-002': {
     id: 'fm-002',
-    title: 'Cleaner - Commercial Building',
+    title: 'Commercial Cleaner',
     sector: 'fm',
     sectorLabel: 'Chelmark FM',
-    location: 'Bristol, South West',
+    location: 'London, Greater London',
     type: 'Part-time',
-    salary: '£11.50 - £13.00 per hour',
-    description: 'Join our cleaning team for a commercial office building. Maintain high standards of cleanliness in office spaces, restrooms, and common areas.',
-    fullDescription: `We are recruiting Cleaners for a commercial office building in Bristol. This is an ideal opportunity for someone who takes pride in maintaining clean and hygienic environments.
+    salary: '£11.50 - £13.50 per hour',
+    description: 'Maintain cleanliness and hygiene standards in commercial buildings. Work as part of a professional cleaning team.',
+    fullDescription: `We are recruiting Commercial Cleaners for various office buildings across London. This is a flexible opportunity to work with a professional cleaning team and maintain high standards of cleanliness.
 
-You will be responsible for cleaning office spaces, restrooms, and common areas to the highest standards. Working as part of a cleaning team, you'll ensure the building is always welcoming and well-maintained.
+You will be responsible for cleaning and maintaining commercial spaces including offices, restrooms, and common areas. Working flexibly, you'll ensure all areas meet our high standards of cleanliness and hygiene.
 
-This role offers flexible part-time hours, making it suitable for those seeking work-life balance.`,
+This role is ideal for reliable, detail-oriented individuals seeking flexible work.`,
     requirements: [
       'Experience in commercial cleaning',
       'Attention to detail and high standards',
-      'Reliability and punctuality',
-      'Physical fitness and stamina',
       'Ability to work independently and as part of a team',
+      'Physical fitness and stamina',
+      'Reliability and punctuality',
+      'Health and safety awareness',
       'Good communication skills',
-      'Basic health and safety knowledge',
-      'Flexibility with scheduling',
+      'Flexibility with working hours',
     ],
     responsibilities: [
-      'Clean and maintain office spaces',
-      'Clean and sanitize restrooms',
-      'Empty bins and dispose of waste appropriately',
-      'Maintain cleaning equipment and supplies',
+      'Clean and maintain commercial spaces',
+      'Use cleaning equipment and chemicals safely',
+      'Empty waste and recycling bins',
       'Report maintenance issues',
-      'Follow health and safety protocols',
-      'Work efficiently to meet schedules',
-      'Maintain professional appearance',
+      'Maintain cleaning schedules',
+      'Follow health and safety procedures',
+      'Communicate with team members',
+      'Ensure high standards of cleanliness',
     ],
     benefits: [
       'Competitive hourly rate',
-      'Flexible part-time hours',
-      'Training and support provided',
-      'Friendly team environment',
-      'Potential for additional hours',
+      'Flexible working hours',
       'Uniform and equipment provided',
-      'Opportunities for advancement',
-      'Inclusive workplace culture',
+      'Training and support',
+      'Pension scheme eligibility',
+      'Opportunities for additional shifts',
+      'Team environment',
+      'Potential for permanent positions',
     ],
     postedDate: '2025-11-20',
   },
@@ -449,43 +451,43 @@ This role is ideal for a passionate, creative chef looking to advance their care
     location: 'Edinburgh, Scotland',
     type: 'Full-time',
     salary: '£19,000 - £22,000 per annum',
-    description: 'Maintain the highest standards of cleanliness and comfort in a luxury hotel. Prepare rooms, handle guest requests, and contribute to exceptional guest experiences.',
-    fullDescription: `We are recruiting Hotel Housekeepers for a luxury hotel in Edinburgh. This is an excellent opportunity to work in a prestigious hospitality environment and contribute to exceptional guest experiences.
+    description: 'Maintain high standards of cleanliness and guest comfort in a luxury hotel. Ensure guest rooms and common areas are immaculate.',
+    fullDescription: `We are recruiting Hotel Housekeepers for a luxury hotel in Edinburgh. This is an excellent opportunity to work in a professional hospitality environment where attention to detail and guest service are paramount.
 
-You will maintain the highest standards of cleanliness and comfort in guest rooms and public areas. Your attention to detail and guest service orientation will be crucial in ensuring guests enjoy their stay and want to return.
+You will maintain the highest standards of cleanliness and comfort in guest rooms and common areas. Working as part of a dedicated housekeeping team, you'll ensure every guest enjoys a comfortable, welcoming stay.
 
-This role offers the opportunity to work in a supportive, professional environment in one of the UK's most beautiful cities.`,
+This role is ideal for detail-oriented individuals committed to providing exceptional service.`,
     requirements: [
       'Experience in hotel housekeeping or similar role',
-      'Attention to detail and high standards',
+      'Excellent attention to detail',
       'Physical fitness and stamina',
-      'Guest service orientation',
+      'Ability to work independently and as part of a team',
       'Reliability and punctuality',
       'Good communication skills',
-      'Ability to work as part of a team',
-      'Flexibility with shift patterns',
+      'Flexibility with working hours',
+      'Commitment to guest satisfaction',
     ],
     responsibilities: [
-      'Clean and prepare guest rooms to high standards',
-      'Clean and maintain public areas',
-      'Handle guest requests and concerns',
+      'Clean and maintain guest rooms to high standards',
+      'Change linens and replenish supplies',
+      'Clean bathrooms and common areas',
       'Report maintenance issues',
-      'Maintain inventory of cleaning supplies',
-      'Follow health and safety protocols',
-      'Maintain professional appearance',
-      'Contribute to guest satisfaction',
+      'Respond to guest requests promptly',
+      'Follow health and safety procedures',
+      'Maintain cleaning schedules',
+      'Communicate with management and team',
     ],
     benefits: [
-      'Competitive salary',
-      'Staff accommodation available',
-      'Comprehensive training program',
-      'Staff discounts on hotel services',
+      'Competitive salary with annual reviews',
+      'Uniform and equipment provided',
+      'Training and development programs',
       'Pension scheme',
-      'Health and wellbeing programs',
+      'Staff discounts and benefits',
+      'Flexible shift patterns',
       'Career progression opportunities',
       'Supportive team environment',
     ],
-    postedDate: '2025-11-19',
+    postedDate: '2025-11-20',
   },
 };
 
@@ -506,6 +508,7 @@ export default function JobDetail() {
   const [cvFile, setCvFile] = useState<File | null>(null);
   const [cvFileName, setCvFileName] = useState('');
   const [cvError, setCvError] = useState('');
+  const [isExtracting, setIsExtracting] = useState(false);
 
   const [captchaToken, setCaptchaToken] = useState('');
   const [submitted, setSubmitted] = useState(false);
@@ -536,11 +539,10 @@ export default function JobDetail() {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleCVUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+  const handleCVUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
 
-    // Validate file type
     const allowedTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'text/plain'];
     if (!allowedTypes.includes(file.type)) {
       setCvError('Please upload a PDF, Word document, or text file');
@@ -549,7 +551,6 @@ export default function JobDetail() {
       return;
     }
 
-    // Validate file size (max 5MB)
     if (file.size > 5 * 1024 * 1024) {
       setCvError('File size must be less than 5MB');
       setCvFile(null);
@@ -560,6 +561,28 @@ export default function JobDetail() {
     setCvFile(file);
     setCvFileName(file.name);
     setCvError('');
+
+    setIsExtracting(true);
+    try {
+      const extractedData = await parseCVData(file);
+      
+      if (extractedData.fullName) {
+        setFormData(prev => ({ ...prev, fullName: extractedData.fullName || '' }));
+      }
+      if (extractedData.email) {
+        setFormData(prev => ({ ...prev, email: extractedData.email || '' }));
+      }
+      if (extractedData.phone) {
+        setFormData(prev => ({ ...prev, phone: extractedData.phone || '' }));
+      }
+      if (extractedData.experience) {
+        setFormData(prev => ({ ...prev, experience: extractedData.experience || '' }));
+      }
+    } catch (err) {
+      console.error('Error extracting CV data:', err);
+    } finally {
+      setIsExtracting(false);
+    }
   };
 
   const handleCaptchaChange = (token: string) => {
@@ -569,13 +592,11 @@ export default function JobDetail() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     
-    // Validate CAPTCHA
     if (!captchaToken) {
       setError('Please complete the CAPTCHA verification');
       return;
     }
 
-    // Validate CV file
     if (!cvFile) {
       setError('Please upload your CV');
       return;
@@ -598,7 +619,6 @@ export default function JobDetail() {
     <div className="min-h-screen bg-white">
       <Header />
 
-      {/* Back Button */}
       <div className="bg-[#F2F3F5] border-b border-gray-200">
         <div className="container py-4">
           <a href="/jobs" className="flex items-center gap-2 text-[#0A1F44] hover:text-[#C1121F] font-semibold transition-colors">
@@ -608,7 +628,6 @@ export default function JobDetail() {
         </div>
       </div>
 
-      {/* Hero Section */}
       <section className="py-12 md:py-16 bg-white border-b border-gray-200">
         <div className="container">
           <div className="flex items-start justify-between gap-6 mb-6">
@@ -647,13 +666,10 @@ export default function JobDetail() {
         </div>
       </section>
 
-      {/* Main Content */}
       <section className="py-16 md:py-24 bg-white">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-            {/* Main Content */}
             <div className="lg:col-span-2">
-              {/* Description */}
               <div className="mb-12">
                 <h2 className="text-3xl font-bold text-[#0A1F44] mb-6">About the Role</h2>
                 <div className="prose prose-sm max-w-none text-gray-700 space-y-4">
@@ -665,7 +681,6 @@ export default function JobDetail() {
                 </div>
               </div>
 
-              {/* Responsibilities */}
               <div className="mb-12">
                 <h2 className="text-3xl font-bold text-[#0A1F44] mb-6">Key Responsibilities</h2>
                 <ul className="space-y-3">
@@ -678,7 +693,6 @@ export default function JobDetail() {
                 </ul>
               </div>
 
-              {/* Requirements */}
               <div className="mb-12">
                 <h2 className="text-3xl font-bold text-[#0A1F44] mb-6">Requirements</h2>
                 <ul className="space-y-3">
@@ -691,12 +705,11 @@ export default function JobDetail() {
                 </ul>
               </div>
 
-              {/* Benefits */}
-              <div>
+              <div className="mb-12">
                 <h2 className="text-3xl font-bold text-[#0A1F44] mb-6">What We Offer</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {job.benefits.map((benefit, idx) => (
-                    <div key={idx} className="flex items-start gap-3 p-4 bg-[#F2F3F5] rounded-sm">
+                    <div key={idx} className="flex items-start gap-3 p-4 bg-gray-50 rounded-sm">
                       <CheckCircle size={20} className="text-[#C1121F] flex-shrink-0 mt-1" />
                       <span className="text-gray-700">{benefit}</span>
                     </div>
@@ -705,24 +718,18 @@ export default function JobDetail() {
               </div>
             </div>
 
-            {/* Sidebar - Application Form */}
             <div className="lg:col-span-1">
-              <div className="bg-[#F2F3F5] p-8 rounded-sm sticky top-24">
+              <div className="sticky top-32 bg-gray-50 p-8 rounded-sm border border-gray-200">
                 <h3 className="text-2xl font-bold text-[#0A1F44] mb-6">Apply Now</h3>
-
                 {submitted ? (
-                  <div className="text-center py-8">
-                    <div className="inline-block p-4 bg-green-100 rounded-full mb-4">
-                      <CheckCircle size={32} className="text-green-600" />
-                    </div>
-                    <h4 className="text-lg font-bold text-green-600 mb-2">Application Submitted!</h4>
-                    <p className="text-gray-600 text-sm">
+                  <div className="bg-green-50 border border-green-200 rounded-sm p-6 text-center">
+                    <CheckCircle size={48} className="text-green-600 mx-auto mb-4" />
+                    <p className="text-green-700 font-semibold">
                       Thank you for your interest. We'll review your application and contact you soon.
                     </p>
                   </div>
                 ) : (
                   <form onSubmit={handleSubmit} className="space-y-4">
-                    {/* Full Name */}
                     <div>
                       <label htmlFor="fullName" className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Full Name *
@@ -739,7 +746,6 @@ export default function JobDetail() {
                       />
                     </div>
 
-                    {/* Email */}
                     <div>
                       <label htmlFor="email" className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Email Address *
@@ -756,7 +762,6 @@ export default function JobDetail() {
                       />
                     </div>
 
-                    {/* Phone */}
                     <div>
                       <label htmlFor="phone" className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Phone Number *
@@ -773,7 +778,6 @@ export default function JobDetail() {
                       />
                     </div>
 
-                    {/* Experience */}
                     <div>
                       <label htmlFor="experience" className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Relevant Experience *
@@ -790,7 +794,6 @@ export default function JobDetail() {
                       />
                     </div>
 
-                    {/* Cover Letter */}
                     <div>
                       <label htmlFor="coverLetter" className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Cover Letter
@@ -806,7 +809,6 @@ export default function JobDetail() {
                       />
                     </div>
 
-                    {/* Resume/CV Upload */}
                     <div>
                       <label htmlFor="cvUpload" className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Upload Your CV/Resume *
@@ -818,16 +820,31 @@ export default function JobDetail() {
                           onChange={handleCVUpload}
                           accept=".pdf,.doc,.docx,.txt"
                           className="hidden"
+                          disabled={isExtracting}
                         />
-                        <label htmlFor="cvUpload" className="flex items-center justify-center w-full px-4 py-8 border-2 border-dashed border-gray-300 rounded-sm bg-gray-50 cursor-pointer hover:bg-gray-100 hover:border-[#C1121F] transition-colors">
+                        <label htmlFor="cvUpload" className={`flex items-center justify-center w-full px-4 py-8 border-2 border-dashed rounded-sm transition-colors ${
+                          isExtracting
+                            ? 'border-gray-300 bg-gray-100 cursor-not-allowed'
+                            : 'border-gray-300 bg-gray-50 cursor-pointer hover:bg-gray-100 hover:border-[#C1121F]'
+                        }`}>
                           <div className="text-center">
-                            <svg className="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48">
-                              <path d="M28 8H12a4 4 0 00-4 4v20a4 4 0 004 4h24a4 4 0 004-4V20m-8-12l-4-4m0 0l-4 4m4-4v12" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-                            </svg>
-                            <p className="mt-2 text-sm text-gray-600">
-                              <span className="font-semibold text-[#C1121F]">Click to upload</span> or drag and drop
-                            </p>
-                            <p className="text-xs text-gray-500 mt-1">PDF, Word, or TXT (Max 5MB)</p>
+                            {isExtracting ? (
+                              <>
+                                <Loader className="mx-auto h-12 w-12 text-[#C1121F] animate-spin" />
+                                <p className="mt-2 text-sm text-gray-600 font-semibold">Extracting CV information...</p>
+                                <p className="text-xs text-gray-500 mt-1">Please wait while we analyze your CV</p>
+                              </>
+                            ) : (
+                              <>
+                                <svg className="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48">
+                                  <path d="M28 8H12a4 4 0 00-4 4v20a4 4 0 004 4h24a4 4 0 004-4V20m-8-12l-4-4m0 0l-4 4m4-4v12" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                                <p className="mt-2 text-sm text-gray-600">
+                                  <span className="font-semibold text-[#C1121F]">Click to upload</span> or drag and drop
+                                </p>
+                                <p className="text-xs text-gray-500 mt-1">PDF, Word, or TXT (Max 5MB)</p>
+                              </>
+                            )}
                           </div>
                         </label>
                       </div>
@@ -837,7 +854,10 @@ export default function JobDetail() {
                             <svg className="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20">
                               <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                             </svg>
-                            <span className="text-sm text-green-700 font-semibold">{cvFileName}</span>
+                            <div className="flex-1">
+                              <span className="text-sm text-green-700 font-semibold block">{cvFileName}</span>
+                              <span className="text-xs text-green-600">Information extracted and form pre-filled</span>
+                            </div>
                           </div>
                           <button
                             type="button"
@@ -858,9 +878,13 @@ export default function JobDetail() {
                           <p className="text-sm text-red-700">{cvError}</p>
                         </div>
                       )}
+                      {!cvError && cvFileName && (
+                        <div className="mt-2 p-2 bg-blue-50 border border-blue-200 rounded-sm">
+                          <p className="text-xs text-blue-700">Your CV has been analyzed and form fields have been pre-filled. You can edit any information as needed.</p>
+                        </div>
+                      )}
                     </div>
 
-                    {/* CAPTCHA Verification */}
                     <div className="bg-white p-3 rounded-sm border-2 border-gray-300">
                       <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Verification *
@@ -877,24 +901,26 @@ export default function JobDetail() {
                           I'm not a robot
                         </label>
                       </div>
+                      <p className="text-xs text-gray-500 mt-2">
+                        This site is protected by reCAPTCHA and the Google <a href="#" className="text-[#C1121F] hover:underline">Privacy Policy</a> and <a href="#" className="text-[#C1121F] hover:underline">Terms of Service</a> apply.
+                      </p>
                     </div>
 
                     {error && (
-                      <div className="p-3 bg-red-50 border border-red-200 rounded-sm text-red-700 text-sm text-center">
-                        {error}
+                      <div className="p-3 bg-red-50 border border-red-200 rounded-sm">
+                        <p className="text-sm text-red-700">{error}</p>
                       </div>
                     )}
 
-                    {/* Submit Button */}
                     <button
                       type="submit"
-                      className="w-full btn-secondary"
+                      className="w-full bg-[#C1121F] text-white font-bold py-3 rounded-sm hover:bg-[#A00D1A] transition-colors"
                     >
                       Submit Application
                     </button>
 
                     <p className="text-xs text-gray-600 text-center">
-                      By applying, you agree to our terms and conditions.
+                      By applying, you agree to our <a href="/terms" className="text-[#C1121F] hover:underline">terms and conditions</a>.
                     </p>
                   </form>
                 )}
@@ -904,32 +930,28 @@ export default function JobDetail() {
         </div>
       </section>
 
-      {/* Similar Jobs */}
-      <section className="py-16 md:py-24 bg-[#F2F3F5]">
+      <section className="py-16 md:py-24 bg-gray-50">
         <div className="container">
-          <h2 className="text-4xl font-bold text-[#0A1F44] mb-12 text-center">Similar Opportunities</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <h2 className="text-3xl font-bold text-[#0A1F44] mb-12 text-center">Similar Opportunities</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {Object.values(jobListings)
               .filter(j => j.sector === job.sector && j.id !== job.id)
               .slice(0, 3)
               .map(similarJob => (
-                <a
-                  key={similarJob.id}
-                  href={`/job/${similarJob.id}`}
-                  className="bg-white p-6 rounded-sm shadow-premium hover:shadow-lg transition-shadow duration-300"
-                >
-                  <div className="inline-block px-3 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm mb-4">
-                    {similarJob.sectorLabel.split(' ')[1]}
+                <a key={similarJob.id} href={`/job/${similarJob.id}`} className="bg-white p-6 rounded-sm border border-gray-200 hover:shadow-lg transition-shadow">
+                  <div className="flex items-center gap-2 mb-3">
+                    <span className="inline-block px-2 py-1 bg-[#0A1F44] text-white text-xs font-semibold rounded-sm">
+                      {similarJob.sectorLabel.split(' ')[1]}
+                    </span>
+                    <span className="inline-block px-2 py-1 bg-gray-100 text-gray-700 text-xs font-semibold rounded-sm">
+                      {similarJob.type}
+                    </span>
                   </div>
-                  <h3 className="text-xl font-bold text-[#0A1F44] mb-2">
-                    {similarJob.title}
-                  </h3>
-                  <p className="text-gray-600 text-sm mb-4 line-clamp-2">
-                    {similarJob.description}
-                  </p>
-                  <div className="flex items-center gap-2 text-sm text-gray-600">
-                    <MapPin size={14} className="text-[#C1121F]" />
-                    {similarJob.location}
+                  <h3 className="text-lg font-bold text-[#0A1F44] mb-2">{similarJob.title}</h3>
+                  <p className="text-sm text-gray-600 mb-3">{similarJob.description}</p>
+                  <div className="flex items-center justify-between text-sm">
+                    <span className="text-gray-500">{similarJob.location}</span>
+                    <span className="text-[#C1121F] font-semibold">{similarJob.salary}</span>
                   </div>
                 </a>
               ))}
