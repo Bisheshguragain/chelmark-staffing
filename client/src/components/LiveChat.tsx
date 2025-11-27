@@ -14,9 +14,56 @@ interface Message {
   timestamp: Date;
 }
 
+interface QuickReply {
+  id: string;
+  label: string;
+  message: string;
+  response: string;
+}
+
+const QUICK_REPLIES: QuickReply[] = [
+  {
+    id: 'compliance-time',
+    label: '⏱️ Compliance Timeline',
+    message: 'How long does the compliance process take?',
+    response: 'The compliance process typically takes 2-4 weeks from initial application to final approval. This includes DBS checks (5-10 working days), reference verification (3-5 days), and health screening (2-3 days). Some checks may run in parallel to expedite the process. We\'ll keep you updated throughout.',
+  },
+  {
+    id: 'job-sectors',
+    label: '🏢 Our Sectors',
+    message: 'What sectors do you work in?',
+    response: 'We specialize in six key sectors: Care, Education, Facilities Management, Security, Hospitality, and Technology. Each sector has specific compliance requirements and opportunities. Which sector interests you most?',
+  },
+  {
+    id: 'dbs-check',
+    label: '🔍 DBS Checks',
+    message: 'Do I need a DBS check?',
+    response: 'Yes, DBS checks are required for most roles, especially those involving vulnerable individuals or sensitive environments. The type of DBS check depends on your sector: Enhanced DBS for Care/Education/Security, Standard DBS for others. We\'ll guide you through the entire process.',
+  },
+  {
+    id: 'apply-now',
+    label: '📝 How to Apply',
+    message: 'How do I apply for a job?',
+    response: 'Applying is easy! Browse our job listings, click on a role that interests you, and fill out the application form. You\'ll need to provide your CV, contact details, and relevant experience. Our team will review your application and contact you within 2-3 business days.',
+  },
+  {
+    id: 'contact-info',
+    label: '📞 Contact Details',
+    message: 'How can I contact you?',
+    response: 'You can reach us in several ways: Call us at 0121 269 0130, email info@chelmark.co.uk, or use this chat. Our support team is available Monday-Friday, 9am-5pm. For urgent matters, calling is the fastest option.',
+  },
+  {
+    id: 'candidate-employer',
+    label: '👥 Are you a Candidate or Employer?',
+    message: 'I\'m looking to hire staff',
+    response: 'Great! We work with employers across all sectors. We can help you find qualified professionals for your specific needs. Please contact us at info@chelmark.co.uk or call 0121 269 0130 to discuss your staffing requirements. Our team will provide a tailored solution.',
+  },
+];
+
 export default function LiveChat() {
   const [isOpen, setIsOpen] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
+  const [showQuickReplies, setShowQuickReplies] = useState(true);
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
@@ -37,6 +84,33 @@ export default function LiveChat() {
     scrollToBottom();
   }, [messages]);
 
+  const handleQuickReply = (quickReply: QuickReply) => {
+    // Add user message
+    const userMessage: Message = {
+      id: Date.now().toString(),
+      text: quickReply.message,
+      sender: 'user',
+      timestamp: new Date(),
+    };
+
+    setMessages((prev) => [...prev, userMessage]);
+    setShowQuickReplies(false);
+    setIsTyping(true);
+
+    // Simulate agent response with the quick reply answer
+    setTimeout(() => {
+      const agentMessage: Message = {
+        id: (Date.now() + 1).toString(),
+        text: quickReply.response,
+        sender: 'agent',
+        timestamp: new Date(),
+      };
+
+      setMessages((prev) => [...prev, agentMessage]);
+      setIsTyping(false);
+    }, 1500);
+  };
+
   const handleSendMessage = () => {
     if (inputValue.trim() === '') return;
 
@@ -50,6 +124,7 @@ export default function LiveChat() {
 
     setMessages((prev) => [...prev, userMessage]);
     setInputValue('');
+    setShowQuickReplies(false);
     setIsTyping(true);
 
     // Simulate agent response after a delay
@@ -125,6 +200,24 @@ export default function LiveChat() {
       {!isMinimized && (
         <>
           <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-gray-50">
+            {/* Quick Replies Section */}
+            {showQuickReplies && messages.length === 1 && (
+              <div className="space-y-2">
+                <p className="text-xs font-semibold text-gray-600 px-2">Quick Answers:</p>
+                <div className="grid grid-cols-1 gap-2">
+                  {QUICK_REPLIES.map((quickReply) => (
+                    <button
+                      key={quickReply.id}
+                      onClick={() => handleQuickReply(quickReply)}
+                      className="text-left p-3 bg-white border border-gray-200 rounded-lg hover:bg-blue-50 hover:border-[#0A1F44] transition-all duration-200 text-sm font-medium text-gray-700 hover:text-[#0A1F44]"
+                    >
+                      {quickReply.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
             {messages.map((message) => (
               <div
                 key={message.id}
