@@ -23,25 +23,25 @@ export default function Header() {
       <div className="bg-[#0A1F44] border-b border-white/10">
         <div className="container">
           {/* Desktop Layout - Full width info bar */}
-          <div className="hidden sm:flex items-center justify-start py-3 text-xs sm:text-sm gap-8 flex-wrap">
+          <div className="hidden sm:flex items-center justify-start py-3 text-sm sm:text-base gap-8 flex-wrap">
             <a href="tel:01212690130" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors whitespace-nowrap">
-              <Phone size={16} className="text-[#C1121F] flex-shrink-0" />
+              <Phone size={18} className="text-[#C1121F] flex-shrink-0" />
               <span className="font-semibold">0121 269 0130</span>
             </a>
             <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-2 text-gray-200 hover:text-[#C1121F] transition-colors whitespace-nowrap">
-              <Mail size={16} className="text-[#C1121F] flex-shrink-0" />
+              <Mail size={18} className="text-[#C1121F] flex-shrink-0" />
               <span className="font-semibold">info@chelmark.co.uk</span>
             </a>
           </div>
 
           {/* Mobile Layout - Compact info bar */}
-          <div className="sm:hidden py-2 flex items-center justify-start gap-4 flex-wrap">
-            <a href="tel:01212690130" className="flex items-center gap-1 text-gray-200 hover:text-[#C1121F] transition-colors text-xs">
-              <Phone size={14} className="text-[#C1121F]" />
+          <div className="sm:hidden py-3 flex items-center justify-start gap-4 flex-wrap">
+            <a href="tel:01212690130" className="flex items-center gap-1 text-gray-200 hover:text-[#C1121F] transition-colors text-sm">
+              <Phone size={16} className="text-[#C1121F]" />
               <span className="font-semibold">0121 269 0130</span>
             </a>
-            <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-1 text-gray-200 hover:text-[#C1121F] transition-colors text-xs">
-              <Mail size={14} className="text-[#C1121F]" />
+            <a href="mailto:info@chelmark.co.uk" className="flex items-center gap-1 text-gray-200 hover:text-[#C1121F] transition-colors text-sm">
+              <Mail size={16} className="text-[#C1121F]" />
               <span className="font-semibold">info@chelmark.co.uk</span>
             </a>
           </div>
@@ -52,7 +52,7 @@ export default function Header() {
       <div className="container flex items-center justify-between py-4 md:py-5">
         {/* Logo */}
         <a href="/" className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity">
-          <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-12 sm:h-14 w-auto object-contain" />
+          <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-16 sm:h-20 w-auto object-contain" />
         </a>
 
         {/* Desktop Navigation */}
