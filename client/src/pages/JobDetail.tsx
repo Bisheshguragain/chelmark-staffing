@@ -1,9 +1,11 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { MapPin, Briefcase, Clock, DollarSign, CheckCircle, ArrowLeft, Share2, Loader } from 'lucide-react';
+import { MapPin, Briefcase, Clock, DollarSign, CheckCircle, ArrowLeft, Share2, Loader2 } from 'lucide-react';
 import { useState } from 'react';
 import { useLocation } from 'wouter';
 import { parseCVData } from '@/lib/cvExtractor';
+import { sendJobApplicationEmail } from '@/lib/emailService';
+import { toast } from 'sonner';
 
 /**
  * Job Detail Page - Chelmark Staffing
@@ -586,6 +588,7 @@ export default function JobDetail() {
   };
 
   const handleCaptchaChange = (token: string) => {
+  const [isLoading, setIsLoading] = useState(false);
     setCaptchaToken(token);
   };
 
@@ -830,7 +833,7 @@ export default function JobDetail() {
                           <div className="text-center">
                             {isExtracting ? (
                               <>
-                                <Loader className="mx-auto h-12 w-12 text-[#C1121F] animate-spin" />
+                                <Loader2 className="mx-auto h-12 w-12 text-[#C1121F] animate-spin" />
                                 <p className="mt-2 text-sm text-gray-600 font-semibold">Extracting CV information...</p>
                                 <p className="text-xs text-gray-500 mt-1">Please wait while we analyze your CV</p>
                               </>

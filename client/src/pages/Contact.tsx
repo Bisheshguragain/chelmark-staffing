@@ -1,15 +1,18 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Phone, Mail, MapPin, Clock, Users, Briefcase } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Users, Briefcase, Loader2 } from 'lucide-react';
 import { useState } from 'react';
+import { sendContactEmail } from '@/lib/emailService';
+import { toast } from 'sonner';
 
 /**
  * Contact Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
- * Dual-purpose contact form for Candidates and Employers with clear routing
+ * Dual-purpose contact form for Candidates and Employers with EmailJS integration
  */
 export default function Contact() {
   const [contactType, setContactType] = useState<'candidate' | 'employer' | null>(null);
+  const [isLoading, setIsLoading] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -17,57 +20,59 @@ export default function Contact() {
     company: '',
     sector: '',
     message: '',
+    captchaChecked: false,
   });
-
-  const [captchaToken, setCaptchaToken] = useState('');
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
-  const handleCaptchaChange = (token: string) => {
-    setCaptchaToken(token);
+  const handleCaptchaChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setFormData(prev => ({ ...prev, captchaChecked: e.target.checked }));
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
-    // Validate CAPTCHA
-    if (!captchaToken) {
-      setError('Please complete the CAPTCHA verification');
+    if (!contactType) {
+      toast.error('Please select whether you are a Candidate or Employer');
       return;
     }
 
-    // Validate required fields
-    if (!formData.name || !formData.email || !formData.phone) {
-      setError('Please fill in all required fields');
+    if (!formData.captchaChecked) {
+      toast.error('Please verify that you are not a robot');
       return;
     }
 
-    // In a real application, this would send data to a backend with CAPTCHA verification
-    // Email subject and routing would be determined by contactType
-    const emailSubject = contactType === 'candidate' 
-      ? `[CANDIDATE INQUIRY] ${formData.name} - ${formData.sector || 'General'}`
-      : `[EMPLOYER INQUIRY] ${formData.company || formData.name} - ${formData.sector || 'General'}`;
-    
-    console.log('Form submitted:', { 
-      contactType, 
-      formData, 
-      emailSubject,
-      routeTo: contactType === 'candidate' ? 'candidates@chelmark.co.uk' : 'employers@chelmark.co.uk'
-    });
-    
-    setSubmitted(true);
-    setError('');
-    setTimeout(() => {
-      setFormData({ name: '', email: '', phone: '', company: '', sector: '', message: '' });
-      setCaptchaToken('');
-      setSubmitted(false);
-      setContactType(null);
-    }, 3000);
+    if (!formData.name || !formData.email || !formData.phone || !formData.message) {
+      toast.error('Please fill in all required fields');
+      return;
+    }
+
+    setIsLoading(true);
+
+    try {
+      const result = await sendContactEmail(
+        formData.name,
+        formData.email,
+        formData.phone,
+        contactType,
+        formData.message
+      );
+
+      if (result.success) {
+        toast.success('Thank you! Your inquiry has been received. We will contact you within 24 hours.');
+        setFormData({ name: '', email: '', phone: '', company: '', sector: '', message: '', captchaChecked: false });
+        setContactType(null);
+      } else {
+        toast.error('Failed to send inquiry. Please try again.');
+      }
+    } catch (error) {
+      toast.error('An error occurred. Please try again.');
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -207,23 +212,6 @@ export default function Contact() {
                 </button>
               </div>
 
-              {submitted && (
-                <div className="mb-6 p-4 bg-green-50 border-l-4 border-green-500 rounded">
-                  <p className="text-green-700 font-semibold">
-                    ✓ Thank you! Your {contactType === 'candidate' ? 'application' : 'inquiry'} has been received.
-                  </p>
-                  <p className="text-green-600 text-sm mt-1">
-                    We'll review your information and get back to you within 24 hours.
-                  </p>
-                </div>
-              )}
-
-              {error && (
-                <div className="mb-6 p-4 bg-red-50 border-l-4 border-red-500 rounded">
-                  <p className="text-red-700 font-semibold">{error}</p>
-                </div>
-              )}
-
               <form onSubmit={handleSubmit} className="bg-white p-8 rounded-sm shadow-premium">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                   {/* Name */}
@@ -274,8 +262,29 @@ export default function Contact() {
                     />
                   </div>
 
-                  {/* Company (Employer) or Sector (Candidate) */}
-                  {contactType === 'employer' ? (
+                  {/* Sector */}
+                  <div>
+                    <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
+                      Interested Sector
+                    </label>
+                    <select
+                      name="sector"
+                      value={formData.sector}
+                      onChange={handleChange}
+                      className="w-full px-4 py-3 border border-gray-300 rounded-sm focus:outline-none focus:border-[#C1121F] focus:ring-2 focus:ring-red-100"
+                    >
+                      <option value="">Select a sector...</option>
+                      <option value="Care">Chelmark Care</option>
+                      <option value="Education">Chelmark Education</option>
+                      <option value="FM">Chelmark FM</option>
+                      <option value="Security">Chelmark Security</option>
+                      <option value="Hospitality">Chelmark Hospitality</option>
+                      <option value="Technology">Chelmark Technology</option>
+                    </select>
+                  </div>
+
+                  {/* Company (Employer only) */}
+                  {contactType === 'employer' && (
                     <div>
                       <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
                         Company Name
@@ -289,104 +298,62 @@ export default function Contact() {
                         className="w-full px-4 py-3 border border-gray-300 rounded-sm focus:outline-none focus:border-[#C1121F] focus:ring-2 focus:ring-red-100"
                       />
                     </div>
-                  ) : (
-                    <div>
-                      <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
-                        Interested Sector
-                      </label>
-                      <select
-                        name="sector"
-                        value={formData.sector}
-                        onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-300 rounded-sm focus:outline-none focus:border-[#C1121F] focus:ring-2 focus:ring-red-100"
-                      >
-                        <option value="">Select a sector</option>
-                        <option value="care">Chelmark Care</option>
-                        <option value="education">Chelmark Education</option>
-                        <option value="fm">Chelmark FM</option>
-                        <option value="security">Chelmark Security</option>
-                        <option value="hospitality">Chelmark Hospitality</option>
-                        <option value="technology">Chelmark Technology</option>
-                      </select>
-                    </div>
                   )}
                 </div>
-
-                {/* Sector (Employer) */}
-                {contactType === 'employer' && (
-                  <div className="mb-6">
-                    <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
-                      Sector(s) You Need Staff For
-                    </label>
-                    <select
-                      name="sector"
-                      value={formData.sector}
-                      onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-300 rounded-sm focus:outline-none focus:border-[#C1121F] focus:ring-2 focus:ring-red-100"
-                    >
-                      <option value="">Select sector(s)</option>
-                      <option value="care">Chelmark Care</option>
-                      <option value="education">Chelmark Education</option>
-                      <option value="fm">Chelmark FM</option>
-                      <option value="security">Chelmark Security</option>
-                      <option value="hospitality">Chelmark Hospitality</option>
-                      <option value="technology">Chelmark Technology</option>
-                      <option value="multiple">Multiple Sectors</option>
-                    </select>
-                  </div>
-                )}
 
                 {/* Message */}
                 <div className="mb-6">
                   <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
-                    {contactType === 'candidate' ? 'Tell us about yourself' : 'Tell us about your requirements'} *
+                    Message *
                   </label>
                   <textarea
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder={contactType === 'candidate' 
-                      ? 'Share your experience, skills, and what you\'re looking for...'
-                      : 'Describe your staffing needs, timeline, and any specific requirements...'}
+                    placeholder="Tell us more about your inquiry..."
                     rows={5}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-sm focus:outline-none focus:border-[#C1121F] focus:ring-2 focus:ring-red-100"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-sm focus:outline-none focus:border-[#C1121F] focus:ring-2 focus:ring-red-100 resize-none"
                     required
                   />
                 </div>
 
+                {/* Email Routing Info */}
+                <div className="mb-6 p-4 bg-blue-50 border-l-4 border-blue-500 rounded">
+                  <p className="text-sm text-blue-800">
+                    <strong>Email Routing:</strong> Your {contactType === 'candidate' ? 'application' : 'inquiry'} will be sent to <strong>info@chelmark.co.uk</strong> with subject line clearly marked as <strong>[{contactType === 'candidate' ? 'CANDIDATE INQUIRY' : 'EMPLOYER INQUIRY'}]</strong> for proper prioritization.
+                  </p>
+                </div>
+
                 {/* CAPTCHA */}
-                <div className="mb-6 p-4 border-2 border-gray-300 rounded-sm bg-gray-50">
-                  <label className="flex items-center">
-                    <input
-                      type="checkbox"
-                      checked={!!captchaToken}
-                      onChange={(e) => handleCaptchaChange(e.target.checked ? 'verified' : '')}
-                      className="w-5 h-5 text-[#C1121F] rounded focus:ring-2 focus:ring-red-200"
-                    />
-                    <span className="ml-3 text-gray-700">I'm not a robot</span>
+                <div className="mb-6 flex items-center gap-3 p-4 bg-gray-50 border border-gray-300 rounded-sm">
+                  <input
+                    type="checkbox"
+                    id="captcha"
+                    checked={formData.captchaChecked}
+                    onChange={handleCaptchaChange}
+                    className="w-5 h-5 cursor-pointer"
+                  />
+                  <label htmlFor="captcha" className="text-sm text-gray-700 cursor-pointer">
+                    I'm not a robot
                   </label>
-                  <p className="text-xs text-gray-500 mt-2">This site is protected by reCAPTCHA and the Google <a href="#" className="text-[#C1121F] hover:underline">Privacy Policy</a> and <a href="#" className="text-[#C1121F] hover:underline">Terms of Service</a> apply.</p>
                 </div>
 
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full bg-[#C1121F] text-white py-3 rounded-sm font-bold text-lg hover:bg-red-700 transition-colors duration-300"
+                  disabled={isLoading}
+                  className="w-full bg-[#C1121F] text-white py-3 rounded-sm font-semibold hover:bg-red-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
-                  {contactType === 'candidate' ? 'Submit Application' : 'Submit Inquiry'}
+                  {isLoading ? (
+                    <>
+                      <Loader2 size={20} className="animate-spin" />
+                      Sending...
+                    </>
+                  ) : (
+                    'Send Inquiry'
+                  )}
                 </button>
-
-                <p className="text-xs text-gray-500 text-center mt-4">
-                  By submitting, you agree to our <a href="/terms" className="text-[#C1121F] hover:underline">Terms of Business</a> and <a href="/privacy" className="text-[#C1121F] hover:underline">Privacy Policy</a>.
-                </p>
               </form>
-
-              {/* Email Routing Info */}
-              <div className="mt-8 p-6 bg-blue-50 border-l-4 border-blue-500 rounded">
-                <p className="text-sm text-blue-700">
-                  <span className="font-semibold">Email Routing:</span> Your {contactType === 'candidate' ? 'application' : 'inquiry'} will be sent to our {contactType === 'candidate' ? 'Candidates' : 'Employers'} team at <span className="font-mono text-blue-900">{contactType === 'candidate' ? 'candidates@chelmark.co.uk' : 'employers@chelmark.co.uk'}</span> with the subject line clearly marked as <span className="font-mono text-blue-900">[{contactType === 'candidate' ? 'CANDIDATE' : 'EMPLOYER'} INQUIRY]</span> for proper prioritization.
-                </p>
-              </div>
             </div>
           </div>
         </section>
