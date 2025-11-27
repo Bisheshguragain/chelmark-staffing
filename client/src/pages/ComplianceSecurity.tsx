@@ -1,0 +1,223 @@
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
+
+/**
+ * Compliance Page - Chelmark Security
+ * Design: Corporate Minimalism with Strategic Boldness
+ * Detailed compliance requirements for Security sector
+ */
+export default function ComplianceSecurity() {
+  const requirements = [
+    {
+      category: 'Enhanced DBS Check',
+      description: 'Disclosure and Barring Service (DBS) Enhanced Check is mandatory for all security professionals.',
+      items: ['Enhanced DBS Certificate', 'Barred List Check', 'Overseas Police Certificate (if applicable)', 'Valid for 3 years'],
+    },
+    {
+      category: 'SIA Licence',
+      description: 'Security Industry Authority (SIA) licence is a legal requirement for most security roles in the UK.',
+      items: ['Valid SIA Licence (Door Supervisor, Security Guard, or Event Security)', 'Approved training provider certification', 'Licence renewal tracking', 'Compliance with SIA Code of Conduct'],
+    },
+    {
+      category: 'Security Training & Qualifications',
+      description: 'Comprehensive security training and industry-recognized qualifications.',
+      items: ['Level 2 Door Supervision (if applicable)', 'Level 2 Security Guarding', 'First Aid at Work certification', 'Conflict Management training'],
+    },
+    {
+      category: 'Identity & Right to Work',
+      description: 'Proof of identity and authorization to work in the UK.',
+      items: ['Valid Passport or Driving License', 'Proof of Address (utility bill, council tax)', 'National Insurance Number verification', 'Right to Work in UK verification'],
+    },
+    {
+      category: 'References & Employment History',
+      description: 'Verified references from previous employers confirm professional competence and reliability.',
+      items: ['Minimum 2 professional references', '5-year employment history', 'Explanation of any gaps in employment', 'Previous security experience verification'],
+    },
+    {
+      category: 'Health & Fitness Assessment',
+      description: 'Physical and mental fitness assessment for security roles.',
+      items: ['Occupational Health Assessment', 'Physical fitness evaluation', 'Medical fitness declaration', 'Mental health & wellbeing assessment'],
+    },
+  ];
+
+  const regulatoryBodies = [
+    {
+      name: 'Security Industry Authority (SIA)',
+      description: 'Regulates the private security industry in the UK',
+      link: 'https://www.sia.homeoffice.gov.uk',
+    },
+    {
+      name: 'Disclosure and Barring Service (DBS)',
+      description: 'Provides criminal record checks and manages barred lists',
+      link: 'https://www.gov.uk/government/organisations/disclosure-and-barring-service',
+    },
+    {
+      name: 'Health and Safety Executive (HSE)',
+      description: 'Enforces health and safety regulations in workplaces',
+      link: 'https://www.hse.gov.uk',
+    },
+    {
+      name: 'British Security Industry Association (BSIA)',
+      description: 'Trade body representing the security industry',
+      link: 'https://www.bsia.co.uk',
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-white">
+      <Header />
+
+      {/* Hero Section */}
+      <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
+        <div className="container">
+          <div className="max-w-3xl">
+            <div className="inline-block px-4 py-2 bg-[#C1121F] rounded-sm text-sm font-semibold mb-4">
+              Compliance Standards
+            </div>
+            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
+              Chelmark Security<br />
+              <span className="text-[#C1121F]">Compliance Requirements</span>
+            </h1>
+            <p className="text-lg text-gray-300">
+              Rigorous compliance standards ensuring all security professionals meet SIA, DBS, and industry-specific requirements for professional security services.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Content */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container max-w-4xl">
+          {/* Overview */}
+          <div className="mb-16 p-8 bg-red-50 border-l-4 border-[#C1121F] rounded-sm">
+            <div className="flex gap-4">
+              <Shield size={32} className="text-[#C1121F] flex-shrink-0 mt-1" />
+              <div>
+                <h2 className="text-2xl font-bold text-[#0A1F44] mb-3">Our Commitment to Excellence</h2>
+                <p className="text-gray-700 leading-relaxed">
+                  Chelmark Security maintains the highest compliance standards to ensure professional, reliable, and trustworthy security services. Every professional undergoes rigorous vetting, enhanced DBS checks, and verification of SIA licensing and security qualifications. We exceed SIA standards and follow best practices set by the British Security Industry Association.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Requirements Grid */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Mandatory Requirements</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {requirements.map((req, index) => (
+                <div key={index} className="p-8 bg-white border border-gray-200 rounded-sm shadow-premium hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-4 mb-4">
+                    <CheckCircle size={28} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                    <h3 className="text-xl font-bold text-[#0A1F44]">{req.category}</h3>
+                  </div>
+                  <p className="text-gray-600 text-sm mb-4">{req.description}</p>
+                  <ul className="space-y-2">
+                    {req.items.map((item, idx) => (
+                      <li key={idx} className="flex items-center gap-2 text-sm text-gray-700">
+                        <div className="w-1.5 h-1.5 bg-[#C1121F] rounded-full"></div>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Regulatory Bodies */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Regulatory Bodies & Standards</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {regulatoryBodies.map((body, index) => (
+                <a
+                  key={index}
+                  href={body.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-6 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white rounded-sm shadow-premium hover:shadow-lg transition-all duration-300 group"
+                >
+                  <div className="flex items-start justify-between mb-3">
+                    <h3 className="text-lg font-bold">{body.name}</h3>
+                    <AlertCircle size={24} className="text-[#C1121F] group-hover:scale-110 transition-transform" />
+                  </div>
+                  <p className="text-gray-300 text-sm">{body.description}</p>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Key Policies */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Key Policies & Procedures</h2>
+            <div className="space-y-6">
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">SIA Licensing & Compliance</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  All security professionals maintain current SIA licensing and comply with the SIA Code of Conduct. We monitor licence expiry dates and ensure continuous compliance with SIA regulations.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Professional Conduct & Ethics</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  All professionals adhere to strict codes of professional conduct, including appropriate use of force, conflict resolution, and ethical decision-making in security situations.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Health & Safety Compliance</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  Comprehensive health and safety training covering risk assessment, incident reporting, emergency procedures, and compliance with HSE regulations in security operations.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Data Protection & Confidentiality</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  Strict adherence to GDPR and Data Protection Act 2018. All professionals sign confidentiality agreements and receive training on handling sensitive security information securely.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Equality & Diversity</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  Full compliance with Equality Act 2010. All professionals receive training on treating individuals with dignity and respect, regardless of protected characteristics.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* CTA Section */}
+          <div className="p-12 bg-gradient-to-r from-[#0A1F44] to-[#1A1A1A] text-white rounded-sm text-center">
+            <h2 className="text-3xl font-bold mb-4">Ready to Join Chelmark Security?</h2>
+            <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
+              Our rigorous compliance process ensures you're working in a professional, trustworthy security environment. Start your application today.
+            </p>
+            <a href="/contact" className="btn-secondary inline-block">
+              Apply Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}

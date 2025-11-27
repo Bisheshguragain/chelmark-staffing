@@ -6,7 +6,7 @@ import { useLocation } from 'wouter';
 import { parseCVData } from '@/lib/cvExtractor';
 
 /**
- * Job Detail Page - Chelmark Staffing Ltd
+ * Job Detail Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Detailed job information with application form
  * Enhanced with CV extraction and auto-fill functionality

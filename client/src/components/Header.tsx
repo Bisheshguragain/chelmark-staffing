@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Menu, X, Phone, Mail, MapPin } from 'lucide-react';
 
 /**
- * Header Component - Chelmark Staffing Ltd
+ * Header Component - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Two-tier header: top info bar with contact details (responsive), bottom with logo and navigation
  */

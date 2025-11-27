@@ -1,5 +1,5 @@
 /**
- * Privacy Policy Page - Chelmark Staffing Ltd
+ * Privacy Policy Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * ICO-compliant privacy policy for UK recruitment agency
  */
@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
           <section>
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">1. Introduction</h2>
             <p>
-              Chelmark Staffing Ltd ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website www.chelmark.co.uk and use our recruitment services.
+              Chelmark Staffing ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website www.chelmark.co.uk and use our recruitment services.
             </p>
             <p>
               We comply with the UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018. Please read this Privacy Policy carefully. If you do not agree with our policies and practices, please do not use our services.
@@ -166,7 +166,7 @@ export default function PrivacyPolicy() {
               If you have questions about this Privacy Policy or wish to exercise your data rights, please contact us:
             </p>
             <div className="bg-gray-50 p-6 rounded-lg mt-4">
-              <p className="font-semibold">Chelmark Staffing Ltd</p>
+              <p className="font-semibold">Chelmark Staffing</p>
               <p>Suite 20, Neals Corner</p>
               <p>2 Bath Road</p>
               <p>Hounslow, TW3 3HJ</p>

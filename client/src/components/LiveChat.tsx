@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { MessageCircle, X, Send, Minimize2, Maximize2 } from 'lucide-react';
 
 /**
- * Live Chat Widget Component - Chelmark Staffing Ltd
+ * Live Chat Widget Component - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Floating chat widget with professional messaging interface
  */

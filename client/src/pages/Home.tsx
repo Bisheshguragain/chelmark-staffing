@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import { ArrowRight, CheckCircle, Users, Zap, Shield } from 'lucide-react';
 
 /**
- * Home Page - Chelmark Staffing Ltd
+ * Home Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Hero section with asymmetric layout, sector cards, features, and CTA
  */
@@ -101,7 +101,7 @@ export default function Home() {
               </div>
               
               <p className="text-lg text-gray-300 max-w-lg">
-                Chelmark Staffing Ltd specializes in six key sectors—Care, Education, Facilities Management, Security, Hospitality, and Technology—delivering qualified professionals across the UK with institutional trust and operational speed.
+                Chelmark Staffing specializes in six key sectors—Care, Education, Facilities Management, Security, Hospitality, and Technology—delivering qualified professionals across the UK with institutional trust and operational speed.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
@@ -342,7 +342,7 @@ export default function Home() {
           </h2>
           
           <p className="text-lg text-gray-300 max-w-2xl mx-auto mb-8">
-            Contact Chelmark Staffing Ltd today. We're committed to rapid delivery and institutional compliance.
+            Contact Chelmark Staffing today. We're committed to rapid delivery and institutional compliance.
           </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">

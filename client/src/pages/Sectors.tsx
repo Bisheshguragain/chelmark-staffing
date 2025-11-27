@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import { CheckCircle, Users, Briefcase, TrendingUp } from 'lucide-react';
 
 /**
- * Sectors Page - Chelmark Staffing Ltd
+ * Sectors Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Detailed sector information and services
  */
@@ -218,9 +218,14 @@ export default function Sectors() {
                   </div>
 
                   {/* CTA */}
-                  <a href="/contact" className="btn-secondary mt-8 inline-block">
-                    Get Started with {sector.name.split(' ')[1]}
-                  </a>
+                  <div className="flex gap-3 mt-8">
+                    <a href="/contact" className="btn-primary inline-block flex-1">
+                      Get Started
+                    </a>
+                    <a href={`/compliance/${sector.id}`} className="btn-secondary inline-block flex-1">
+                      Compliance
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>

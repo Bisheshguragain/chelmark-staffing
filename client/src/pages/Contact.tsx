@@ -4,7 +4,7 @@ import { Phone, Mail, MapPin, Clock, Users, Briefcase } from 'lucide-react';
 import { useState } from 'react';
 
 /**
- * Contact Page - Chelmark Staffing Ltd
+ * Contact Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Dual-purpose contact form for Candidates and Employers with clear routing
  */
@@ -79,7 +79,7 @@ export default function Contact() {
         <div className="container text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6">Get in Touch</h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            Contact Chelmark Staffing Ltd for recruitment solutions across Care, Education, Facilities Management, Security, Hospitality, and Technology.
+            Contact Chelmark Staffing for recruitment solutions across Care, Education, Facilities Management, Security, Hospitality, and Technology.
           </p>
         </div>
       </section>

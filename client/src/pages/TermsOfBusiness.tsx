@@ -1,5 +1,5 @@
 /**
- * Terms of Business Page - Chelmark Staffing Ltd
+ * Terms of Business Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Standard terms of business for UK recruitment agency
  */
@@ -17,7 +17,7 @@ export default function TermsOfBusiness() {
           <section>
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">1. Introduction</h2>
             <p>
-              These Terms of Business ("Terms") govern the relationship between Chelmark Staffing Ltd ("Agency," "we," "us," "our") and candidates, employers, and users of our website ("you," "your"). By using our services, website, or applying for positions through Chelmark Staffing Ltd, you agree to be bound by these Terms.
+              These Terms of Business ("Terms") govern the relationship between Chelmark Staffing ("Agency," "we," "us," "our") and candidates, employers, and users of our website ("you," "your"). By using our services, website, or applying for positions through Chelmark Staffing, you agree to be bound by these Terms.
             </p>
             <p>
               If you do not agree with these Terms, please do not use our services. We reserve the right to modify these Terms at any time, with changes effective upon posting to our website.
@@ -28,7 +28,7 @@ export default function TermsOfBusiness() {
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">2. Services Provided</h2>
             <h3 className="text-xl font-semibold text-[#0A1F44] mt-4 mb-2">2.1 For Candidates</h3>
             <p>
-              Chelmark Staffing Ltd provides recruitment and staffing services to help candidates find employment opportunities in the following sectors: Care, Education, Facilities Management, Security, and Hospitality. Our services include:
+              Chelmark Staffing provides recruitment and staffing services to help candidates find employment opportunities in the following sectors: Care, Education, Facilities Management, Security, and Hospitality. Our services include:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>Job matching and placement services</li>
@@ -53,7 +53,7 @@ export default function TermsOfBusiness() {
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">3. Candidate Terms</h2>
             <h3 className="text-xl font-semibold text-[#0A1F44] mt-4 mb-2">3.1 Application and Registration</h3>
             <p>
-              By submitting a job application or registering with Chelmark Staffing Ltd, you confirm that:
+              By submitting a job application or registering with Chelmark Staffing, you confirm that:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>All information provided is accurate and truthful</li>
@@ -94,7 +94,7 @@ export default function TermsOfBusiness() {
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">4. Employer Terms</h2>
             <h3 className="text-xl font-semibold text-[#0A1F44] mt-4 mb-2">4.1 Engagement of Services</h3>
             <p>
-              By engaging Chelmark Staffing Ltd for recruitment services, you agree to:
+              By engaging Chelmark Staffing for recruitment services, you agree to:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>Provide accurate job specifications and requirements</li>
@@ -191,7 +191,7 @@ export default function TermsOfBusiness() {
               Employers may terminate service agreements with 30 days' written notice, except in cases of breach, which may result in immediate termination.
             </p>
 
-            <h3 className="text-xl font-semibold text-[#0A1F44] mt-4 mb-2">8.3 By Chelmark Staffing Ltd</h3>
+            <h3 className="text-xl font-semibold text-[#0A1F44] mt-4 mb-2">8.3 By Chelmark Staffing</h3>
             <p>
               We reserve the right to terminate services if:
             </p>
@@ -206,7 +206,7 @@ export default function TermsOfBusiness() {
           <section>
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">9. Intellectual Property</h2>
             <p>
-              All content on our website, including text, graphics, logos, and images, is the property of Chelmark Staffing Ltd or licensed to us. You may not reproduce, distribute, or transmit this content without our written permission.
+              All content on our website, including text, graphics, logos, and images, is the property of Chelmark Staffing or licensed to us. You may not reproduce, distribute, or transmit this content without our written permission.
             </p>
           </section>
 
@@ -243,7 +243,7 @@ export default function TermsOfBusiness() {
               If you have a complaint about our services, please contact us:
             </p>
             <div className="bg-gray-50 p-6 rounded-lg mt-4">
-              <p className="font-semibold">Chelmark Staffing Ltd</p>
+              <p className="font-semibold">Chelmark Staffing</p>
               <p>Suite 20, Neals Corner</p>
               <p>2 Bath Road</p>
               <p>Hounslow, TW3 3HJ</p>
@@ -262,7 +262,7 @@ export default function TermsOfBusiness() {
           <section>
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">13. Regulatory Compliance</h2>
             <p>
-              Chelmark Staffing Ltd operates in compliance with:
+              Chelmark Staffing operates in compliance with:
             </p>
             <ul className="list-disc pl-6 space-y-2">
               <li>Employment Agencies Act 1973</li>
@@ -284,7 +284,7 @@ export default function TermsOfBusiness() {
           <section>
             <h2 className="text-2xl font-bold text-[#0A1F44] mb-4">15. Contact Information</h2>
             <div className="bg-gray-50 p-6 rounded-lg">
-              <p className="font-semibold">Chelmark Staffing Ltd</p>
+              <p className="font-semibold">Chelmark Staffing</p>
               <p>Suite 20, Neals Corner</p>
               <p>2 Bath Road</p>
               <p>Hounslow, TW3 3HJ</p>

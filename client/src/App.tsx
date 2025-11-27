@@ -13,9 +13,15 @@ import JobDetail from "./pages/JobDetail";
 import About from "./pages/About";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfBusiness from "./pages/TermsOfBusiness";
+import ComplianceCare from "./pages/ComplianceCare";
+import ComplianceEducation from "./pages/ComplianceEducation";
+import ComplianceFM from "./pages/ComplianceFM";
+import ComplianceSecurity from "./pages/ComplianceSecurity";
+import ComplianceHospitality from "./pages/ComplianceHospitality";
+import ComplianceTechnology from "./pages/ComplianceTechnology";
 
 /**
- * Chelmark Staffing Ltd - App Theme Configuration
+ * Chelmark Staffing - App Theme Configuration
  * Design: Corporate Minimalism with Strategic Boldness
  * Light theme with Navy (#0A1F44) primary, Crimson Red (#C1121F) accents
  * Typography: Montserrat Bold for headings, Inter for body text
@@ -32,6 +38,12 @@ function Router() {
       <Route path={"/contact"} component={Contact} />
       <Route path={"/privacy"} component={PrivacyPolicy} />
       <Route path={"/terms"} component={TermsOfBusiness} />
+      <Route path={"/compliance/care"} component={ComplianceCare} />
+      <Route path={"/compliance/education"} component={ComplianceEducation} />
+      <Route path={"/compliance/fm"} component={ComplianceFM} />
+      <Route path={"/compliance/security"} component={ComplianceSecurity} />
+      <Route path={"/compliance/hospitality"} component={ComplianceHospitality} />
+      <Route path={"/compliance/technology"} component={ComplianceTechnology} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

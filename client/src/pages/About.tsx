@@ -3,7 +3,7 @@ import Footer from '@/components/Footer';
 import { Award, Users, Zap, Shield, TrendingUp, Clock, CheckCircle, ArrowRight } from 'lucide-react';
 
 /**
- * About Us Page - Chelmark Staffing Ltd
+ * About Us Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Employer-focused page showcasing why to choose Chelmark
  */
@@ -136,7 +136,7 @@ export default function About() {
               Why Leading Employers Choose Chelmark
             </h1>
             <p className="text-xl text-gray-200 mb-8 leading-relaxed">
-              Chelmark Staffing Ltd is the trusted partner for premium recruitment across the UK's most demanding sectors. We deliver qualified professionals, compliance assurance, and exceptional service.
+              Chelmark Staffing is the trusted partner for premium recruitment across the UK's most demanding sectors. We deliver qualified professionals, compliance assurance, and exceptional service.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <div className="text-center">
@@ -165,7 +165,7 @@ export default function About() {
                 Built on Trust. Driven by Excellence.
               </h2>
               <p className="text-gray-700 text-lg mb-6 leading-relaxed">
-                Chelmark Staffing Ltd was founded on a simple principle: exceptional staffing solutions require deep sector expertise, rigorous vetting, and genuine partnership with our clients.
+                Chelmark Staffing was founded on a simple principle: exceptional staffing solutions require deep sector expertise, rigorous vetting, and genuine partnership with our clients.
               </p>
               <p className="text-gray-700 text-lg mb-6 leading-relaxed">
                 Today, we're the go-to recruitment partner for hundreds of leading organizations across Care, Education, Facilities Management, Security, and Hospitality sectors. Our success is built on understanding your challenges and delivering solutions that work.

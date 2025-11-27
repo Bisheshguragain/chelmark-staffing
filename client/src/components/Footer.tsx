@@ -1,7 +1,7 @@
 import { Phone, Mail, MapPin, Linkedin, Twitter } from 'lucide-react';
 
 /**
- * Footer Component - Chelmark Staffing Ltd
+ * Footer Component - Chelmark Staffing
  * Design: Navy background with platinum accents, red highlights
  */
 export default function Footer() {
@@ -92,7 +92,7 @@ export default function Footer() {
         <div className="border-t border-white/10 pt-8 mb-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-gray-400 text-sm">
-              &copy; {currentYear} Chelmark Staffing Ltd. All rights reserved.
+              &copy; {currentYear} Chelmark Staffing. All rights reserved.
             </p>
             <div className="flex items-center gap-4">
               <a href="#" className="text-gray-400 hover:text-[#C1121F] transition-colors">
@@ -107,7 +107,7 @@ export default function Footer() {
 
         {/* Compliance Notice */}
         <div className="text-xs text-gray-400 text-center">
-          <p>Chelmark Staffing Ltd is committed to compliance and professional standards in recruitment.</p>
+          <p>Chelmark Staffing is committed to compliance and professional standards in recruitment.</p>
         </div>
       </div>
     </footer>

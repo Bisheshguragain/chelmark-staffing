@@ -4,7 +4,7 @@ import { Search, MapPin, Briefcase, Clock, Filter, X, ArrowRight } from 'lucide-
 import { useState, useMemo } from 'react';
 
 /**
- * Job Listings Page - Chelmark Staffing Ltd
+ * Job Listings Page - Chelmark Staffing
  * Design: Corporate Minimalism with Strategic Boldness
  * Searchable job board with sector filtering and detailed job information
  */

@@ -1,0 +1,223 @@
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
+
+/**
+ * Compliance Page - Chelmark Hospitality
+ * Design: Corporate Minimalism with Strategic Boldness
+ * Detailed compliance requirements for Hospitality sector
+ */
+export default function ComplianceHospitality() {
+  const requirements = [
+    {
+      category: 'Standard DBS Check',
+      description: 'Disclosure and Barring Service (DBS) Standard Check verifies criminal history for hospitality roles.',
+      items: ['Standard DBS Certificate', 'Criminal Record Check', 'Overseas Police Certificate (if applicable)', 'Valid for 3 years'],
+    },
+    {
+      category: 'Food Safety & Hygiene',
+      description: 'Essential food safety qualifications for hospitality professionals working with food.',
+      items: ['Level 2 Food Safety in Catering', 'HACCP awareness training', 'Allergen awareness training', 'Hygiene certification'],
+    },
+    {
+      category: 'Health & Safety Certification',
+      description: 'Comprehensive health and safety qualifications required for hospitality roles.',
+      items: ['Level 1 Health & Safety awareness', 'First Aid at Work certification', 'Fire Safety awareness', 'Manual Handling training'],
+    },
+    {
+      category: 'Identity & Right to Work',
+      description: 'Proof of identity and authorization to work in the UK.',
+      items: ['Valid Passport or Driving License', 'Proof of Address (utility bill, council tax)', 'National Insurance Number verification', 'Right to Work in UK verification'],
+    },
+    {
+      category: 'References & Employment History',
+      description: 'Verified references from previous employers confirm professional competence and reliability.',
+      items: ['Minimum 2 professional references', '5-year employment history', 'Explanation of any gaps in employment', 'Previous hospitality experience verification'],
+    },
+    {
+      category: 'Licensing & Permits',
+      description: 'Sector-specific licensing requirements for certain hospitality roles.',
+      items: ['Personal Licence (for bar/alcohol service)', 'Licensing Act 2003 awareness', 'Responsible Service of Alcohol training', 'Age verification responsibilities'],
+    },
+  ];
+
+  const regulatoryBodies = [
+    {
+      name: 'Environmental Health',
+      description: 'Local authority enforcement of food safety and health standards',
+      link: 'https://www.cieh.org',
+    },
+    {
+      name: 'Health and Safety Executive (HSE)',
+      description: 'Enforces health and safety regulations in workplaces',
+      link: 'https://www.hse.gov.uk',
+    },
+    {
+      name: 'Disclosure and Barring Service (DBS)',
+      description: 'Provides criminal record checks and manages barred lists',
+      link: 'https://www.gov.uk/government/organisations/disclosure-and-barring-service',
+    },
+    {
+      name: 'British Hospitality Association',
+      description: 'Trade body representing the hospitality industry',
+      link: 'https://www.bha.org.uk',
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-white">
+      <Header />
+
+      {/* Hero Section */}
+      <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
+        <div className="container">
+          <div className="max-w-3xl">
+            <div className="inline-block px-4 py-2 bg-[#C1121F] rounded-sm text-sm font-semibold mb-4">
+              Compliance Standards
+            </div>
+            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
+              Chelmark Hospitality<br />
+              <span className="text-[#C1121F]">Compliance Requirements</span>
+            </h1>
+            <p className="text-lg text-gray-300">
+              Comprehensive compliance standards ensuring all hospitality professionals meet food safety, health and safety, and licensing requirements for excellence in service.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Content */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container max-w-4xl">
+          {/* Overview */}
+          <div className="mb-16 p-8 bg-yellow-50 border-l-4 border-[#C1121F] rounded-sm">
+            <div className="flex gap-4">
+              <Shield size={32} className="text-[#C1121F] flex-shrink-0 mt-1" />
+              <div>
+                <h2 className="text-2xl font-bold text-[#0A1F44] mb-3">Our Commitment to Excellence</h2>
+                <p className="text-gray-700 leading-relaxed">
+                  Chelmark Hospitality maintains the highest compliance standards to ensure food safety, professional service, and exceptional guest experiences. Every professional undergoes rigorous vetting, DBS checks, and verification of food safety and health qualifications. We exceed environmental health standards and follow best practices set by the British Hospitality Association.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Requirements Grid */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Mandatory Requirements</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {requirements.map((req, index) => (
+                <div key={index} className="p-8 bg-white border border-gray-200 rounded-sm shadow-premium hover:shadow-lg transition-shadow">
+                  <div className="flex items-start gap-4 mb-4">
+                    <CheckCircle size={28} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                    <h3 className="text-xl font-bold text-[#0A1F44]">{req.category}</h3>
+                  </div>
+                  <p className="text-gray-600 text-sm mb-4">{req.description}</p>
+                  <ul className="space-y-2">
+                    {req.items.map((item, idx) => (
+                      <li key={idx} className="flex items-center gap-2 text-sm text-gray-700">
+                        <div className="w-1.5 h-1.5 bg-[#C1121F] rounded-full"></div>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Regulatory Bodies */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Regulatory Bodies & Standards</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              {regulatoryBodies.map((body, index) => (
+                <a
+                  key={index}
+                  href={body.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-6 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white rounded-sm shadow-premium hover:shadow-lg transition-all duration-300 group"
+                >
+                  <div className="flex items-start justify-between mb-3">
+                    <h3 className="text-lg font-bold">{body.name}</h3>
+                    <AlertCircle size={24} className="text-[#C1121F] group-hover:scale-110 transition-transform" />
+                  </div>
+                  <p className="text-gray-300 text-sm">{body.description}</p>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Key Policies */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Key Policies & Procedures</h2>
+            <div className="space-y-6">
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Food Safety & Hygiene</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  Comprehensive food safety training covering food handling, storage, preparation, and service in compliance with environmental health regulations and HACCP principles.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Allergen Awareness</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  All food service professionals receive allergen awareness training to identify, communicate, and prevent cross-contamination of allergens.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Responsible Service of Alcohol</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  All bar and beverage staff receive training on responsible alcohol service, age verification, and compliance with Licensing Act 2003 requirements.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Health & Safety Compliance</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  Comprehensive health and safety training covering kitchen safety, manual handling, fire safety, and emergency procedures in hospitality environments.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <div className="flex items-start gap-4 mb-3">
+                  <FileText size={24} className="text-[#C1121F] flex-shrink-0 mt-1" />
+                  <h3 className="text-xl font-bold text-[#0A1F44]">Professional Service Standards</h3>
+                </div>
+                <p className="text-gray-700 mb-3">
+                  All professionals maintain high standards of professionalism, customer service, and conduct in accordance with hospitality industry best practices.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* CTA Section */}
+          <div className="p-12 bg-gradient-to-r from-[#0A1F44] to-[#1A1A1A] text-white rounded-sm text-center">
+            <h2 className="text-3xl font-bold mb-4">Ready to Join Chelmark Hospitality?</h2>
+            <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
+              Our rigorous compliance process ensures you're working in a professional, safe hospitality environment. Start your application today.
+            </p>
+            <a href="/contact" className="btn-secondary inline-block">
+              Apply Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}
