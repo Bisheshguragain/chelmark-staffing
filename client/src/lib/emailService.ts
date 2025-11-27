@@ -120,41 +120,12 @@ async function sendJobApplicationWithCV(
   jobTitle: string,
   sector: string,
   experience: string,
-  cvFile: File
+  cvFile: File,
+  googleDriveLink?: string
 ) {
   try {
     // Convert file to base64
     const fileBase64 = await fileToBase64(cvFile);
-
-    // Upload CV to Google Drive via backend
-    let googleDriveLink = '';
-    try {
-      // Use fetch to call the tRPC endpoint directly
-      const uploadResponse = await fetch('/api/trpc/cv.upload', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          fileData: fileBase64,
-          fileName: cvFile.name,
-          mimeType: cvFile.type,
-          candidateName,
-          jobTitle,
-        }),
-      });
-
-      if (uploadResponse.ok) {
-        const result = await uploadResponse.json();
-        if (result.result?.data?.success && result.result?.data?.fileLink) {
-          googleDriveLink = result.result.data.fileLink;
-          console.log('CV uploaded to Google Drive:', googleDriveLink);
-        }
-      }
-    } catch (uploadError) {
-      console.error('Error uploading CV to Google Drive:', uploadError);
-      // Continue anyway - send email without Drive link
-    }
 
     // Build message with Google Drive link if available
     let message = `New Job Application\n\nCandidate Name: ${candidateName}\nEmail: ${candidateEmail}\nPhone: ${phone}\nJob Title: ${jobTitle}\nSector: ${sector}\n\nExperience:\n${experience}\n\nCV File: ${cvFile.name}`;
@@ -201,7 +172,8 @@ export async function sendJobApplicationEmail(
   jobTitle: string,
   sector: string,
   experience: string,
-  cvFile?: File
+  cvFile?: File,
+  googleDriveLink?: string
 ) {
   // Send confirmation to candidate with plain text template
   const candidateTextMessage = plainTextEmailTemplates.jobApplicationConfirmation(
@@ -229,7 +201,8 @@ export async function sendJobApplicationEmail(
       jobTitle,
       sector,
       experience,
-      cvFile
+      cvFile,
+      googleDriveLink
     );
   }
 

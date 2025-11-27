@@ -4,6 +4,7 @@ import { MapPin, Briefcase, Clock, CheckCircle, ArrowLeft, Share2, Loader2 } fro
 import { useState } from 'react';
 import { useLocation } from 'wouter';
 
+import { trpc } from "@/lib/trpc";
 import { sendJobApplicationEmail } from '@/lib/emailService';
 import { toast } from 'sonner';
 
@@ -558,6 +559,8 @@ export default function JobDetail() {
     setCaptchaToken(token);
   };
 
+  const cvUploadMutation = trpc.cv.upload.useMutation();
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     
@@ -575,7 +578,38 @@ export default function JobDetail() {
     setError('');
 
     try {
-      // Send application with CV attachment
+      let googleDriveLink = '';
+      
+      // Upload CV to Google Drive via tRPC
+      try {
+        const fileBase64 = await new Promise<string>((resolve, reject) => {
+          const reader = new FileReader();
+          reader.readAsDataURL(cvFile);
+          reader.onload = () => {
+            const result = reader.result as string;
+            const base64 = result.split(',')[1];
+            resolve(base64);
+          };
+          reader.onerror = error => reject(error);
+        });
+
+        const uploadResult = await cvUploadMutation.mutateAsync({
+          fileData: fileBase64,
+          fileName: cvFile.name,
+          mimeType: cvFile.type,
+          candidateName: formData.fullName,
+          jobTitle: job.title,
+        });
+
+        if (uploadResult.success && uploadResult.fileLink) {
+          googleDriveLink = uploadResult.fileLink;
+          console.log('CV uploaded to Google Drive:', googleDriveLink);
+        }
+      } catch (uploadError) {
+        console.error('Error uploading CV to Google Drive:', uploadError);
+      }
+
+      // Send application with CV attachment and Google Drive link
       await sendJobApplicationEmail(
         formData.fullName,
         formData.email,
@@ -583,7 +617,8 @@ export default function JobDetail() {
         job.title,
         job.sectorLabel,
         formData.experience,
-        cvFile
+        cvFile,
+        googleDriveLink
       );
 
       setSubmitted(true);
