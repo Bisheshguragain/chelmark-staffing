@@ -76,9 +76,11 @@ export default function Footer() {
               </div>
               <div className="flex items-start gap-2">
                 <MapPin size={18} className="text-[#C1121F] flex-shrink-0 mt-0.5" />
-                <span className="text-gray-300">
-                  West London, UK<br />
-                  Serving nationwide
+                <span className="text-gray-300 text-xs">
+                  Suite 20, Neals Corner<br />
+                  2 Bath Road<br />
+                  Hounslow, TW3 3HJ<br />
+                  <span className="text-gray-400 mt-2 block">Serving nationwide</span>
                 </span>
               </div>
             </div>

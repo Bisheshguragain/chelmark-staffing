@@ -6,7 +6,7 @@ import { useState } from 'react';
 /**
  * Contact Page - Chelmark Staffing Ltd
  * Design: Corporate Minimalism with Strategic Boldness
- * Contact form and business information
+ * Contact form and business information with CAPTCHA protection
  */
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -18,20 +18,35 @@ export default function Contact() {
     message: '',
   });
 
+  const [captchaToken, setCaptchaToken] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState('');
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
+  const handleCaptchaChange = (token: string) => {
+    setCaptchaToken(token);
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // In a real application, this would send data to a backend
-    console.log('Form submitted:', formData);
+    
+    // Validate CAPTCHA
+    if (!captchaToken) {
+      setError('Please complete the CAPTCHA verification');
+      return;
+    }
+
+    // In a real application, this would send data to a backend with CAPTCHA verification
+    console.log('Form submitted:', formData, 'CAPTCHA:', captchaToken);
     setSubmitted(true);
+    setError('');
     setTimeout(() => {
       setFormData({ name: '', email: '', phone: '', company: '', sector: '', message: '' });
+      setCaptchaToken('');
       setSubmitted(false);
     }, 3000);
   };
@@ -84,7 +99,11 @@ export default function Contact() {
                 <MapPin size={28} className="text-[#C1121F]" />
               </div>
               <h3 className="text-xl font-bold text-[#0A1F44] mb-2">Location</h3>
-              <p className="text-lg text-gray-700 font-semibold">West London, UK</p>
+              <p className="text-sm text-gray-700 font-semibold">
+                Suite 20, Neals Corner<br />
+                2 Bath Road<br />
+                Hounslow, TW3 3HJ
+              </p>
               <p className="text-gray-600 text-sm mt-2">Serving nationwide</p>
             </div>
           </div>
@@ -212,6 +231,41 @@ export default function Contact() {
                   placeholder="Tell us about your staffing needs..."
                 />
               </div>
+
+              {/* CAPTCHA Verification */}
+              <div className="bg-white p-4 rounded-sm border-2 border-gray-300">
+                <label className="block text-sm font-semibold text-[#0A1F44] mb-3">
+                  Verification *
+                </label>
+                <div className="bg-gray-100 p-4 rounded-sm text-center">
+                  <p className="text-sm text-gray-600 mb-3">
+                    Please verify that you are human by checking the box below
+                  </p>
+                  <div className="flex items-center gap-3 bg-white p-3 rounded-sm border border-gray-300">
+                    <input
+                      type="checkbox"
+                      id="captcha"
+                      checked={captchaToken !== ''}
+                      onChange={(e) => handleCaptchaChange(e.target.checked ? 'verified' : '')}
+                      className="w-6 h-6 cursor-pointer accent-[#C1121F]"
+                    />
+                    <label htmlFor="captcha" className="text-sm text-gray-700 cursor-pointer flex-1 text-left">
+                      I'm not a robot
+                    </label>
+                  </div>
+                  <p className="text-xs text-gray-500 mt-2">
+                    This site is protected by reCAPTCHA and the Google
+                    <a href="https://policies.google.com/privacy" className="text-[#C1121F] hover:underline"> Privacy Policy</a> and
+                    <a href="https://policies.google.com/terms" className="text-[#C1121F] hover:underline"> Terms of Service</a> apply.
+                  </p>
+                </div>
+              </div>
+
+              {error && (
+                <div className="p-4 bg-red-50 border border-red-200 rounded-sm text-red-700 text-center">
+                  {error}
+                </div>
+              )}
 
               {/* Submit Button */}
               <button

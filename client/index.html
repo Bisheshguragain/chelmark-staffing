@@ -6,9 +6,19 @@
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-        <title>Chelmark Staffing Ltd - Recruitment Agency | Care, Education, FM, Security, Hospitality</title>
-    <meta name="description" content="Chelmark Staffing Ltd: Premier UK recruitment agency specializing in Care, Education, Facilities Management, Security, and Hospitality staffing solutions." />
-    <meta name="keywords" content="recruitment, staffing, care, education, facilities management, security, hospitality, UK" />
+    <title>Chelmark Staffing Ltd - Recruitment Agency | Care, Education, FM, Security, Hospitality</title>
+    <meta name="description" content="Chelmark Staffing Ltd: Premier UK recruitment agency specializing in Care, Education, Facilities Management, Security, and Hospitality staffing. Rapid placements, compliance-first approach, nationwide coverage." />
+    <meta name="keywords" content="recruitment agency UK, staffing solutions, care staffing, education recruitment, facilities management, security staffing, hospitality jobs, UK recruitment, London staffing, Hounslow recruitment" />
+    <meta name="author" content="Chelmark Staffing Ltd" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Chelmark Staffing Ltd - UK Recruitment Agency" />
+    <meta property="og:description" content="Premier UK recruitment agency specializing in Care, Education, FM, Security, and Hospitality staffing solutions." />
+    <meta property="og:type" content="business.business" />
+    <meta property="og:url" content="https://www.chelmark.co.uk" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Chelmark Staffing Ltd - UK Recruitment Agency" />
+    <meta name="twitter:description" content="Premier UK recruitment agency specializing in Care, Education, FM, Security, and Hospitality staffing solutions." />
+    <link rel="canonical" href="https://www.chelmark.co.uk" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -17,6 +27,8 @@
   <body class="bg-white text-gray-900">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Local Business Schema -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -27,13 +39,42 @@
       "email": "info@chelmark.co.uk",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Suite 20, Neals Corner, 2 Bath Road",
+        "addressLocality": "Hounslow",
+        "postalCode": "TW3 3HJ",
         "addressCountry": "GB",
         "addressRegion": "England"
       },
       "areaServed": "GB",
-      "serviceType": "Recruitment Agency"
+      "serviceType": "Recruitment Agency",
+      "description": "Premier UK recruitment agency specializing in Care, Education, Facilities Management, Security, and Hospitality staffing solutions.",
+      "priceRange": "$$",
+      "image": "https://www.chelmark.co.uk/logo.png"
     }
     </script>
+
+    <!-- Organization Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Chelmark Staffing Ltd",
+      "url": "https://www.chelmark.co.uk",
+      "logo": "https://www.chelmark.co.uk/logo.png",
+      "description": "UK recruitment agency specializing in Care, Education, Facilities Management, Security, and Hospitality staffing.",
+      "sameAs": [
+        "https://www.linkedin.com/company/chelmark-staffing",
+        "https://www.twitter.com/chelmarkstaff"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "0121 269 0130",
+        "contactType": "Customer Service"
+      }
+    }
+    </script>
+
+    <!-- Analytics -->
     <script
       defer
       src="%VITE_ANALYTICS_ENDPOINT%/umami"

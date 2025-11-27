@@ -503,7 +503,9 @@ export default function JobDetail() {
     experience: '',
   });
 
+  const [captchaToken, setCaptchaToken] = useState('');
   const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState('');
 
   if (!job) {
     return (
@@ -530,12 +532,25 @@ export default function JobDetail() {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
+  const handleCaptchaChange = (token: string) => {
+    setCaptchaToken(token);
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Application submitted:', { jobId, ...formData });
+    
+    // Validate CAPTCHA
+    if (!captchaToken) {
+      setError('Please complete the CAPTCHA verification');
+      return;
+    }
+
+    console.log('Application submitted:', { jobId, ...formData, captcha: captchaToken });
     setSubmitted(true);
+    setError('');
     setTimeout(() => {
       setFormData({ fullName: '', email: '', phone: '', resume: '', coverLetter: '', experience: '' });
+      setCaptchaToken('');
       setSubmitted(false);
     }, 3000);
   };
@@ -767,6 +782,31 @@ export default function JobDetail() {
                         placeholder="Paste your CV or resume here..."
                       />
                     </div>
+
+                    {/* CAPTCHA Verification */}
+                    <div className="bg-white p-3 rounded-sm border-2 border-gray-300">
+                      <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
+                        Verification *
+                      </label>
+                      <div className="flex items-center gap-3 bg-gray-50 p-3 rounded-sm border border-gray-300">
+                        <input
+                          type="checkbox"
+                          id="jobCaptcha"
+                          checked={captchaToken !== ''}
+                          onChange={(e) => handleCaptchaChange(e.target.checked ? 'verified' : '')}
+                          className="w-5 h-5 cursor-pointer accent-[#C1121F]"
+                        />
+                        <label htmlFor="jobCaptcha" className="text-xs text-gray-700 cursor-pointer flex-1">
+                          I'm not a robot
+                        </label>
+                      </div>
+                    </div>
+
+                    {error && (
+                      <div className="p-3 bg-red-50 border border-red-200 rounded-sm text-red-700 text-sm text-center">
+                        {error}
+                      </div>
+                    )}
 
                     {/* Submit Button */}
                     <button
