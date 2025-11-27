@@ -204,6 +204,19 @@ export default function ComplianceSecurity() {
             </div>
           </div>
 
+          {/* Disclaimer Section */}
+          <div className="mb-16 p-8 bg-amber-50 border-l-4 border-amber-500 rounded-sm">
+            <div className="flex gap-4">
+              <AlertCircle size={24} className="text-amber-600 flex-shrink-0 mt-1" />
+              <div className="text-left">
+                <h3 className="text-lg font-bold text-amber-900 mb-2">Important Disclaimer</h3>
+                <p className="text-amber-800 leading-relaxed">
+                  The above information is provided for informational purposes only. Compliance requirements and checks may be changed according to specific client requirements, regulatory updates, and individual circumstances. Chelmark Staffing will provide detailed and updated compliance requirements during the recruitment process. Please contact us for the most current and specific compliance standards applicable to your role.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* CTA Section */}
           <div className="p-12 bg-gradient-to-r from-[#0A1F44] to-[#1A1A1A] text-white rounded-sm text-center">
             <h2 className="text-3xl font-bold mb-4">Ready to Join Chelmark Security?</h2>

@@ -17,7 +17,7 @@ export default function ComplianceCare() {
     {
       category: 'Care Certificate',
       description: 'The Care Certificate is a nationally recognized qualification demonstrating competence in care delivery.',
-      items: ['Level 2 Care Certificate (minimum)', 'First Aid at Work certification', 'Health & Safety awareness', 'Safeguarding training'],
+      items: ['Care Certificate', 'First Aid at Work certification', 'Health & Safety awareness', 'Safeguarding training'],
     },
     {
       category: 'Identity & Address Verification',
@@ -189,6 +189,19 @@ export default function ComplianceCare() {
                 </div>
                 <p className="text-gray-700 mb-3">
                   Full compliance with Equality Act 2010. All professionals receive training on treating individuals with dignity and respect, regardless of protected characteristics.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Disclaimer Section */}
+          <div className="mb-16 p-8 bg-amber-50 border-l-4 border-amber-500 rounded-sm">
+            <div className="flex gap-4">
+              <AlertCircle size={24} className="text-amber-600 flex-shrink-0 mt-1" />
+              <div className="text-left">
+                <h3 className="text-lg font-bold text-amber-900 mb-2">Important Disclaimer</h3>
+                <p className="text-amber-800 leading-relaxed">
+                  The above information is provided for informational purposes only. Compliance requirements and checks may be changed according to specific client requirements, regulatory updates, and individual circumstances. Chelmark Staffing will provide detailed and updated compliance requirements during the recruitment process. Please contact us for the most current and specific compliance standards applicable to your role.
                 </p>
               </div>
             </div>
