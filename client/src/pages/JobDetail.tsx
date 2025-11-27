@@ -503,6 +503,10 @@ export default function JobDetail() {
     experience: '',
   });
 
+  const [cvFile, setCvFile] = useState<File | null>(null);
+  const [cvFileName, setCvFileName] = useState('');
+  const [cvError, setCvError] = useState('');
+
   const [captchaToken, setCaptchaToken] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState('');
@@ -532,6 +536,32 @@ export default function JobDetail() {
     setFormData(prev => ({ ...prev, [name]: value }));
   };
 
+  const handleCVUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+
+    // Validate file type
+    const allowedTypes = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'text/plain'];
+    if (!allowedTypes.includes(file.type)) {
+      setCvError('Please upload a PDF, Word document, or text file');
+      setCvFile(null);
+      setCvFileName('');
+      return;
+    }
+
+    // Validate file size (max 5MB)
+    if (file.size > 5 * 1024 * 1024) {
+      setCvError('File size must be less than 5MB');
+      setCvFile(null);
+      setCvFileName('');
+      return;
+    }
+
+    setCvFile(file);
+    setCvFileName(file.name);
+    setCvError('');
+  };
+
   const handleCaptchaChange = (token: string) => {
     setCaptchaToken(token);
   };
@@ -545,11 +575,20 @@ export default function JobDetail() {
       return;
     }
 
-    console.log('Application submitted:', { jobId, ...formData, captcha: captchaToken });
+    // Validate CV file
+    if (!cvFile) {
+      setError('Please upload your CV');
+      return;
+    }
+
+    console.log('Application submitted:', { jobId, ...formData, cvFile: cvFile.name, captcha: captchaToken });
     setSubmitted(true);
     setError('');
     setTimeout(() => {
       setFormData({ fullName: '', email: '', phone: '', resume: '', coverLetter: '', experience: '' });
+      setCvFile(null);
+      setCvFileName('');
+      setCvError('');
       setCaptchaToken('');
       setSubmitted(false);
     }, 3000);
@@ -767,20 +806,58 @@ export default function JobDetail() {
                       />
                     </div>
 
-                    {/* Resume */}
+                    {/* Resume/CV Upload */}
                     <div>
-                      <label htmlFor="resume" className="block text-sm font-semibold text-[#0A1F44] mb-2">
-                        Resume/CV
+                      <label htmlFor="cvUpload" className="block text-sm font-semibold text-[#0A1F44] mb-2">
+                        Upload Your CV/Resume *
                       </label>
-                      <textarea
-                        id="resume"
-                        name="resume"
-                        value={formData.resume}
-                        onChange={handleChange}
-                        rows={3}
-                        className="w-full px-4 py-2 border border-gray-300 rounded-sm focus:outline-none focus:ring-2 focus:ring-[#C1121F] focus:border-transparent resize-none text-sm"
-                        placeholder="Paste your CV or resume here..."
-                      />
+                      <div className="relative">
+                        <input
+                          type="file"
+                          id="cvUpload"
+                          onChange={handleCVUpload}
+                          accept=".pdf,.doc,.docx,.txt"
+                          className="hidden"
+                        />
+                        <label htmlFor="cvUpload" className="flex items-center justify-center w-full px-4 py-8 border-2 border-dashed border-gray-300 rounded-sm bg-gray-50 cursor-pointer hover:bg-gray-100 hover:border-[#C1121F] transition-colors">
+                          <div className="text-center">
+                            <svg className="mx-auto h-12 w-12 text-gray-400" stroke="currentColor" fill="none" viewBox="0 0 48 48">
+                              <path d="M28 8H12a4 4 0 00-4 4v20a4 4 0 004 4h24a4 4 0 004-4V20m-8-12l-4-4m0 0l-4 4m4-4v12" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
+                            <p className="mt-2 text-sm text-gray-600">
+                              <span className="font-semibold text-[#C1121F]">Click to upload</span> or drag and drop
+                            </p>
+                            <p className="text-xs text-gray-500 mt-1">PDF, Word, or TXT (Max 5MB)</p>
+                          </div>
+                        </label>
+                      </div>
+                      {cvFileName && (
+                        <div className="mt-3 p-3 bg-green-50 border border-green-200 rounded-sm flex items-center justify-between">
+                          <div className="flex items-center gap-2">
+                            <svg className="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                              <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                            </svg>
+                            <span className="text-sm text-green-700 font-semibold">{cvFileName}</span>
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setCvFile(null);
+                              setCvFileName('');
+                              const input = document.getElementById('cvUpload') as HTMLInputElement;
+                              if (input) input.value = '';
+                            }}
+                            className="text-red-600 hover:text-red-800 font-semibold text-sm"
+                          >
+                            Remove
+                          </button>
+                        </div>
+                      )}
+                      {cvError && (
+                        <div className="mt-2 p-2 bg-red-50 border border-red-200 rounded-sm">
+                          <p className="text-sm text-red-700">{cvError}</p>
+                        </div>
+                      )}
                     </div>
 
                     {/* CAPTCHA Verification */}
