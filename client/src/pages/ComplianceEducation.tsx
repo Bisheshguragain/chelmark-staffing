@@ -204,6 +204,61 @@ export default function ComplianceEducation() {
             </div>
           </div>
 
+          {/* FAQ Section */}
+          <div className="mb-16">
+            <h2 className="text-4xl font-bold text-[#0A1F44] mb-12">Frequently Asked Questions</h2>
+            <div className="space-y-6">
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">How long does the compliance process take?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  The compliance process typically takes 2-4 weeks from initial application to final approval. This includes Enhanced DBS checks (5-10 working days), QTS verification (2-3 days), reference verification (3-5 days), and safeguarding training confirmation (1-2 days). We'll keep you updated throughout.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">Do I need QTS (Qualified Teacher Status)?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  Yes, QTS is required for most teaching positions in schools. We verify your QTS status through the Teaching Regulation Agency (TRA) database. If you're a newly qualified teacher or from overseas, we can guide you through the QTS application process. Some specialist roles may have alternative qualifications.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">What if I have a gap in my employment history?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  Employment gaps are common and not automatically disqualifying. We'll ask you to provide an explanation for any gaps exceeding 3 months. Reasons such as illness, further study, travel, or caring responsibilities are understood. We assess each situation individually and transparently.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">Can I teach while my DBS check is pending?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  No, Enhanced DBS clearance must be completed and verified before you can begin teaching in schools. This is a regulatory requirement to protect children. However, we can often arrange supply work in other sectors while your DBS is being processed.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">How often do I need to renew my DBS check?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  DBS Enhanced Checks are valid for 3 years. We'll remind you when renewal is due. Some schools may require more frequent checks (annually) depending on their specific requirements. We'll inform you of any additional requirements when placing you with a school.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">What if I have a previous conviction?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  Having a conviction doesn't automatically exclude you from teaching. We assess each case individually based on the nature, severity, and time elapsed since the offense. Some convictions may be filtered under the Rehabilitation of Offenders Act. We encourage you to disclose any convictions upfront so we can properly advise you.
+                </p>
+              </div>
+
+              <div className="p-8 bg-gray-50 rounded-sm border border-gray-200">
+                <h3 className="text-xl font-bold text-[#0A1F44] mb-3">Do I need to complete Prevent Duty training?</h3>
+                <p className="text-gray-700 leading-relaxed">
+                  Yes, Prevent Duty training is mandatory for all school staff. If you haven't completed it, we can provide guidance on accredited online courses. Most courses take 1-2 hours and cost between £10-30. Schools will often provide this training during induction if you haven't completed it beforehand.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* Disclaimer Section */}
           <div className="mb-16 p-8 bg-amber-50 border-l-4 border-amber-500 rounded-sm">
             <div className="flex gap-4">
