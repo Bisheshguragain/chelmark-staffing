@@ -28,7 +28,7 @@ const jobListings: Job[] = [
     title: 'Care Worker - Residential Home',
     sector: 'care',
     sectorLabel: 'Chelmark Care',
-    location: 'Birmingham, West Midlands',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'We are seeking compassionate and dedicated Care Workers for a well-established residential care home. You will provide direct care and support to elderly residents, ensuring their dignity and independence.',
     requirements: [
@@ -46,7 +46,7 @@ const jobListings: Job[] = [
     title: 'Registered Nurse - Hospital',
     sector: 'care',
     sectorLabel: 'Chelmark Care',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Join our team as a Registered Nurse in a busy NHS hospital. Provide high-quality patient care, work collaboratively with healthcare teams, and make a real difference in patients\' lives.',
     requirements: [
@@ -64,7 +64,7 @@ const jobListings: Job[] = [
     title: 'Primary School Teacher',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Manchester, Greater Manchester',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Seeking an enthusiastic Primary School Teacher to deliver engaging lessons across Key Stage 1 or 2. Create a positive learning environment and inspire young minds.',
     requirements: [
@@ -82,7 +82,7 @@ const jobListings: Job[] = [
     title: 'Teaching Assistant - Secondary School',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Leeds, West Yorkshire',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Support secondary school students in their learning journey. Work with teachers to deliver lessons, provide one-on-one support, and help create an inclusive classroom environment.',
     requirements: [
@@ -100,7 +100,7 @@ const jobListings: Job[] = [
     title: 'Facilities Manager - Corporate Office',
     sector: 'fm',
     sectorLabel: 'Chelmark FM',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Manage all aspects of facilities operations for a large corporate office. Oversee maintenance, cleaning, security, and vendor management to ensure a safe and efficient workplace.',
     requirements: [
@@ -118,7 +118,7 @@ const jobListings: Job[] = [
     title: 'Cleaner - Commercial Building',
     sector: 'fm',
     sectorLabel: 'Chelmark FM',
-    location: 'Bristol, South West',
+    location: 'Various UK Locations',
     type: 'Part-time',
     description: 'Join our cleaning team for a commercial office building. Maintain high standards of cleanliness in office spaces, restrooms, and common areas.',
     requirements: [
@@ -136,7 +136,7 @@ const jobListings: Job[] = [
     title: 'Security Guard - Corporate Building',
     sector: 'security',
     sectorLabel: 'Chelmark Security',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Provide professional security services for a prestigious corporate building. Monitor access, conduct patrols, respond to incidents, and maintain a safe environment.',
     requirements: [
@@ -172,7 +172,7 @@ const jobListings: Job[] = [
     title: 'Chef - Fine Dining Restaurant',
     sector: 'hospitality',
     sectorLabel: 'Chelmark Hospitality',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Lead our kitchen team in a prestigious fine dining establishment. Create exceptional dishes, manage food costs, and maintain the highest culinary standards.',
     requirements: [
@@ -190,7 +190,7 @@ const jobListings: Job[] = [
     title: 'Hotel Housekeeper',
     sector: 'hospitality',
     sectorLabel: 'Chelmark Hospitality',
-    location: 'Edinburgh, Scotland',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Maintain the highest standards of cleanliness and comfort in a luxury hotel. Prepare rooms, handle guest requests, and contribute to exceptional guest experiences.',
     requirements: [

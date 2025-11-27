@@ -35,7 +35,7 @@ const jobListings: Record<string, Job> = {
     title: 'Care Worker - Residential Home',
     sector: 'care',
     sectorLabel: 'Chelmark Care',
-    location: 'Birmingham, West Midlands',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'We are seeking compassionate and dedicated Care Workers for a well-established residential care home. You will provide direct care and support to elderly residents, ensuring their dignity and independence.',
     fullDescription: `We are seeking compassionate and dedicated Care Workers for a well-established residential care home in Birmingham. This is an excellent opportunity to join a supportive team and make a meaningful difference in the lives of elderly residents.
@@ -80,7 +80,7 @@ This role offers the chance to develop your skills in a professional setting wit
     title: 'Registered Nurse - Hospital',
     sector: 'care',
     sectorLabel: 'Chelmark Care',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Join our team as a Registered Nurse in a busy NHS hospital. Provide high-quality patient care, work collaboratively with healthcare teams, and make a real difference in patients\' lives.',
     fullDescription: `We are recruiting Registered Nurses for a busy NHS hospital in London. This is an exciting opportunity to work in a dynamic healthcare environment where you'll deliver high-quality patient care and contribute to positive patient outcomes.
@@ -125,7 +125,7 @@ This role offers exposure to diverse clinical experiences, ongoing professional 
     title: 'Primary School Teacher',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Manchester, Greater Manchester',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Inspire young minds as a Primary School Teacher. Lead engaging lessons, support student development, and create a positive learning environment.',
     fullDescription: `We are seeking an enthusiastic Primary School Teacher for a well-regarded primary school in Manchester. This is an excellent opportunity to make a real impact on children's education and development.
@@ -170,7 +170,7 @@ This role is ideal for a passionate educator looking to advance their career in 
     title: 'Teaching Assistant',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Support student learning and development as a Teaching Assistant. Work with teachers to create inclusive, engaging classroom experiences.',
     fullDescription: `We are recruiting Teaching Assistants for a progressive secondary school in London. This is a rewarding opportunity to support student learning and make a positive difference in young people's lives.
@@ -215,7 +215,7 @@ This position is ideal for someone passionate about education and committed to s
     title: 'Facilities Manager',
     sector: 'fm',
     sectorLabel: 'Chelmark FM',
-    location: 'Birmingham, West Midlands',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Manage facilities operations for a large corporate building. Oversee maintenance, health and safety, and vendor management.',
     fullDescription: `We are seeking an experienced Facilities Manager for a large corporate office in Birmingham. This is an excellent opportunity to lead facilities operations and ensure a safe, efficient working environment.
@@ -260,7 +260,7 @@ This role is ideal for a proactive professional with strong leadership and organ
     title: 'Commercial Cleaner',
     sector: 'fm',
     sectorLabel: 'Chelmark FM',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Part-time',
     description: 'Maintain cleanliness and hygiene standards in commercial buildings. Work as part of a professional cleaning team.',
     fullDescription: `We are recruiting Commercial Cleaners for various office buildings across London. This is a flexible opportunity to work with a professional cleaning team and maintain high standards of cleanliness.
@@ -305,7 +305,7 @@ This role is ideal for reliable, detail-oriented individuals seeking flexible wo
     title: 'Security Guard - Corporate Building',
     sector: 'security',
     sectorLabel: 'Chelmark Security',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Provide professional security services for a prestigious corporate building. Monitor access, conduct patrols, respond to incidents, and maintain a safe environment.',
     fullDescription: `We are recruiting Security Guards for a prestigious corporate building in London. This is an excellent opportunity to work in a professional security role where you'll make a real difference in maintaining safety and security.
@@ -395,7 +395,7 @@ This temporary role offers flexibility and the opportunity to work at prestigiou
     title: 'Chef - Fine Dining Restaurant',
     sector: 'hospitality',
     sectorLabel: 'Chelmark Hospitality',
-    location: 'London, Greater London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Lead our kitchen team in a prestigious fine dining establishment. Create exceptional dishes, manage food costs, and maintain the highest culinary standards.',
     fullDescription: `We are seeking an experienced Chef for a prestigious fine dining restaurant in London. This is an exciting opportunity to lead a kitchen team and showcase your culinary expertise in a world-class establishment.
@@ -440,7 +440,7 @@ This role is ideal for a passionate, creative chef looking to advance their care
     title: 'Hotel Housekeeper',
     sector: 'hospitality',
     sectorLabel: 'Chelmark Hospitality',
-    location: 'Edinburgh, Scotland',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Maintain high standards of cleanliness and guest comfort in a luxury hotel. Ensure guest rooms and common areas are immaculate.',
     fullDescription: `We are recruiting Hotel Housekeepers for a luxury hotel in Edinburgh. This is an excellent opportunity to work in a professional hospitality environment where attention to detail and guest service are paramount.
