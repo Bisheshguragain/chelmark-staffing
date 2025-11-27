@@ -26,8 +26,8 @@ import ComplianceTechnology from "./pages/ComplianceTechnology";
  * Light theme with Navy (#0A1F44) primary, Crimson Red (#C1121F) accents
  * Typography: Montserrat Bold for headings, Inter for body text
  */
-
 function Router() {
+  // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
       <Route path={"/"} component={Home} />

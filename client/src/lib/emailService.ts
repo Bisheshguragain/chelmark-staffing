@@ -195,7 +195,7 @@ export async function sendJobApplicationEmail(
   }
 
   // Fallback if no CV (shouldn't happen)
-  const teamTextMessage = plainTextEmailTemplates.jobApplicationNotification(
+  const teamTextMessage = plainTextEmailTemplates.jobApplicationNotificationWithDrive(
     candidateName,
     candidateEmail,
     phone,

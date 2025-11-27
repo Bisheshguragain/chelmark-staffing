@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { ArrowRight, CheckCircle, Users, Zap, Shield } from 'lucide-react';
+import { useAuth } from '@/_core/hooks/useAuth';
 
 /**
  * Home Page - Chelmark Staffing
@@ -8,6 +9,10 @@ import { ArrowRight, CheckCircle, Users, Zap, Shield } from 'lucide-react';
  * Hero section with asymmetric layout, sector cards, features, and CTA
  */
 export default function Home() {
+  // The userAuth hooks provides authentication state
+  // To implement login/logout functionality, simply call logout() or redirect to getLoginUrl()
+  let { user, loading, error, isAuthenticated, logout } = useAuth();
+
   const sectors = [
     {
       id: 'care',

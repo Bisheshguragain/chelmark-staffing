@@ -39,10 +39,10 @@ Office: Suite 20, Neals Corner, 2 Bath Road, Hounslow, TW3 3HJ
 Serving the UK with professional staffing solutions
   `,
 
-  /**
+/**
    * Job Application Notification Email - Sent to Recruitment Team
    */
-  jobApplicationNotification: (candidateName: string, candidateEmail: string, phone: string, jobTitle: string, sector: string, experience: string) => `
+  jobApplicationNotificationWithDrive: (candidateName: string, candidateEmail: string, phone: string, jobTitle: string, sector: string, experience: string, cvLink?: string) => `
 CHELMARK STAFFING - RECRUITMENT TEAM NOTIFICATION
 ==================================================
 
@@ -66,10 +66,14 @@ CANDIDATE EXPERIENCE
 ====================
 ${experience || 'No experience details provided'}
 
+CV DOCUMENT
+===========
+${cvLink ? `Google Drive Link: ${cvLink}` : 'CV file uploaded to Google Drive'}
+
 NEXT STEPS
 ==========
 1. Review candidate qualifications and experience
-2. Check CV and cover letter attachments
+2. Check CV in Google Drive
 3. Contact candidate if profile matches requirements
 4. Update application status in tracking system
 
