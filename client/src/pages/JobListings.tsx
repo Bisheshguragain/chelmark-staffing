@@ -208,7 +208,7 @@ const jobListings: Job[] = [
     title: 'SEN Teacher - Special Educational Needs',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Birmingham, Manchester, London',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'We are seeking a dedicated SEN Teacher to work with students with special educational needs. You will create individualized learning plans, adapt teaching methods, and provide inclusive education in a supportive environment. Work with students with diverse needs including autism, ADHD, and learning disabilities.',
     requirements: [
@@ -227,7 +227,7 @@ const jobListings: Job[] = [
     title: 'Higher-Level Teaching Assistant (HLTA)',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Leeds, Bristol, Liverpool',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Join our team as a Higher-Level Teaching Assistant supporting teachers in delivering high-quality education. Plan and deliver lessons under teacher supervision, assess student progress, and provide targeted support to individuals and small groups. Take on additional responsibilities including cover supervision.',
     requirements: [
@@ -246,7 +246,7 @@ const jobListings: Job[] = [
     title: 'Food Runner - High-Volume Restaurant',
     sector: 'hospitality',
     sectorLabel: 'Chelmark Hospitality',
-    location: 'London, Edinburgh, Cardiff',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Fast-paced Food Runner position in a busy restaurant environment. Deliver food from kitchen to tables efficiently, ensure order accuracy, assist servers, and maintain high standards of food presentation and customer service. Perfect for energetic individuals who thrive in dynamic settings.',
     requirements: [
@@ -265,7 +265,7 @@ const jobListings: Job[] = [
     title: 'School Administrator - Primary/Secondary',
     sector: 'education',
     sectorLabel: 'Chelmark Education',
-    location: 'Newcastle, Nottingham, Southampton',
+    location: 'Various UK Locations',
     type: 'Full-time',
     description: 'Provide essential administrative support to school leadership and staff. Manage student records, handle communications with parents, coordinate schedules, process admissions, and support daily school operations. Be the welcoming face of the school office and ensure smooth administrative processes.',
     requirements: [
