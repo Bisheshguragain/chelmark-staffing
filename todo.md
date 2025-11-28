@@ -5,3 +5,7 @@
 - [x] Ensure all candidate details are sent: name, email, phone, job title, sector, experience, cover letter, CV filename, CV link
 - [x] Simplify email service to use single formatted message
 - [x] Delete old emailTemplatesPlainText.ts file
+- [x] Create 5 new job listings: SEN Teacher, HLTA, Food Runner, School Admin, Secondary Teacher
+- [x] Add detailed job descriptions matching existing format
+- [x] Include various UK locations for each job
+- [x] Verify jobs display correctly on website
