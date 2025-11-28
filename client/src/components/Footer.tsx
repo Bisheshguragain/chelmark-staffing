@@ -14,7 +14,7 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <a href="/" className="inline-block mb-4 hover:opacity-80 transition-opacity">
-              <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-10 w-auto object-contain" />
+              <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-16 w-auto object-contain select-none pointer-events-none" onContextMenu={(e) => e.preventDefault()} draggable="false" />
             </a>
             <p className="text-gray-300 text-base mb-4">
               Premier UK recruitment agency specializing in five key sectors: Care, Education, Facilities Management, Security, and Hospitality.

@@ -7,18 +7,12 @@
 - [x] Simplify to EmailJS-only process
 - [x] Create GitHub repository
 - [x] Push code to GitHub
-
-## Static Site Conversion (for Netlify)
-- [ ] Remove unused backend server code
-- [ ] Remove tRPC dependencies from frontend
-- [ ] Remove authentication features (not needed)
-- [ ] Remove AI chat features (not needed)
-- [ ] Update build configuration for static-only deployment
-- [ ] Test static build locally
-- [ ] Deploy to Netlify
-- [ ] Verify all features work (job listings, applications, contact forms)
-
-## Current Tasks
 - [x] Increase footer font size for better readability
 - [x] Update all footer text (company description, links, contact info)
-- [ ] Test footer appearance and push to GitHub
+
+## Current Tasks
+- [x] Increase footer logo size (h-10 → h-16)
+- [x] Increase header menu font size (text-sm → text-base)
+- [x] Protect logos from being saved as images (both header and footer)
+- [x] Add CSS to prevent right-click and drag on logo images
+- [ ] Test all changes and save checkpoint

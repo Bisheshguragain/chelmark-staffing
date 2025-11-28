@@ -52,7 +52,7 @@ export default function Header() {
       <div className="container flex items-center justify-between py-4 md:py-5">
         {/* Logo */}
         <a href="/" className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity">
-          <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-16 sm:h-20 w-auto object-contain" />
+          <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-16 sm:h-20 w-auto object-contain select-none pointer-events-none" onContextMenu={(e) => e.preventDefault()} draggable="false" />
         </a>
 
         {/* Desktop Navigation */}
@@ -61,7 +61,7 @@ export default function Header() {
             <a
               key={link.label}
               href={link.href}
-              className="text-sm font-medium transition-colors duration-300 hover:text-[#C1121F]"
+              className="text-base font-medium transition-colors duration-300 hover:text-[#C1121F]"
             >
               {link.label}
             </a>
@@ -92,7 +92,7 @@ export default function Header() {
               <a
                 key={link.label}
                 href={link.href}
-                className="text-sm font-medium py-2 transition-colors duration-300 hover:text-[#C1121F]"
+                className="text-base font-medium py-2 transition-colors duration-300 hover:text-[#C1121F]"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {link.label}
