@@ -18,3 +18,6 @@
 - [ ] Test all changes and save checkpoint
 
 - [x] Increase email font size in homepage CTA section above footer (text-sm → text-xl with font-semibold)
+
+- [x] Adjust logo colors to blend with navy background in header and footer
+- [x] Apply CSS filters (opacity-90 brightness-110) to make logo blend better
