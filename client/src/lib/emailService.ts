@@ -1,5 +1,4 @@
 import emailjs from '@emailjs/browser';
-import { plainTextEmailTemplates } from './emailTemplatesPlainText';
 
 // EmailJS Configuration
 const EMAILJS_PUBLIC_KEY = '1dL0ikBWR_O90uYSf';
@@ -66,11 +65,19 @@ export async function sendContactEmail(
 ) {
   const subject = `${contactType === 'candidate' ? '[CANDIDATE INQUIRY]' : '[EMPLOYER INQUIRY]'} - New Contact from ${name}`;
 
-  // Send confirmation to user with plain text template
-  const confirmationText = plainTextEmailTemplates.contactInquiryConfirmation(
-    name,
-    contactType
-  );
+  // Send confirmation to user
+  const confirmationText = `Hello ${name},
+
+Thank you for reaching out to Chelmark Staffing! We've received your inquiry and appreciate your interest in our services.
+
+Our team will review your message and get back to you as soon as possible, typically within 24 business hours.
+
+CONTACT US DIRECTLY
+Phone: 0121 269 0130
+Email: info@chelmark.co.uk
+
+Best regards,
+Chelmark Staffing Team`;
 
   await sendEmail({
     to_email: email,
@@ -111,6 +118,59 @@ function fileToBase64(file: File): Promise<string> {
 }
 
 /**
+ * Build job application email message with ALL form fields
+ */
+function buildJobApplicationMessage(
+  candidateName: string,
+  candidateEmail: string,
+  phone: string,
+  jobTitle: string,
+  sector: string,
+  experience: string,
+  coverLetter: string,
+  cvFileName: string,
+  googleDriveLink?: string
+): string {
+  const today = new Date().toLocaleDateString('en-GB', { 
+    year: 'numeric', 
+    month: 'long', 
+    day: 'numeric' 
+  });
+
+  return `NEW JOB APPLICATION RECEIVED
+================================
+
+CANDIDATE DETAILS
+-----------------
+Full Name: ${candidateName}
+Email: ${candidateEmail}
+Phone: ${phone}
+
+POSITION APPLIED FOR
+--------------------
+Job Title: ${jobTitle}
+Sector: ${sector}
+Application Date: ${today}
+
+RELEVANT EXPERIENCE
+-------------------
+${experience || 'No experience details provided'}
+
+COVER LETTER
+------------
+${coverLetter && coverLetter.trim() ? coverLetter : 'No cover letter provided'}
+
+CV DOCUMENT
+-----------
+Filename: ${cvFileName}
+${googleDriveLink ? `Google Drive Link: ${googleDriveLink}` : 'CV uploaded to Google Drive'}
+
+---
+This is an automated notification from Chelmark Staffing website.
+Please review the candidate's application and CV, then contact them if suitable.`;
+}
+
+/**
  * Send job application with CV attachment to recruitment team
  */
 async function sendJobApplicationWithCV(
@@ -128,8 +188,8 @@ async function sendJobApplicationWithCV(
     // Convert file to base64
     const fileBase64 = await fileToBase64(cvFile);
 
-    // Use the updated template with all form fields
-    const teamTextMessage = plainTextEmailTemplates.jobApplicationNotificationWithDrive(
+    // Build the complete message with all form fields
+    const completeMessage = buildJobApplicationMessage(
       candidateName,
       candidateEmail,
       phone,
@@ -141,6 +201,7 @@ async function sendJobApplicationWithCV(
       googleDriveLink
     );
 
+    // Send email with ONLY the message field (no individual parameters)
     const response = await emailjs.send(
       EMAILJS_SERVICE_ID,
       EMAILJS_TEMPLATE_ID,
@@ -149,18 +210,9 @@ async function sendJobApplicationWithCV(
         to_name: 'Chelmark Staffing',
         from_name: candidateName,
         subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
-        message: teamTextMessage,
-        contact_type: 'job_application',
-        candidate_name: candidateName,
-        candidate_email: candidateEmail,
-        job_title: jobTitle,
-        sector: sector,
-        phone: phone,
-        experience: experience,
-        cover_letter: coverLetter || '(No cover letter provided)',
-        cv_filename: cvFile.name,
-        cv_link: googleDriveLink || 'CV uploaded to Google Drive',
+        message: completeMessage,
         cv_base64: fileBase64,
+        cv_filename: cvFile.name,
         cv_type: cvFile.type,
       }
     );
@@ -185,19 +237,32 @@ export async function sendJobApplicationEmail(
   googleDriveLink?: string,
   coverLetter?: string
 ) {
-  // Send confirmation to candidate with plain text template
-  const candidateTextMessage = plainTextEmailTemplates.jobApplicationConfirmation(
-    candidateName,
-    jobTitle,
-    sector
-  );
+  // Send confirmation to candidate
+  const candidateConfirmation = `Hello ${candidateName},
+
+Thank you for applying for the ${jobTitle} position at Chelmark Staffing!
+
+We have received your application and CV. Our recruitment team will carefully review your qualifications and experience. If your profile matches our requirements, we will contact you within 24-48 hours to discuss the next steps.
+
+Position Applied For: ${jobTitle}
+Sector: ${sector}
+Application Date: ${new Date().toLocaleDateString('en-GB')}
+
+In the meantime, feel free to explore other opportunities on our website or contact us if you have any questions.
+
+Contact Information:
+Phone: 0121 269 0130
+Email: info@chelmark.co.uk
+
+Best regards,
+Chelmark Staffing Recruitment Team`;
 
   await sendEmail({
     to_email: candidateEmail,
     to_name: candidateName,
     from_name: 'Chelmark Staffing',
     subject: `Application Received - ${jobTitle}`,
-    message: candidateTextMessage,
+    message: candidateConfirmation,
     job_title: jobTitle,
     sector,
   });
@@ -218,7 +283,7 @@ export async function sendJobApplicationEmail(
   }
 
   // Fallback if no CV (shouldn't happen)
-  const teamTextMessage = plainTextEmailTemplates.jobApplicationNotificationWithDrive(
+  const fallbackMessage = buildJobApplicationMessage(
     candidateName,
     candidateEmail,
     phone,
@@ -226,7 +291,7 @@ export async function sendJobApplicationEmail(
     sector,
     experience,
     coverLetter || '',
-    'N/A',
+    'No CV file',
     googleDriveLink
   );
 
@@ -235,7 +300,7 @@ export async function sendJobApplicationEmail(
     to_name: 'Chelmark Staffing',
     from_name: candidateName,
     subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
-    message: teamTextMessage,
+    message: fallbackMessage,
     job_title: jobTitle,
     sector,
     phone,
