@@ -362,8 +362,8 @@ export default function Home() {
             </a>
           </div>
 
-          <p className="text-gray-400 text-sm">
-            Email: <a href="mailto:info@chelmark.co.uk" className="text-[#C1121F] hover:underline">info@chelmark.co.uk</a>
+          <p className="text-gray-400 text-lg">
+            Email: <a href="mailto:info@chelmark.co.uk" className="text-[#C1121F] hover:underline text-xl font-semibold">info@chelmark.co.uk</a>
           </p>
         </div>
       </section>

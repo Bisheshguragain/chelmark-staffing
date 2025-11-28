@@ -16,3 +16,5 @@
 - [x] Protect logos from being saved as images (both header and footer)
 - [x] Add CSS to prevent right-click and drag on logo images
 - [ ] Test all changes and save checkpoint
+
+- [x] Increase email font size in homepage CTA section above footer (text-sm → text-xl with font-semibold)
