@@ -16,15 +16,15 @@ export default function Footer() {
             <a href="/" className="inline-block mb-4 hover:opacity-80 transition-opacity">
               <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-10 w-auto object-contain" />
             </a>
-            <p className="text-gray-300 text-sm mb-4">
+            <p className="text-gray-300 text-base mb-4">
               Premier UK recruitment agency specializing in five key sectors: Care, Education, Facilities Management, Security, and Hospitality.
             </p>
           </div>
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-bold text-base mb-4">Quick Links</h4>
-            <ul className="space-y-2 text-sm">
+            <h4 className="font-bold text-lg mb-4">Quick Links</h4>
+            <ul className="space-y-2 text-base">
               <li><a href="/" className="text-gray-300 hover:text-[#C1121F] transition-colors">Home</a></li>
               <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Our Sectors</a></li>
               <li><a href="/about" className="text-gray-300 hover:text-[#C1121F] transition-colors">About Us</a></li>
@@ -35,8 +35,8 @@ export default function Footer() {
 
           {/* Sectors */}
           <div>
-            <h4 className="font-bold text-base mb-4">Our Sectors</h4>
-            <ul className="space-y-2 text-sm">
+            <h4 className="font-bold text-lg mb-4">Our Sectors</h4>
+            <ul className="space-y-2 text-base">
               <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Care</a></li>
               <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark Education</a></li>
               <li><a href="/sectors" className="text-gray-300 hover:text-[#C1121F] transition-colors">Chelmark FM</a></li>
@@ -48,8 +48,8 @@ export default function Footer() {
 
           {/* Legal */}
           <div>
-            <h4 className="font-bold text-base mb-4">Legal</h4>
-            <ul className="space-y-2 text-sm">
+            <h4 className="font-bold text-lg mb-4">Legal</h4>
+            <ul className="space-y-2 text-base">
               <li><a href="/privacy" className="text-gray-300 hover:text-[#C1121F] transition-colors">Privacy Policy</a></li>
               <li><a href="/terms" className="text-gray-300 hover:text-[#C1121F] transition-colors">Terms of Business</a></li>
             </ul>
@@ -57,8 +57,8 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h4 className="font-bold text-base mb-4">Contact Us</h4>
-            <div className="space-y-3 text-sm">
+            <h4 className="font-bold text-lg mb-4">Contact Us</h4>
+            <div className="space-y-3 text-base">
               <div className="flex items-start gap-2">
                 <Phone size={18} className="text-[#C1121F] flex-shrink-0 mt-0.5" />
                 <a href="tel:01212690130" className="text-gray-300 hover:text-[#C1121F] transition-colors">
@@ -73,7 +73,7 @@ export default function Footer() {
               </div>
               <div className="flex items-start gap-2">
                 <MapPin size={18} className="text-[#C1121F] flex-shrink-0 mt-0.5" />
-                <span className="text-gray-300 text-xs">
+                <span className="text-gray-300 text-base">
                   Suite 20, Neals Corner<br />
                   2 Bath Road<br />
                   Hounslow, TW3 3HJ<br />
@@ -87,7 +87,7 @@ export default function Footer() {
         {/* Divider */}
         <div className="border-t border-white/10 pt-8 mb-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-            <p className="text-gray-400 text-sm">
+            <p className="text-gray-400 text-base">
               &copy; {currentYear} Chelmark Staffing. All rights reserved.
             </p>
             <div className="flex items-center gap-4">
@@ -102,7 +102,7 @@ export default function Footer() {
         </div>
 
         {/* Compliance Notice */}
-        <div className="text-xs text-gray-400 text-center">
+        <div className="text-sm text-gray-400 text-center">
           <p>Chelmark Staffing is committed to compliance and professional standards in recruitment.</p>
         </div>
       </div>
