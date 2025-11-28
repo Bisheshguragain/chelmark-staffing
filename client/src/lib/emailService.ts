@@ -237,37 +237,7 @@ export async function sendJobApplicationEmail(
   googleDriveLink?: string,
   coverLetter?: string
 ) {
-  // Send confirmation to candidate
-  const candidateConfirmation = `Hello ${candidateName},
-
-Thank you for applying for the ${jobTitle} position at Chelmark Staffing!
-
-We have received your application and CV. Our recruitment team will carefully review your qualifications and experience. If your profile matches our requirements, we will contact you within 24-48 hours to discuss the next steps.
-
-Position Applied For: ${jobTitle}
-Sector: ${sector}
-Application Date: ${new Date().toLocaleDateString('en-GB')}
-
-In the meantime, feel free to explore other opportunities on our website or contact us if you have any questions.
-
-Contact Information:
-Phone: 0121 269 0130
-Email: info@chelmark.co.uk
-
-Best regards,
-Chelmark Staffing Recruitment Team`;
-
-  await sendEmail({
-    to_email: candidateEmail,
-    to_name: candidateName,
-    from_name: 'Chelmark Staffing',
-    subject: `Application Received - ${jobTitle}`,
-    message: candidateConfirmation,
-    job_title: jobTitle,
-    sector,
-  });
-
-  // Send application with CV to recruitment team
+  // Send application with CV to recruitment team ONLY (no candidate confirmation)
   if (cvFile) {
     return sendJobApplicationWithCV(
       candidateName,

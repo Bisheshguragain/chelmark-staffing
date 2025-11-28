@@ -18,3 +18,12 @@
 - [x] Ensure JobDetail uses same data source as JobListings
 - [x] Test all 15 job detail pages work correctly
 - [x] Add all 5 new jobs to JobDetail.tsx with fullDescription and responsibilities
+
+- [x] URGENT: Fix email routing - recruitment team receiving candidate confirmation instead of candidate details
+- [x] Identified issue: EmailJS template needs to show only {{message}} variable
+- [x] Updated EmailJS template to show only {{message}} in content
+- [x] Updated EmailJS template subject to {{subject}}
+- [x] Remove candidate confirmation email completely
+- [x] Send ONLY recruitment team notification with candidate details
+- [ ] Fix EmailJS template to display {{message}} variable (user needs to verify template config)
+- [ ] Prepare for deployment (Manus Publish or Vercel - NOT Netlify as backend is required)
