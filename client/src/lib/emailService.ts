@@ -1,12 +1,15 @@
-import emailjs from '@emailjs/browser';
-
 // EmailJS Configuration
 const EMAILJS_PUBLIC_KEY = '1dL0ikBWR_O90uYSf';
 const EMAILJS_SERVICE_ID = 'service_l7scwmd';
 const EMAILJS_TEMPLATE_ID = 'template_wdm7m4l';
 
-// Initialize EmailJS
-emailjs.init(EMAILJS_PUBLIC_KEY);
+// Declare emailjs from CDN
+declare const emailjs: any;
+
+// Initialize EmailJS when the module loads
+if (typeof emailjs !== 'undefined') {
+  emailjs.init(EMAILJS_PUBLIC_KEY);
+}
 
 export interface EmailParams {
   to_email: string;
