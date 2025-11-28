@@ -13,3 +13,8 @@
 - [x] Ensure all 5 new jobs have complete descriptions
 - [x] Change all job locations to "Various UK Locations"
 - [x] Verify job detail pages work correctly
+- [x] URGENT: Fix "Job Not Found" error - JobDetail page cannot find new jobs
+- [x] Investigate how JobDetail.tsx fetches job data
+- [x] Ensure JobDetail uses same data source as JobListings
+- [x] Test all 15 job detail pages work correctly
+- [x] Add all 5 new jobs to JobDetail.tsx with fullDescription and responsibilities
