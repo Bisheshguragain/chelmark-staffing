@@ -128,8 +128,7 @@ function buildJobApplicationMessage(
   sector: string,
   experience: string,
   coverLetter: string,
-  cvFileName: string,
-  googleDriveLink?: string
+  cvFileName: string
 ): string {
   const today = new Date().toLocaleDateString('en-GB', { 
     year: 'numeric', 
@@ -163,7 +162,7 @@ ${coverLetter && coverLetter.trim() ? coverLetter : 'No cover letter provided'}
 CV DOCUMENT
 -----------
 Filename: ${cvFileName}
-${googleDriveLink ? `Google Drive Link: ${googleDriveLink}` : 'CV uploaded to Google Drive'}
+CV attached to this email
 
 ---
 This is an automated notification from Chelmark Staffing website.
@@ -181,8 +180,7 @@ async function sendJobApplicationWithCV(
   sector: string,
   experience: string,
   coverLetter: string,
-  cvFile: File,
-  googleDriveLink?: string
+  cvFile: File
 ) {
   try {
     // Convert file to base64
@@ -197,8 +195,7 @@ async function sendJobApplicationWithCV(
       sector,
       experience,
       coverLetter,
-      cvFile.name,
-      googleDriveLink
+      cvFile.name
     );
 
     // Send email with ONLY the message field (no individual parameters)
@@ -234,7 +231,6 @@ export async function sendJobApplicationEmail(
   sector: string,
   experience: string,
   cvFile?: File,
-  googleDriveLink?: string,
   coverLetter?: string
 ) {
   // Send application with CV to recruitment team ONLY (no candidate confirmation)
@@ -247,8 +243,7 @@ export async function sendJobApplicationEmail(
       sector,
       experience,
       coverLetter || '',
-      cvFile,
-      googleDriveLink
+      cvFile
     );
   }
 
@@ -261,8 +256,7 @@ export async function sendJobApplicationEmail(
     sector,
     experience,
     coverLetter || '',
-    'No CV file',
-    googleDriveLink
+    'No CV file'
   );
 
   return sendEmail({
