@@ -802,7 +802,7 @@ export default function JobDetail() {
 
     try {
       // Send application with CV attachment via EmailJS only
-      await sendJobApplicationEmail(
+      const result = await sendJobApplicationEmail(
         formData.fullName,
         formData.email,
         formData.phone,
@@ -812,6 +812,10 @@ export default function JobDetail() {
         cvFile,
         formData.coverLetter
       );
+
+      if (!result.success) {
+        throw new Error('Email sending failed: ' + JSON.stringify(result.error));
+      }
 
       setSubmitted(true);
       toast.success('Application submitted successfully! We will review your CV and contact you soon.');

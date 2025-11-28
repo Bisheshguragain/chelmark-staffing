@@ -21,3 +21,10 @@
 
 - [x] Adjust logo colors to blend with navy background in header and footer
 - [x] Apply CSS filters (opacity-90 brightness-110) to make logo blend better
+
+## URGENT
+- [x] Remove confirmation email from contact form (send only inquiry to info@chelmark.co.uk)
+- [ ] Fix EmailJS email notifications not being sent when job applications are submitted
+- [ ] Check EmailJS service ID, template ID, and public key configuration
+- [ ] Verify email template shows {{message}} variable correctly
+- [ ] Test email sending for all 15 job listings

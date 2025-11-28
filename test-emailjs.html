@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EmailJS Test</title>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <h1>EmailJS Test</h1>
+    <button onclick="testEmail()">Send Test Email</button>
+    <div id="result"></div>
+
+    <script>
+        // Initialize EmailJS
+        emailjs.init('1dL0ikBWR_O90uYSf');
+
+        async function testEmail() {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = 'Sending...';
+
+            try {
+                const response = await emailjs.send(
+                    'service_l7scwmd',
+                    'template_wdm7m4l',
+                    {
+                        to_email: 'info@chelmark.co.uk',
+                        to_name: 'Chelmark Staffing',
+                        from_name: 'Test Candidate',
+                        subject: '[TEST] Job Application Test',
+                        message: `NEW JOB APPLICATION RECEIVED
+================================
+
+CANDIDATE DETAILS
+-----------------
+Full Name: Test Candidate
+Email: test@example.com
+Phone: 07123456789
+
+POSITION APPLIED FOR
+--------------------
+Job Title: Test Position
+Sector: Test Sector
+Application Date: ${new Date().toLocaleDateString('en-GB')}
+
+RELEVANT EXPERIENCE
+-------------------
+This is a test application to verify EmailJS is working correctly.
+
+COVER LETTER
+------------
+Test cover letter content.
+
+CV DOCUMENT
+-----------
+Filename: test-cv.pdf
+CV attached to this email
+
+---
+This is a test email from Chelmark Staffing website.`
+                    }
+                );
+                
+                console.log('EmailJS Response:', response);
+                resultDiv.innerHTML = '<p style="color: green;">✅ Email sent successfully! Check info@chelmark.co.uk</p><pre>' + JSON.stringify(response, null, 2) + '</pre>';
+            } catch (error) {
+                console.error('EmailJS Error:', error);
+                resultDiv.innerHTML = '<p style="color: red;">❌ Error sending email</p><pre>' + JSON.stringify(error, null, 2) + '</pre>';
+            }
+        }
+    </script>
+</body>
+</html>

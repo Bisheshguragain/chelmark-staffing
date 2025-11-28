@@ -65,30 +65,7 @@ export async function sendContactEmail(
 ) {
   const subject = `${contactType === 'candidate' ? '[CANDIDATE INQUIRY]' : '[EMPLOYER INQUIRY]'} - New Contact from ${name}`;
 
-  // Send confirmation to user
-  const confirmationText = `Hello ${name},
-
-Thank you for reaching out to Chelmark Staffing! We've received your inquiry and appreciate your interest in our services.
-
-Our team will review your message and get back to you as soon as possible, typically within 24 business hours.
-
-CONTACT US DIRECTLY
-Phone: 0121 269 0130
-Email: info@chelmark.co.uk
-
-Best regards,
-Chelmark Staffing Team`;
-
-  await sendEmail({
-    to_email: email,
-    to_name: name,
-    from_name: 'Chelmark Staffing',
-    subject: 'We Received Your Inquiry',
-    message: confirmationText,
-    contact_type: contactType,
-  });
-
-  // Send inquiry to recruitment team
+  // Send inquiry to recruitment team ONLY (no confirmation to user)
   return sendEmail({
     to_email: 'info@chelmark.co.uk',
     to_name: 'Chelmark Staffing',
