@@ -78,7 +78,7 @@ export default function Home() {
     {
       icon: Users,
       title: 'Multi-Sector Expertise',
-      description: 'Specialized knowledge across five key sectors with deep industry understanding.',
+      description: 'Specialized knowledge across six key sectors with deep industry understanding.',
     },
   ];
 

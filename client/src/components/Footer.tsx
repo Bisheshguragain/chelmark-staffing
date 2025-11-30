@@ -17,7 +17,7 @@ export default function Footer() {
               <img src="/chelmark-logo.png" alt="Chelmark Staffing" className="h-16 w-auto object-contain select-none pointer-events-none opacity-90 brightness-110" onContextMenu={(e) => e.preventDefault()} draggable="false" />
             </a>
             <p className="text-gray-300 text-base mb-4">
-              Premier UK recruitment agency specializing in five key sectors: Care, Education, Facilities Management, Security, and Hospitality.
+              Premier UK recruitment agency specializing in six key sectors: Care, Education, Facilities Management, Security, Hospitality, and Technology.
             </p>
           </div>
 

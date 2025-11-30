@@ -64,3 +64,8 @@
 - [x] Add proper padding/margin to prevent header overlap (pt-40 mobile, md:pt-48 desktop)
 - [x] Applied fix to all pages: Jobs, Sectors, About, Contact, Job Detail, Compliance pages, Policy pages
 - [x] Test fix on desktop, tablet, and mobile breakpoints - All working correctly
+
+## User Reported Issues - Sector Count and Job Detail Header
+- [x] Apply header overlap fix to individual job detail pages (pt-32 md:pt-36)
+- [x] Update homepage "Five Sectors" to "Six Sectors" (include Technology)
+- [x] Add Technology sector to footer description

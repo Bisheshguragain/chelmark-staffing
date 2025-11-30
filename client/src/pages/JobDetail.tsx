@@ -841,7 +841,7 @@ export default function JobDetail() {
     <div className="min-h-screen bg-white">
       <Header />
 
-      <div className="bg-[#F2F3F5] border-b border-gray-200">
+      <div className="bg-[#F2F3F5] border-b border-gray-200 pt-32 md:pt-36">
         <div className="container py-4">
           <a href="/jobs" className="flex items-center gap-2 text-[#0A1F44] hover:text-[#C1121F] font-semibold transition-colors">
             <ArrowLeft size={18} />
