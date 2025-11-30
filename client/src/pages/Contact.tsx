@@ -13,6 +13,7 @@ import { toast } from 'sonner';
 export default function Contact() {
   const [contactType, setContactType] = useState<'candidate' | 'employer' | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+  const [cvFile, setCvFile] = useState<File | null>(null);
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -58,12 +59,16 @@ export default function Contact() {
         formData.email,
         formData.phone,
         contactType,
-        formData.message
+        formData.message,
+        formData.sector || undefined,
+        formData.company || undefined,
+        cvFile || undefined
       );
 
       if (result.success) {
         toast.success('Thank you! Your inquiry has been received. We will contact you within 24 hours.');
         setFormData({ name: '', email: '', phone: '', company: '', sector: '', message: '', captchaChecked: false });
+        setCvFile(null);
         setContactType(null);
       } else {
         toast.error('Failed to send inquiry. Please try again.');
@@ -300,6 +305,74 @@ export default function Contact() {
                     </div>
                   )}
                 </div>
+
+                {/* CV Upload (Candidate only - optional) */}
+                {contactType === 'candidate' && (
+                  <div className="mb-6">
+                    <label className="block text-sm font-semibold text-[#0A1F44] mb-2">
+                      Upload Your CV/Resume (Optional)
+                    </label>
+                    <div className="border-2 border-dashed border-gray-300 rounded-sm p-6 text-center hover:border-[#C1121F] transition-colors">
+                      <input
+                        type="file"
+                        id="cvUpload"
+                        accept=".pdf,.doc,.docx,.txt"
+                        onChange={(e) => {
+                          const file = e.target.files?.[0];
+                          if (file) {
+                            if (file.size > 5 * 1024 * 1024) {
+                              toast.error('File size must be less than 5MB');
+                              e.target.value = '';
+                              return;
+                            }
+                            setCvFile(file);
+                            toast.success(`CV uploaded: ${file.name}`);
+                          }
+                        }}
+                        className="hidden"
+                      />
+                      <label htmlFor="cvUpload" className="cursor-pointer">
+                        <div className="flex flex-col items-center gap-2">
+                          {cvFile ? (
+                            <>
+                              <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                <svg className="w-6 h-6 text-green-600" fill="currentColor" viewBox="0 0 20 20">
+                                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
+                                </svg>
+                              </div>
+                              <p className="text-sm font-medium text-green-600">{cvFile.name}</p>
+                              <p className="text-xs text-gray-500">Click to change</p>
+                            </>
+                          ) : (
+                            <>
+                              <div className="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center">
+                                <svg className="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                                </svg>
+                              </div>
+                              <p className="text-sm font-medium text-gray-700">Click to upload or drag and drop</p>
+                              <p className="text-xs text-gray-500">PDF, Word, or TXT (Max 5MB)</p>
+                            </>
+                          )}
+                        </div>
+                      </label>
+                      {cvFile && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setCvFile(null);
+                            const input = document.getElementById('cvUpload') as HTMLInputElement;
+                            if (input) input.value = '';
+                            toast.info('CV removed');
+                          }}
+                          className="mt-3 text-sm text-red-600 hover:text-red-700 font-medium"
+                        >
+                          Remove
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                )}
 
                 {/* Message */}
                 <div className="mb-6">

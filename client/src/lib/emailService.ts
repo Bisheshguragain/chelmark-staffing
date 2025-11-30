@@ -64,20 +64,52 @@ export async function sendContactEmail(
   email: string,
   phone: string,
   contactType: string,
-  message: string
+  message: string,
+  sector?: string,
+  company?: string,
+  cvFile?: File
 ) {
-  const subject = `${contactType === 'candidate' ? '[CANDIDATE INQUIRY]' : '[EMPLOYER INQUIRY]'} - New Contact from ${name}`;
+  try {
+    const subject = `${contactType === 'candidate' ? '[CANDIDATE INQUIRY]' : '[EMPLOYER INQUIRY]'} - New Contact from ${name}`;
 
-  // Send inquiry to recruitment team ONLY (no confirmation to user)
-  return sendEmail({
-    to_email: 'info@chelmark.co.uk',
-    to_name: 'Chelmark Staffing',
-    from_name: name,
-    subject,
-    message: `Contact Type: ${contactType === 'candidate' ? 'Candidate' : 'Employer'}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${message}`,
-    contact_type: contactType,
-    phone,
-  });
+    // Upload CV if provided
+    let cvDownloadUrl = '';
+    if (cvFile) {
+      cvDownloadUrl = await uploadCVToStorage(cvFile);
+      console.log('[EmailJS] CV uploaded for contact form, URL:', cvDownloadUrl);
+    }
+
+    // Build message with all fields
+    let emailMessage = `Contact Type: ${contactType === 'candidate' ? 'Candidate' : 'Employer'}\nName: ${name}\nEmail: ${email}\nPhone: ${phone}`;
+    
+    if (contactType === 'employer' && company) {
+      emailMessage += `\nCompany: ${company}`;
+    }
+    
+    if (sector) {
+      emailMessage += `\nInterested Sector: ${sector}`;
+    }
+    
+    if (cvDownloadUrl) {
+      emailMessage += `\n\nCV/Resume: ${cvDownloadUrl}`;
+    }
+    
+    emailMessage += `\n\nMessage:\n${message}`;
+
+    // Send inquiry to recruitment team ONLY (no confirmation to user)
+    return sendEmail({
+      to_email: 'info@chelmark.co.uk',
+      to_name: 'Chelmark Staffing',
+      from_name: name,
+      subject,
+      message: emailMessage,
+      contact_type: contactType,
+      phone,
+    });
+  } catch (error) {
+    console.error('[EmailJS] Error in sendContactEmail:', error);
+    return { success: false, error };
+  }
 }
 
 /**

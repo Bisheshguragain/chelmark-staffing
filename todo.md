@@ -69,3 +69,13 @@
 - [x] Apply header overlap fix to individual job detail pages (pt-32 md:pt-36)
 - [x] Update homepage "Five Sectors" to "Six Sectors" (include Technology)
 - [x] Add Technology sector to footer description
+
+## Contact Form Email Mapping Issues - User Reported
+### Candidate Form
+- [x] Add "Interested Sector" field to email template
+- [x] Add optional CV upload field to form
+- [x] Upload CV to S3 and send download link in email (same as job applications)
+
+### Employer Form
+- [x] Add "Company Name" field to email template
+- [x] Add "Interested Sector" field to email template
