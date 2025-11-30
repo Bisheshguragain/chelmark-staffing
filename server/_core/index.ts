@@ -35,6 +35,10 @@ async function startServer() {
   app.use(express.urlencoded({ limit: "50mb", extended: true }));
   // OAuth callback under /api/oauth/callback
   registerOAuthRoutes(app);
+  
+  // CV upload endpoint
+  const uploadCvRouter = (await import('../routes/upload-cv.js')).default;
+  app.use('/api', uploadCvRouter);
   // tRPC API
   app.use(
     "/api/trpc",

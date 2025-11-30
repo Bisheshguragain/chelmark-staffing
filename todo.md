@@ -49,3 +49,11 @@
 - [x] Verify CV attachment handling in emailService.ts
 - [x] Test with actual file upload (not programmatic)
 - [x] Added detailed console logging to track EmailJS submission process
+
+## Fix EmailJS 50KB Limit Error - Root Cause Found
+- [x] Identified error: EmailJS has 50KB variable limit, CV base64 is ~150KB
+- [x] Created server endpoint /api/upload-cv for S3 uploads
+- [x] Integrated S3 storage with storagePut helper
+- [x] Updated emailService.ts to upload CV and send download link
+- [x] Tested API endpoint successfully - CV uploads to CloudFront CDN
+- [x] Installed multer package for file uploads

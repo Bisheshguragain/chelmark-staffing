@@ -81,20 +81,29 @@ export async function sendContactEmail(
 }
 
 /**
- * Convert File to Base64 string
+ * Upload CV file to cloud storage and get public URL
  */
-function fileToBase64(file: File): Promise<string> {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-    reader.readAsDataURL(file);
-    reader.onload = () => {
-      const result = reader.result as string;
-      // Extract base64 part after the comma
-      const base64 = result.split(',')[1];
-      resolve(base64);
-    };
-    reader.onerror = error => reject(error);
-  });
+async function uploadCVToStorage(file: File): Promise<string> {
+  try {
+    const formData = new FormData();
+    formData.append('file', file);
+    
+    // Upload to server endpoint that uses manus-upload-file
+    const response = await fetch('/api/upload-cv', {
+      method: 'POST',
+      body: formData,
+    });
+    
+    if (!response.ok) {
+      throw new Error('Failed to upload CV');
+    }
+    
+    const data = await response.json();
+    return data.url; // Returns public S3 URL
+  } catch (error) {
+    console.error('Error uploading CV:', error);
+    throw error;
+  }
 }
 
 /**
@@ -108,7 +117,8 @@ function buildJobApplicationMessage(
   sector: string,
   experience: string,
   coverLetter: string,
-  cvFileName: string
+  cvFileName: string,
+  cvDownloadUrl: string
 ): string {
   const today = new Date().toLocaleDateString('en-GB', { 
     year: 'numeric', 
@@ -142,7 +152,7 @@ ${coverLetter && coverLetter.trim() ? coverLetter : 'No cover letter provided'}
 CV DOCUMENT
 -----------
 Filename: ${cvFileName}
-CV attached to this email
+Download CV: ${cvDownloadUrl}
 
 ---
 This is an automated notification from Chelmark Staffing website.
@@ -166,10 +176,10 @@ async function sendJobApplicationWithCV(
     console.log('[EmailJS] Starting job application submission...');
     console.log('[EmailJS] CV File:', { name: cvFile.name, size: cvFile.size, type: cvFile.type });
     
-    // Convert file to base64
-    console.log('[EmailJS] Converting CV to base64...');
-    const fileBase64 = await fileToBase64(cvFile);
-    console.log('[EmailJS] Base64 conversion complete, length:', fileBase64.length);
+    // Upload CV to cloud storage instead of base64 encoding
+    console.log('[EmailJS] Uploading CV to cloud storage...');
+    const cvDownloadUrl = await uploadCVToStorage(cvFile);
+    console.log('[EmailJS] CV uploaded successfully, URL:', cvDownloadUrl);
 
     // Build the complete message with all form fields
     const completeMessage = buildJobApplicationMessage(
@@ -180,7 +190,8 @@ async function sendJobApplicationWithCV(
       sector,
       experience,
       coverLetter,
-      cvFile.name
+      cvFile.name,
+      cvDownloadUrl
     );
 
     // Send email with ONLY the message field (no individual parameters)
@@ -190,8 +201,8 @@ async function sendJobApplicationWithCV(
       to_email: 'info@chelmark.co.uk',
       from_name: candidateName,
       cv_filename: cvFile.name,
-      message_length: completeMessage.length,
-      base64_length: fileBase64.length
+      cv_url: cvDownloadUrl,
+      message_length: completeMessage.length
     });
     
     const response = await emailjs.send(
@@ -203,9 +214,8 @@ async function sendJobApplicationWithCV(
         from_name: candidateName,
         subject: `[JOB APPLICATION] ${jobTitle} - ${candidateName}`,
         message: completeMessage,
-        cv_base64: fileBase64,
+        cv_url: cvDownloadUrl,
         cv_filename: cvFile.name,
-        cv_type: cvFile.type,
       }
     );
     console.log('[EmailJS] Email sent successfully!', response);
@@ -253,7 +263,8 @@ export async function sendJobApplicationEmail(
     sector,
     experience,
     coverLetter || '',
-    'No CV file'
+    'No CV file',
+    'No CV URL'
   );
 
   return sendEmail({

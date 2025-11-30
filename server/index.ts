@@ -10,6 +10,13 @@ async function startServer() {
   const app = express();
   const server = createServer(app);
 
+  // Parse JSON bodies
+  app.use(express.json());
+
+  // Import and register API routes
+  const uploadCvRouter = (await import('./routes/upload-cv.js')).default;
+  app.use('/api', uploadCvRouter);
+
   // Serve static files from dist/public in production
   const staticPath =
     process.env.NODE_ENV === "production"
