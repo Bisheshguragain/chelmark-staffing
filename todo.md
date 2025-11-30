@@ -35,3 +35,17 @@
 - [x] Test EmailJS initialization and configuration
 - [x] Add EmailJS CDN script to index.html (was missing - root cause of failure)
 - [x] Test job application submission with all form fields after fix - SUCCESS!
+
+## User Reported: Job Applications Still Failing
+- [x] Check for duplicate index.html files (test vs production) - Only one index.html exists
+- [x] Verify which index.html is actually being served by dev server - Correct file is being served
+- [x] Ensure EmailJS CDN script is in the CORRECT index.html file - Script is present on line 32
+- [x] Delete any test/duplicate files - No duplicates found
+- [x] Test job application on actual live site URL - SUCCESS! Application submitted and email sent
+
+## User Still Seeing "Failed to submit application" Error
+- [x] Capture actual console error during form submission
+- [x] Check EmailJS template configuration (template_wdm7m4l)
+- [x] Verify CV attachment handling in emailService.ts
+- [x] Test with actual file upload (not programmatic)
+- [x] Added detailed console logging to track EmailJS submission process

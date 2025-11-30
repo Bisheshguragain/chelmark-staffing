@@ -163,8 +163,13 @@ async function sendJobApplicationWithCV(
   cvFile: File
 ) {
   try {
+    console.log('[EmailJS] Starting job application submission...');
+    console.log('[EmailJS] CV File:', { name: cvFile.name, size: cvFile.size, type: cvFile.type });
+    
     // Convert file to base64
+    console.log('[EmailJS] Converting CV to base64...');
     const fileBase64 = await fileToBase64(cvFile);
+    console.log('[EmailJS] Base64 conversion complete, length:', fileBase64.length);
 
     // Build the complete message with all form fields
     const completeMessage = buildJobApplicationMessage(
@@ -179,6 +184,16 @@ async function sendJobApplicationWithCV(
     );
 
     // Send email with ONLY the message field (no individual parameters)
+    console.log('[EmailJS] Sending email with parameters:', {
+      service: EMAILJS_SERVICE_ID,
+      template: EMAILJS_TEMPLATE_ID,
+      to_email: 'info@chelmark.co.uk',
+      from_name: candidateName,
+      cv_filename: cvFile.name,
+      message_length: completeMessage.length,
+      base64_length: fileBase64.length
+    });
+    
     const response = await emailjs.send(
       EMAILJS_SERVICE_ID,
       EMAILJS_TEMPLATE_ID,
@@ -193,9 +208,11 @@ async function sendJobApplicationWithCV(
         cv_type: cvFile.type,
       }
     );
+    console.log('[EmailJS] Email sent successfully!', response);
     return { success: true, data: response };
   } catch (error) {
-    console.error('Error sending job application with CV:', error);
+    console.error('[EmailJS] ERROR sending job application:', error);
+    console.error('[EmailJS] Error details:', JSON.stringify(error, null, 2));
     return { success: false, error };
   }
 }
