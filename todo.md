@@ -57,3 +57,10 @@
 - [x] Updated emailService.ts to upload CV and send download link
 - [x] Tested API endpoint successfully - CV uploads to CloudFront CDN
 - [x] Installed multer package for file uploads
+
+## Fix Header Overlap/Cutoff Issue - User Reported
+- [x] Investigate header layout structure and positioning
+- [x] Identify which pages have text cutoff by header
+- [x] Add proper padding/margin to prevent header overlap (pt-40 mobile, md:pt-48 desktop)
+- [x] Applied fix to all pages: Jobs, Sectors, About, Contact, Job Detail, Compliance pages, Policy pages
+- [x] Test fix on desktop, tablet, and mobile breakpoints - All working correctly

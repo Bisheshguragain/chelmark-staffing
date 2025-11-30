@@ -363,7 +363,7 @@ export default function JobListings() {
       <Header />
 
       {/* Hero Section */}
-      <section className="pt-32 pb-16 md:pt-40 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
+      <section className="pt-40 pb-16 md:pt-48 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
         <div className="container">
           <div className="text-center mb-12">
             <h1 className="text-5xl md:text-6xl font-bold mb-6">Job Opportunities</h1>

@@ -6,7 +6,7 @@
 
 export default function PrivacyPolicy() {
   return (
-    <div className="min-h-screen bg-white pt-32 pb-16">
+    <div className="min-h-screen bg-white pt-40 pb-16">
       <div className="container max-w-4xl">
         <div className="mb-12">
           <h1 className="text-4xl font-bold text-[#0A1F44] mb-4">Privacy Policy</h1>
