@@ -876,9 +876,17 @@ export default function JobDetail() {
                 </div>
               </div>
             </div>
-            <button className="hidden md:flex items-center gap-2 px-4 py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm hover:bg-[#0A1F44] hover:text-white transition-colors">
+            <button 
+              onClick={() => {
+                const jobUrl = window.location.href;
+                const linkedInShareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(jobUrl)}`;
+                window.open(linkedInShareUrl, '_blank', 'width=600,height=600');
+                toast.success('Opening LinkedIn share dialog...');
+              }}
+              className="hidden md:flex items-center gap-2 px-4 py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm hover:bg-[#0A1F44] hover:text-white transition-colors"
+            >
               <Share2 size={18} />
-              Share
+              Share on LinkedIn
             </button>
           </div>
         </div>

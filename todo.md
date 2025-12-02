@@ -82,3 +82,9 @@
 
 ## LinkedIn Social Media Link Update
 - [x] Update LinkedIn icon link in footer to https://www.linkedin.com/company/chelmark-staffing/
+
+## LinkedIn Share Button on Job Listings
+- [x] Add "Share this job" button to JobDetail page
+- [x] Implement LinkedIn share functionality with job title and URL
+- [x] Style button to match site design
+- [x] Test LinkedIn sharing on a job listing - Working correctly
