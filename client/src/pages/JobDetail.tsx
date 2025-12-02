@@ -890,12 +890,21 @@ export default function JobDetail() {
                       text: jobDescription,
                       url: jobUrl,
                     });
-                    toast.success('Job shared successfully!');
+                    // Don't show success toast - native share dialog is enough feedback
                   } catch (error: any) {
-                    // User cancelled or error occurred
-                    if (error?.name !== 'AbortError') {
-                      console.error('Error sharing:', error);
-                      toast.error('Failed to share job');
+                    // User cancelled - don't show error
+                    if (error?.name === 'AbortError') {
+                      console.log('User cancelled share');
+                    } else {
+                      // Real error - fall back to clipboard
+                      console.log('Web Share failed, falling back to clipboard:', error);
+                      try {
+                        await navigator.clipboard.writeText(jobUrl);
+                        toast.success('Job link copied to clipboard!');
+                      } catch (clipboardError) {
+                        console.error('Clipboard also failed:', clipboardError);
+                        toast.error('Unable to share. Please copy the URL manually.');
+                      }
                     }
                   }
                 } else {
@@ -905,7 +914,7 @@ export default function JobDetail() {
                     toast.success('Job link copied to clipboard!');
                   } catch (error) {
                     console.error('Error copying to clipboard:', error);
-                    toast.error('Failed to copy link');
+                    toast.error('Unable to copy link. Please copy the URL manually.');
                   }
                 }
               }}
