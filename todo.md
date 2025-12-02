@@ -95,3 +95,9 @@
 - [x] Add fallback to LinkedIn share for desktop browsers
 - [x] Responsive text: "Share on LinkedIn" on desktop, "Share" on mobile
 - [x] Test on mobile viewport with Web Share API - Working correctly
+
+## Universal Share Button - User Request
+- [x] Change button text from "Share on LinkedIn" to just "Share"
+- [x] Use Web Share API as primary method on all devices (desktop + mobile)
+- [x] Add fallback to copy link to clipboard for unsupported browsers
+- [x] Test on desktop browser - Clipboard fallback working correctly

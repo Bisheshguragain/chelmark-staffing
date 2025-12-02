@@ -882,7 +882,7 @@ export default function JobDetail() {
                 const jobTitle = job.title;
                 const jobDescription = `${job.sectorLabel} - ${job.location}`;
 
-                // Check if Web Share API is available (mobile devices)
+                // Try Web Share API first (works on modern mobile and desktop browsers)
                 if (navigator.share) {
                   try {
                     await navigator.share({
@@ -895,20 +895,24 @@ export default function JobDetail() {
                     // User cancelled or error occurred
                     if (error?.name !== 'AbortError') {
                       console.error('Error sharing:', error);
+                      toast.error('Failed to share job');
                     }
                   }
                 } else {
-                  // Fallback to LinkedIn share for desktop
-                  const linkedInShareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(jobUrl)}`;
-                  window.open(linkedInShareUrl, '_blank', 'width=600,height=600');
-                  toast.success('Opening LinkedIn share dialog...');
+                  // Fallback: Copy link to clipboard
+                  try {
+                    await navigator.clipboard.writeText(jobUrl);
+                    toast.success('Job link copied to clipboard!');
+                  } catch (error) {
+                    console.error('Error copying to clipboard:', error);
+                    toast.error('Failed to copy link');
+                  }
                 }
               }}
               className="flex items-center gap-2 px-4 py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm hover:bg-[#0A1F44] hover:text-white transition-colors text-sm md:text-base"
             >
               <Share2 size={18} />
-              <span className="hidden sm:inline">Share on LinkedIn</span>
-              <span className="sm:hidden">Share</span>
+              Share
             </button>
           </div>
         </div>
