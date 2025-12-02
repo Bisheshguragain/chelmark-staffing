@@ -1,7 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { MapPin, Briefcase, Clock, CheckCircle, ArrowLeft, Share2, Loader2 } from 'lucide-react';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useLocation } from 'wouter';
 
 import { trpc } from "@/lib/trpc";
@@ -730,6 +730,62 @@ export default function JobDetail() {
   const [captchaToken, setCaptchaToken] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState('');
+
+  // Update Open Graph meta tags dynamically for job sharing
+  useEffect(() => {    if (job) {
+      // Update OG title
+      let ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) {
+        ogTitle.setAttribute('content', `${job.title} - Chelmark Staffing`);
+      }
+
+      // Update OG description
+      let ogDescription = document.querySelector('meta[property="og:description"]');
+      if (ogDescription) {
+        ogDescription.setAttribute('content', job.description);
+      }
+
+      // Update Twitter title
+      let twitterTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twitterTitle) {
+        twitterTitle.setAttribute('content', `${job.title} - Chelmark Staffing`);
+      }
+
+      // Update Twitter description
+      let twitterDescription = document.querySelector('meta[name="twitter:description"]');
+      if (twitterDescription) {
+        twitterDescription.setAttribute('content', job.description);
+      }
+
+      // Update page title
+      document.title = `${job.title} - Chelmark Staffing`;
+    }
+
+    // Cleanup: restore default meta tags when component unmounts
+    return () => {
+      let ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) {
+        ogTitle.setAttribute('content', 'Chelmark Staffing - UK Recruitment Agency');
+      }
+
+      let ogDescription = document.querySelector('meta[property="og:description"]');
+      if (ogDescription) {
+        ogDescription.setAttribute('content', 'Premier UK recruitment agency specializing in Care, Education, FM, Security, Hospitality, and Technology staffing solutions.');
+      }
+
+      let twitterTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twitterTitle) {
+        twitterTitle.setAttribute('content', 'Chelmark Staffing - UK Recruitment Agency');
+      }
+
+      let twitterDescription = document.querySelector('meta[name="twitter:description"]');
+      if (twitterDescription) {
+        twitterDescription.setAttribute('content', 'Premier UK recruitment agency specializing in Care, Education, FM, Security, Hospitality, and Technology staffing solutions.');
+      }
+
+      document.title = 'Chelmark Staffing - Recruitment Agency | Care, Education, FM, Security, Hospitality';
+    };
+  }, [job]);
 
   if (!job) {
     return (

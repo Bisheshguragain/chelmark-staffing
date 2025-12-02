@@ -128,3 +128,18 @@
   - Updated testimonials section to mention six sectors
 - [x] Improve visual hierarchy and spacing
 - [x] Test responsive design on mobile and desktop - Verified boxes display correctly
+
+## LinkedIn Share Thumbnail Fix - User Reported
+- [x] Review current Open Graph metadata in index.html
+- [x] Update OG image to show Chelmark logo instead of Manus branding
+  - Added og:image meta tag pointing to Chelmark logo
+  - Added og:image:width and og:image:height for proper display
+  - Added og:site_name for brand consistency
+  - Added twitter:image for Twitter sharing
+- [x] Update OG title and description for job pages
+  - Added dynamic useEffect in JobDetail.tsx to update meta tags
+  - Updates og:title, og:description, twitter:title, twitter:description
+  - Restores default meta tags when leaving job page
+- [x] Add Chelmark branded OG image
+- [x] Updated Technology sector in all OG descriptions
+- [ ] Test LinkedIn share preview (requires deployment to test)
