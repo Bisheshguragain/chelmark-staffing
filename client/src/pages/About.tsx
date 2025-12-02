@@ -41,7 +41,7 @@ const reasons: ReasonCard[] = [
   {
     icon: <Users size={32} className="text-[#C1121F]" />,
     title: 'Multi-Sector Expertise',
-    description: 'Specialized knowledge across Care, Education, FM, Security, and Hospitality',
+    description: 'Specialized knowledge across Care, Education, FM, Security, Hospitality, and Technology',
     details: [
       'Industry-specific candidate matching',
       'Sector-trained professionals',
@@ -148,7 +148,7 @@ export default function About() {
                 <p className="text-gray-300">Client Satisfaction</p>
               </div>
               <div className="text-center">
-                <div className="text-4xl font-bold text-[#C1121F] mb-2">5</div>
+                <div className="text-4xl font-bold text-[#C1121F] mb-2">6</div>
                 <p className="text-gray-300">Specialized Sectors</p>
               </div>
             </div>
@@ -168,7 +168,7 @@ export default function About() {
                 Chelmark Staffing was founded on a simple principle: exceptional staffing solutions require deep sector expertise, rigorous vetting, and genuine partnership with our clients.
               </p>
               <p className="text-gray-700 text-lg mb-6 leading-relaxed">
-                Today, we're the go-to recruitment partner for hundreds of leading organizations across Care, Education, Facilities Management, Security, and Hospitality sectors. Our success is built on understanding your challenges and delivering solutions that work.
+                Today, we're the go-to recruitment partner for hundreds of leading organizations across Care, Education, Facilities Management, Security, Hospitality, and Technology sectors. Our success is built on understanding your challenges and delivering solutions that work.
               </p>
               <p className="text-gray-700 text-lg leading-relaxed">
                 We don't just fill positions. We build teams. We ensure compliance. We provide peace of mind. That's the Chelmark difference.
@@ -224,21 +224,34 @@ export default function About() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {reasons.map((reason, idx) => (
-              <div key={idx} className="bg-white p-8 rounded-sm shadow-premium hover:shadow-lg transition-shadow duration-300">
-                <div className="mb-6">
+              <div 
+                key={idx} 
+                className="bg-white p-8 rounded-lg border-2 border-gray-200 shadow-lg hover:shadow-2xl hover:border-[#C1121F] transition-all duration-300 transform hover:-translate-y-1 relative overflow-hidden group"
+              >
+                {/* Accent bar that appears on hover */}
+                <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-[#C1121F] to-[#0A1F44] transform -translate-x-full group-hover:translate-x-0 transition-transform duration-300"></div>
+                
+                {/* Icon with background */}
+                <div className="mb-6 inline-flex p-4 bg-gradient-to-br from-[#0A1F44] to-[#1A2F5A] rounded-lg shadow-md">
                   {reason.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-[#0A1F44] mb-3">
+                
+                <h3 className="text-2xl font-bold text-[#0A1F44] mb-3 group-hover:text-[#C1121F] transition-colors duration-300">
                   {reason.title}
                 </h3>
-                <p className="text-gray-700 mb-6 font-semibold">
+                
+                <p className="text-gray-700 mb-6 font-semibold text-base leading-relaxed">
                   {reason.description}
                 </p>
+                
+                {/* Divider */}
+                <div className="w-12 h-1 bg-[#C1121F] mb-6 rounded-full"></div>
+                
                 <ul className="space-y-3">
                   {reason.details.map((detail, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-gray-600">
-                      <span className="text-[#C1121F] font-bold mt-1">•</span>
-                      <span>{detail}</span>
+                    <li key={i} className="flex items-start gap-3 text-sm text-gray-600">
+                      <CheckCircle size={16} className="text-[#C1121F] flex-shrink-0 mt-0.5" />
+                      <span className="leading-relaxed">{detail}</span>
                     </li>
                   ))}
                 </ul>
@@ -256,7 +269,7 @@ export default function About() {
               Trusted by Leading Organizations
             </h2>
             <p className="text-lg text-gray-700 max-w-2xl mx-auto">
-              Hear from employers across our five specialized sectors
+              Hear from employers across our six specialized sectors
             </p>
           </div>
 
