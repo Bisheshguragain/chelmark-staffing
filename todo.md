@@ -79,3 +79,6 @@
 ### Employer Form
 - [x] Add "Company Name" field to email template
 - [x] Add "Interested Sector" field to email template
+
+## LinkedIn Social Media Link Update
+- [x] Update LinkedIn icon link in footer to https://www.linkedin.com/company/chelmark-staffing/

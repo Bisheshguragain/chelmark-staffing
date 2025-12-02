@@ -91,7 +91,7 @@ export default function Footer() {
               &copy; {currentYear} Chelmark Staffing. All rights reserved.
             </p>
             <div className="flex items-center gap-4">
-              <a href="#" className="text-gray-400 hover:text-[#C1121F] transition-colors">
+              <a href="https://www.linkedin.com/company/chelmark-staffing/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#C1121F] transition-colors">
                 <Linkedin size={20} />
               </a>
               <a href="#" className="text-gray-400 hover:text-[#C1121F] transition-colors">
