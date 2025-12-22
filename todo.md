@@ -143,3 +143,15 @@
 - [x] Add Chelmark branded OG image
 - [x] Updated Technology sector in all OG descriptions
 - [ ] Test LinkedIn share preview (requires deployment to test)
+
+## Security Headers Fix - User Reported
+- [x] Add Content-Security-Policy header
+  - Configured CSP with proper directives for scripts, styles, fonts, images
+  - Allowed necessary third-party domains (Google Fonts, EmailJS, Analytics)
+  - Restricted object-src, base-uri, and form-action for security
+- [x] Add X-Frame-Options header (SAMEORIGIN to prevent clickjacking)
+- [x] Add X-Content-Type-Options header (nosniff to prevent MIME sniffing)
+- [x] Add Referrer-Policy header (strict-origin-when-cross-origin)
+- [x] Add Permissions-Policy header (restricted camera, microphone, geolocation)
+- [x] Kept Strict-Transport-Security header (HSTS)
+- [ ] Test security headers with securityheaders.com (requires deployment)
