@@ -155,3 +155,12 @@
 - [x] Add Permissions-Policy header (restricted camera, microphone, geolocation)
 - [x] Kept Strict-Transport-Security header (HSTS)
 - [ ] Test security headers with securityheaders.com (requires deployment)
+
+## Homepage SEO Optimization - User Requested
+- [x] Optimize page title to 30-60 characters
+  - Changed from 88 chars to 44 chars: "Chelmark Staffing | UK Recruitment Agency"
+- [x] Reduce keywords from 10 to 6 focused keywords
+  - Kept most impactful keywords: recruitment agency UK, staffing solutions, care staffing, education recruitment, security staffing, hospitality jobs
+  - Removed: facilities management, UK recruitment, London staffing, Hounslow recruitment
+- [x] Shorten meta description from 206 to 50-160 characters
+  - Reduced to 143 chars: "Premier UK recruitment agency specializing in Care, Education, FM, Security, Hospitality & Technology. Rapid placements nationwide."
