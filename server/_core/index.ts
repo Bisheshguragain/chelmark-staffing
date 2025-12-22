@@ -43,12 +43,14 @@ async function startServer() {
       "img-src 'self' data: https: blob:; " +
       "connect-src 'self' https://*.manusvm.computer https://umami.is https://*.cloudfront.net; " +
       "frame-src 'self' https://www.google.com; " +
+      "frame-ancestors 'self'; " +
       "object-src 'none'; " +
       "base-uri 'self'; " +
       "form-action 'self';"
     );
     
-    // Prevent clickjacking attacks
+    // Prevent clickjacking attacks (X-Frame-Options)
+    // Note: frame-ancestors in CSP is the modern replacement, but we set both for compatibility
     res.setHeader('X-Frame-Options', 'SAMEORIGIN');
     
     // Prevent MIME type sniffing
