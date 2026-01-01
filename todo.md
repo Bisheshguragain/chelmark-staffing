@@ -177,3 +177,19 @@
   - Headers are set at Express level, will work in production
   - Proxy may strip X-Frame-Options, but CSP frame-ancestors provides same protection
 - [ ] Retest with securityheaders.com after publishing latest checkpoint
+
+## Google Search Branding - User Requested
+- [x] Generate Chelmark favicon (logo icon)
+  - Created bold white C on red background matching brand colors
+- [x] Add favicon files to public folder (favicon.ico, apple-touch-icon.png)
+  - favicon.ico (32x32) for browsers
+  - apple-touch-icon.png (180x180) for iOS devices
+  - favicon.png (original high-res version)
+- [x] Add favicon link tags to index.html
+  - Added icon, apple-touch-icon links
+- [x] Add WebSite structured data with "Chelmark Staffing" as site name
+  - Added JSON-LD schema with site name, organization info, contact details
+  - Added SearchAction for job search functionality
+  - Included logo, address, phone, email for rich results
+- [ ] Verify favicon appears in browser tab (after deployment)
+- [ ] Submit to Google Search Console for faster indexing
