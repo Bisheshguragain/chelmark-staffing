@@ -226,3 +226,14 @@
 - [x] Remove google-site-verification meta tag from index.html
 - [x] DNS TXT record verification already complete in IONOS
 - [x] HTML tag no longer needed - Removed from client/index.html
+
+## Sitemap Empty in Production - User Reported After Publishing
+- [x] Diagnose why static sitemap.xml not being served in production
+  - Static files in client/public may not be reliably copied in production builds
+- [x] Check if file is included in build output - Files exist but not served
+- [x] Create dynamic server-side sitemap route as alternative
+  - Replaced static file routes with dynamic generation in server/_core/vite.ts
+  - Sitemap XML now generated directly from code
+  - Also created dynamic robots.txt route
+- [x] Tested on dev server - Working perfectly
+- [ ] Test on production after deployment
