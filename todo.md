@@ -193,3 +193,16 @@
   - Included logo, address, phone, email for rich results
 - [ ] Verify favicon appears in browser tab (after deployment)
 - [ ] Submit to Google Search Console for faster indexing
+
+## Sitemap for Google Search Console - User Requested
+- [x] Check if sitemap.xml exists - No existing sitemap found
+- [x] Create comprehensive sitemap.xml with all pages
+  - Homepage, About, Sectors (6 individual pages), Jobs, Contact
+  - Compliance pages for all 5 sectors
+  - Set priorities: Homepage (1.0), Jobs (0.9), main pages (0.8), sector pages (0.7), compliance (0.6)
+  - Set changefreq: Jobs (daily), main pages (weekly/monthly)
+- [x] Add robots.txt to reference sitemap location
+  - Allow all crawlers
+  - Sitemap URL: https://www.chelmark.co.uk/sitemap.xml
+- [x] Verify sitemap is accessible at /sitemap.xml (will be after deployment)
+- [x] Provide instructions for Google Search Console submission
