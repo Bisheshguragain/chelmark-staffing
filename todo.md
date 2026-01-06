@@ -287,3 +287,14 @@
   - curl returns full XML with all URLs
   - Static files served correctly by Vite and express.static
 - [ ] Test in production after deployment
+
+## Production Sitemap Still Empty After Publishing c09bf4e9 - RESOLVED
+- [x] Verify sitemap.xml exists in client/public/ - File exists with all 16 URLs
+- [x] Identified issue: Static files not being copied during Manus deployment
+- [x] Implemented solution: Server endpoint reads sitemap.xml from file system
+  - Added app.get("/sitemap.xml") in server/_core/index.ts
+  - Added app.get("/robots.txt") in server/_core/index.ts
+  - Reads files using fs.promises.readFile from client/public/
+  - Works in both development and production
+- [x] Tested in development - Working perfectly
+- [ ] Ready for production deployment

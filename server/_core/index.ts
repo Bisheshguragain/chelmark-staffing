@@ -2,6 +2,8 @@ import "dotenv/config";
 import express from "express";
 import { createServer } from "http";
 import net from "net";
+import path from "path";
+import fs from "fs";
 import { createExpressMiddleware } from "@trpc/server/adapters/express";
 import { registerOAuthRoutes } from "./oauth";
 import { appRouter } from "../routers";
@@ -91,6 +93,31 @@ async function startServer() {
       createContext,
     })
   );
+  
+  // Serve sitemap.xml from file system (fallback if static serving doesn't work)
+  app.get("/sitemap.xml", async (_req, res) => {
+    try {
+      const sitemapPath = path.resolve(import.meta.dirname, "../..", "client", "public", "sitemap.xml");
+      const sitemap = await fs.promises.readFile(sitemapPath, "utf-8");
+      res.header("Content-Type", "application/xml");
+      res.send(sitemap);
+    } catch (error) {
+      console.error("[Sitemap] Error reading sitemap file:", error);
+      res.status(500).send("Sitemap not found");
+    }
+  });
+  
+  app.get("/robots.txt", async (_req, res) => {
+    try {
+      const robotsPath = path.resolve(import.meta.dirname, "../..", "client", "public", "robots.txt");
+      const robots = await fs.promises.readFile(robotsPath, "utf-8");
+      res.header("Content-Type", "text/plain");
+      res.send(robots);
+    } catch (error) {
+      console.error("[Robots] Error reading robots file:", error);
+      res.status(500).send("Robots.txt not found");
+    }
+  });
   
   // development mode uses Vite, production mode uses static files
   if (process.env.NODE_ENV === "development") {
