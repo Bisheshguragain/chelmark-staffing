@@ -213,3 +213,11 @@
 - [x] Test sitemap.xml accessibility on dev server - Now working after fix
 - [x] Implement server-side sitemap route if needed - Added explicit routes for /sitemap.xml and /robots.txt
 - [x] Fixed in server/_core/vite.ts by adding routes before catch-all
+
+## Google Search Console Verification - User Provided Code
+- [x] Add google-site-verification meta tag to index.html
+  - Added: hfV2Cb6ez-9VTC6PejC2aCN4zsnNvhbjtl9QLSuH45c
+  - Location: client/index.html head section
+- [ ] Publish checkpoint
+- [ ] User clicks "Verify" in Google Search Console
+- [ ] Submit sitemap.xml after verification
