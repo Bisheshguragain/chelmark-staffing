@@ -270,3 +270,20 @@
 - [x] Now routes are registered in proper order: security headers → body parser → OAuth → tRPC → sitemap → serveStatic
 - [x] Tested in development - Working perfectly
 - [ ] Ready for production deployment
+
+## Static Sitemap Approach - User Requested - COMPLETED
+- [x] Create static sitemap.xml file in client/public/
+  - Created with all 16 URLs (homepage, about, sectors, jobs, contact, compliance pages)
+  - Updated lastmod to 2026-01-06
+  - Proper XML format with comments for readability
+- [x] Create static robots.txt file in client/public/
+  - Points to sitemap.xml
+  - Allows all crawlers
+- [x] Remove all dynamic route handlers that conflict
+  - Removed from server/_core/index.ts
+  - Removed from server/_core/vite.ts setupVite function
+  - Removed from server/_core/vite.ts serveStatic function
+- [x] Tested in development - Working perfectly
+  - curl returns full XML with all URLs
+  - Static files served correctly by Vite and express.static
+- [ ] Test in production after deployment
