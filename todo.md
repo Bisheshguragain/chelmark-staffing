@@ -260,3 +260,13 @@
   4. Placed routes BEFORE express.static in serveStatic
 - [x] Tested in development - Working perfectly
 - [ ] Ready for production deployment
+
+## Production Sitemap Still Empty - Server IS Running - RESOLVED
+- [x] Confirmed server-side code is running via /api/debug/test endpoint
+- [x] Debug endpoint returns proper JSON response
+- [x] But sitemap.xml still shows empty <urlset>
+- [x] Root cause: Routes were registered inside serveStatic() AFTER other middleware
+- [x] Solution: Moved sitemap routes to index.ts at top level, before serveStatic/setupVite
+- [x] Now routes are registered in proper order: security headers → body parser → OAuth → tRPC → sitemap → serveStatic
+- [x] Tested in development - Working perfectly
+- [ ] Ready for production deployment
