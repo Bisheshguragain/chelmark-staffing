@@ -298,3 +298,18 @@
   - Works in both development and production
 - [x] Tested in development - Working perfectly
 - [ ] Ready for production deployment
+
+## Lighthouse Accessibility & SEO Fixes - User Requested
+- [x] Fix buttons without accessible names - Added aria-labels to all CTAs
+- [x] Fix links without discernible names (6 links found)
+  - Added aria-label to "Explore Sectors" button
+  - Added aria-label to "Contact Us" button
+  - Added descriptive aria-labels to all 6 "Learn More" links (one per sector)
+- [x] Fix links without descriptive text (SEO issue - 6 links)
+  - Changed sector links from /sectors to /sectors/{sector.id} for better navigation
+  - Added descriptive aria-labels like "Learn more about Chelmark Care recruitment services"
+- [x] Add main landmark to document - Wrapped all content sections in <main> tag
+- [x] Fixed sector count from 5 to 6 (Technology was added)
+- [ ] Fix insufficient contrast ratio issues (requires checking specific text colors)
+- [ ] Fix heading order (sequentially-descending) - needs review
+- [ ] Test with Lighthouse after fixes

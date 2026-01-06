@@ -85,6 +85,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white">
       <Header />
+      <main>
 
       {/* Hero Section */}
       <section id="home" className="pt-40 pb-16 md:pt-52 md:pb-24 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white relative overflow-hidden">
@@ -110,17 +111,17 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <a href="/sectors" className="btn-secondary flex items-center justify-center gap-2">
+                <a href="/sectors" className="btn-secondary flex items-center justify-center gap-2" aria-label="Explore our specialized recruitment sectors">
                   Explore Sectors <ArrowRight size={18} />
                 </a>
-                <a href="/contact" className="btn-outline text-white border-white hover:bg-white hover:text-[#0A1F44] flex items-center justify-center">
+                <a href="/contact" className="btn-outline text-white border-white hover:bg-white hover:text-[#0A1F44] flex items-center justify-center" aria-label="Contact Chelmark Staffing for recruitment services">
                   Contact Us
                 </a>
               </div>
 
               <div className="pt-6 border-t border-white/20 flex gap-8">
                 <div>
-                  <p className="text-3xl font-bold text-[#C1121F]">5</p>
+                  <p className="text-3xl font-bold text-[#C1121F]">6</p>
                   <p className="text-sm text-gray-400">Specialized Sectors</p>
                 </div>
                 <div>
@@ -239,7 +240,7 @@ export default function Home() {
                     ))}
                   </div>
 
-                  <a href="/sectors" className="w-full py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm transition-all duration-300 hover:bg-[#0A1F44] hover:text-white flex items-center justify-center gap-2">
+                  <a href={`/sectors/${sector.id}`} className="w-full py-2 border border-[#0A1F44] text-[#0A1F44] font-semibold rounded-sm transition-all duration-300 hover:bg-[#0A1F44] hover:text-white flex items-center justify-center gap-2" aria-label={`Learn more about ${sector.name} recruitment services`}>
                     Learn More <ArrowRight size={16} />
                   </a>
                 </div>
@@ -367,6 +368,7 @@ export default function Home() {
           </p>
         </div>
       </section>
+      </main>
 
       <Footer />
     </div>
