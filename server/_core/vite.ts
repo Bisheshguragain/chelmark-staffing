@@ -58,10 +58,9 @@ export function serveStatic(app: Express) {
     );
   }
 
-  app.use(express.static(distPath));
-
-  // Dynamically generate sitemap.xml
+  // Dynamically generate sitemap.xml (MUST be before express.static)
   app.get("/sitemap.xml", (_req, res) => {
+    console.log("[Sitemap] Serving dynamic sitemap.xml");
     const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -165,12 +164,16 @@ export function serveStatic(app: Express) {
     res.send(sitemap);
   });
 
-  // Dynamically generate robots.txt
+  // Dynamically generate robots.txt (MUST be before express.static)
   app.get("/robots.txt", (_req, res) => {
+    console.log("[Robots] Serving dynamic robots.txt");
     const robots = `User-agent: *\nAllow: /\n\nSitemap: https://www.chelmark.co.uk/sitemap.xml\n\nCrawl-delay: 1`;
     res.header("Content-Type", "text/plain");
     res.send(robots);
   });
+
+  // Serve static files AFTER dynamic routes
+  app.use(express.static(distPath));
 
   // fall through to index.html if the file doesn't exist
   app.use("*", (_req, res) => {

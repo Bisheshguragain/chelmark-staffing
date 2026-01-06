@@ -237,3 +237,11 @@
   - Also created dynamic robots.txt route
 - [x] Tested on dev server - Working perfectly
 - [ ] Test on production after deployment
+
+## Sitemap Still Empty After Publishing Dynamic Route - Critical Issue
+- [x] Check if dynamic route is registered in production - Route was registered but wrong order
+- [x] Verify route order (must be before express.static) - FIXED: Moved routes before express.static
+- [x] Root cause: express.static was serving empty sitemap.xml file before dynamic route
+- [x] Solution: Moved app.get("/sitemap.xml") and app.get("/robots.txt") BEFORE app.use(express.static())
+- [x] Add console logging to verify route is hit - Added [Sitemap] and [Robots] logs
+- [x] Test route priority and middleware order - Working perfectly on dev server
