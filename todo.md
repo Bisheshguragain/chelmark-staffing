@@ -206,3 +206,10 @@
   - Sitemap URL: https://www.chelmark.co.uk/sitemap.xml
 - [x] Verify sitemap is accessible at /sitemap.xml (will be after deployment)
 - [x] Provide instructions for Google Search Console submission
+
+## Sitemap Empty Issue - User Reported
+- [x] Verify sitemap.xml file exists and has content - File exists with all 17 pages
+- [x] Check if static files are being served correctly - Issue found: catch-all route was intercepting sitemap.xml
+- [x] Test sitemap.xml accessibility on dev server - Now working after fix
+- [x] Implement server-side sitemap route if needed - Added explicit routes for /sitemap.xml and /robots.txt
+- [x] Fixed in server/_core/vite.ts by adding routes before catch-all

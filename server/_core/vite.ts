@@ -60,6 +60,15 @@ export function serveStatic(app: Express) {
 
   app.use(express.static(distPath));
 
+  // Explicitly serve sitemap.xml and robots.txt before catch-all
+  app.get("/sitemap.xml", (_req, res) => {
+    res.sendFile(path.resolve(distPath, "sitemap.xml"));
+  });
+
+  app.get("/robots.txt", (_req, res) => {
+    res.sendFile(path.resolve(distPath, "robots.txt"));
+  });
+
   // fall through to index.html if the file doesn't exist
   app.use("*", (_req, res) => {
     res.sendFile(path.resolve(distPath, "index.html"));
