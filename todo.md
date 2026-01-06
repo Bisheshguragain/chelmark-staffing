@@ -221,3 +221,8 @@
 - [ ] Publish checkpoint
 - [ ] User clicks "Verify" in Google Search Console
 - [ ] Submit sitemap.xml after verification
+
+## Remove Google Search Console HTML Meta Tag - User Requested
+- [x] Remove google-site-verification meta tag from index.html
+- [x] DNS TXT record verification already complete in IONOS
+- [x] HTML tag no longer needed - Removed from client/index.html
