@@ -245,3 +245,18 @@
 - [x] Solution: Moved app.get("/sitemap.xml") and app.get("/robots.txt") BEFORE app.use(express.static())
 - [x] Add console logging to verify route is hit - Added [Sitemap] and [Robots] logs
 - [x] Test route priority and middleware order - Working perfectly on dev server
+
+## CRITICAL: Sitemap Empty on Both Domains After Multiple Fixes - RESOLVED
+- [x] Sitemap empty on chelmark-unyh5sjh.manus.space (published 7 mins ago)
+- [x] Sitemap empty on www.chelmark.co.uk
+- [x] Fixed route order twice but still not working in production
+- [x] Root cause #1: Static sitemap.xml file in client/public/ was being deployed
+- [x] Root cause #2: Routes were only in serveStatic (production), not in setupVite (development)
+- [x] Root cause #3: Vite middleware catch-all was intercepting /sitemap.xml in dev mode
+- [x] Solution implemented:
+  1. Deleted static sitemap.xml and robots.txt from client/public/
+  2. Added dynamic routes to BOTH setupVite (dev) and serveStatic (prod)
+  3. Placed routes BEFORE Vite middleware in setupVite
+  4. Placed routes BEFORE express.static in serveStatic
+- [x] Tested in development - Working perfectly
+- [ ] Ready for production deployment
