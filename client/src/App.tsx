@@ -19,6 +19,8 @@ import ComplianceFM from "./pages/ComplianceFM";
 import ComplianceSecurity from "./pages/ComplianceSecurity";
 import ComplianceHospitality from "./pages/ComplianceHospitality";
 import ComplianceTechnology from "./pages/ComplianceTechnology";
+import CookiePolicy from "./pages/CookiePolicy";
+import CookieBanner from "./components/CookieBanner";
 
 /**
  * Chelmark Staffing - App Theme Configuration
@@ -44,6 +46,7 @@ function Router() {
       <Route path={"/compliance/security"} component={ComplianceSecurity} />
       <Route path={"/compliance/hospitality"} component={ComplianceHospitality} />
       <Route path={"/compliance/technology"} component={ComplianceTechnology} />
+      <Route path={"/cookie-policy"} component={CookiePolicy} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
@@ -66,6 +69,7 @@ function App() {
           <Toaster />
           <Router />
           <LiveChat />
+          <CookieBanner />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
