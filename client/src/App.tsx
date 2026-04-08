@@ -20,6 +20,7 @@ import ComplianceSecurity from "./pages/ComplianceSecurity";
 import ComplianceHospitality from "./pages/ComplianceHospitality";
 import ComplianceTechnology from "./pages/ComplianceTechnology";
 import CookiePolicy from "./pages/CookiePolicy";
+import SectorDetail from "./pages/SectorDetail";
 import CookieBanner from "./components/CookieBanner";
 
 /**
@@ -34,6 +35,7 @@ function Router() {
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/sectors"} component={Sectors} />
+      <Route path={"/sectors/:id"} component={SectorDetail} />
       <Route path={"/about"} component={About} />
       <Route path={"/jobs"} component={JobListings} />
       <Route path={"/job/:id"} component={JobDetail} />

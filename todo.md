@@ -323,3 +323,10 @@
 - [x] Add cookie policy link to footer
 - [x] Test cookie consent flow (accept, reject, manage preferences)
 - [x] Ensure GDPR/PECR compliance
+
+## Sector Detail Pages 404 Fix - User Reported
+- [x] Create SectorDetail.tsx dynamic page for /sectors/:id routes
+- [x] Add /sectors/:id route to App.tsx
+- [x] Ensure all 6 sector IDs (care, education, fm, security, hospitality, technology) are handled
+- [x] Link sector detail pages to compliance pages
+- [x] Test all sector detail routes
