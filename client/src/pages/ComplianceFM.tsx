@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
 
 /**
@@ -66,6 +67,18 @@ export default function ComplianceFM() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Facilities Management Compliance Requirements | Chelmark FM Staffing"
+        description="Chelmark FM's compliance standards for facilities management professionals: IOSH, NEBOSH, CSCS, Right to Work, and HSE regulatory requirements for safe workplace management across the UK."
+        canonical="/compliance/fm"
+        keywords="FM compliance UK, facilities management compliance, IOSH NEBOSH requirements, CSCS card, HSE compliance staffing"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: 'Chelmark FM', url: '/sectors/fm' },
+          { name: 'Compliance', url: '/compliance/fm' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

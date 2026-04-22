@@ -3,10 +3,21 @@
  * Design: Corporate Minimalism with Strategic Boldness
  * ICO-compliant privacy policy for UK recruitment agency
  */
+import SEOHead from '@/components/SEOHead';
 
 export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen bg-white pt-40 pb-16">
+      <SEOHead
+        title="Privacy Policy | Chelmark Staffing"
+        description="Read Chelmark Staffing's Privacy Policy. We are committed to protecting your personal data in compliance with UK GDPR and the Data Protection Act 2018."
+        canonical="/privacy"
+        keywords="Chelmark Staffing privacy policy, data protection, GDPR recruitment agency UK"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Privacy Policy', url: '/privacy' },
+        ]}
+      />
       <div className="container max-w-4xl">
         <div className="mb-12">
           <h1 className="text-4xl font-bold text-[#0A1F44] mb-4">Privacy Policy</h1>

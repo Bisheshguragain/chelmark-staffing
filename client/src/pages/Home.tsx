@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { ArrowRight, CheckCircle, Users, Zap, Shield } from 'lucide-react';
 import { useAuth } from '@/_core/hooks/useAuth';
 
@@ -82,8 +83,65 @@ export default function Home() {
     },
   ];
 
+  const homeJsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: 'Chelmark Staffing Ltd',
+      url: 'https://www.chelmark.co.uk',
+      logo: 'https://www.chelmark.co.uk/chelmark-logo.png',
+      description: 'UK recruitment agency specialising in Care, Education, Facilities Management, Security, Hospitality, and Technology staffing across the UK.',
+      telephone: '+44-121-269-0130',
+      email: 'info@chelmark.co.uk',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Suite 20, Neals Corner, 2 Bath Road',
+        addressLocality: 'Hounslow',
+        addressRegion: 'London',
+        postalCode: 'TW3 3HJ',
+        addressCountry: 'GB',
+      },
+      areaServed: 'GB',
+      sameAs: [
+        'https://www.linkedin.com/company/chelmark-staffing',
+        'https://www.twitter.com/chelmarkstaff',
+      ],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Staffing Services',
+        itemListElement: [
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Care Staffing' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Education Staffing' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Facilities Management Staffing' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Security Staffing' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hospitality Staffing' } },
+          { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Technology Staffing' } },
+        ],
+      },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'Chelmark Staffing',
+      url: 'https://www.chelmark.co.uk',
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: 'https://www.chelmark.co.uk/jobs?search={search_term_string}',
+        'query-input': 'required name=search_term_string',
+      },
+    },
+  ];
+
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="UK Recruitment Agency | Care, Education, Security & FM Staffing"
+        noSuffix
+        description="Chelmark Staffing is a premier UK recruitment agency specialising in Care, Education, Facilities Management, Security, Hospitality and Technology. Rapid, compliant placements nationwide. Call 0121 269 0130."
+        canonical="/"
+        keywords="UK recruitment agency, staffing solutions UK, care staffing agency, education recruitment UK, security staffing, FM staffing, hospitality recruitment, technology recruitment"
+        jsonLd={homeJsonLd}
+      />
       <Header />
       <main>
 

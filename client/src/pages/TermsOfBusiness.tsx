@@ -3,10 +3,21 @@
  * Design: Corporate Minimalism with Strategic Boldness
  * Standard terms of business for UK recruitment agency
  */
+import SEOHead from '@/components/SEOHead';
 
 export default function TermsOfBusiness() {
   return (
     <div className="min-h-screen bg-white pt-40 pb-16">
+      <SEOHead
+        title="Terms of Business | Chelmark Staffing"
+        description="Read Chelmark Staffing's Terms of Business governing our recruitment services for candidates, employers, and website users across the UK."
+        canonical="/terms"
+        keywords="Chelmark Staffing terms of business, recruitment agency terms, staffing agency terms UK"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Terms of Business', url: '/terms' },
+        ]}
+      />
       <div className="container max-w-4xl">
         <div className="mb-12">
           <h1 className="text-4xl font-bold text-[#0A1F44] mb-4">Terms of Business</h1>

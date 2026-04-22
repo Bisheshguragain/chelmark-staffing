@@ -330,3 +330,31 @@
 - [x] Ensure all 6 sector IDs (care, education, fm, security, hospitality, technology) are handled
 - [x] Link sector detail pages to compliance pages
 - [x] Test all sector detail routes
+
+## Full SEO Overhaul - User Requested
+- [x] Audit Google indexing status (9 pages indexed, 14+ not yet indexed)
+- [x] Install react-helmet-async for dynamic per-page meta tags
+- [x] Create SEOHead component with title, description, canonical, OG, Twitter Card, JSON-LD
+- [x] Add HelmetProvider to main.tsx
+- [x] Apply SEO to Home page (noSuffix title, FAQPage JSON-LD, Organization schema)
+- [x] Apply SEO to About page
+- [x] Apply SEO to Sectors overview page
+- [x] Apply SEO to all 6 SectorDetail pages (dynamic, with FAQPage JSON-LD)
+- [x] Apply SEO to JobListings page
+- [x] Apply SEO to Contact page
+- [x] Apply SEO to PrivacyPolicy page
+- [x] Apply SEO to TermsOfBusiness page
+- [x] Apply SEO to CookiePolicy page
+- [x] Apply SEO to ComplianceCare page
+- [x] Apply SEO to ComplianceEducation page
+- [x] Apply SEO to ComplianceFM page
+- [x] Apply SEO to ComplianceSecurity page
+- [x] Apply SEO to ComplianceHospitality page
+- [x] Apply SEO to ComplianceTechnology page
+- [x] Apply SEO to JobDetail page (dynamic JobPosting JSON-LD)
+- [x] Fix duplicate title suffix on SectorDetail (noSuffix prop)
+- [x] Remove competing static meta tags from index.html so Helmet has full control
+- [x] Update sitemap.xml with all correct URLs, lastmod, priorities, changefreq
+- [x] Update robots.txt with correct Sitemap URL and explicit bot directives
+- [x] Update index.html with enhanced LocalBusiness and WebSite JSON-LD schemas
+- [x] Verify canonical URLs inject correctly per-page

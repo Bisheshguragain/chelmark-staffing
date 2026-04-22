@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
 
 /**
@@ -66,6 +67,18 @@ export default function ComplianceCare() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Care Sector Compliance Requirements | Chelmark Care Staffing"
+        description="Chelmark Care's compliance standards for care professionals: Enhanced DBS, Care Certificate, Right to Work, professional references, and regulatory requirements for working with vulnerable adults and children in the UK."
+        canonical="/compliance/care"
+        keywords="care compliance UK, DBS check care workers, care certificate requirements, care staffing compliance"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: 'Chelmark Care', url: '/sectors/care' },
+          { name: 'Compliance', url: '/compliance/care' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

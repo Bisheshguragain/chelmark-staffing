@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { Phone, Mail, MapPin, Clock, Users, Briefcase, Loader2 } from 'lucide-react';
 import { useState } from 'react';
 import { sendContactEmail } from '@/lib/emailService';
@@ -82,6 +83,21 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Contact Chelmark Staffing | UK Recruitment Agency"
+        description="Contact Chelmark Staffing Ltd for recruitment solutions across Care, Education, FM, Security, Hospitality and Technology. Call 0121 269 0130 or email info@chelmark.co.uk."
+        canonical="/contact"
+        keywords="contact Chelmark Staffing, recruitment agency contact, staffing enquiry UK, 0121 269 0130"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Contact', url: '/contact' },
+        ]}
+        faqs={[
+          { question: 'How do I contact Chelmark Staffing?', answer: 'You can contact Chelmark Staffing by calling 0121 269 0130, emailing info@chelmark.co.uk, or by completing the contact form on our website.' },
+          { question: 'Where is Chelmark Staffing located?', answer: 'Chelmark Staffing is located at Suite 20, Neals Corner, 2 Bath Road, Hounslow, TW3 3HJ.' },
+          { question: 'Does Chelmark Staffing work with employers and candidates?', answer: 'Yes, Chelmark Staffing works with both employers seeking qualified staff and candidates looking for employment across our specialist sectors.' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

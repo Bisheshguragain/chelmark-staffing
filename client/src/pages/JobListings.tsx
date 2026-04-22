@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { Search, MapPin, Briefcase, Clock, Filter, X, ArrowRight } from 'lucide-react';
 import { useState, useMemo } from 'react';
 
@@ -360,6 +361,21 @@ export default function JobListings() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Jobs & Vacancies | Care, Education, Security & FM Jobs UK"
+        description="Browse current job vacancies at Chelmark Staffing across Care, Education, Facilities Management, Security, Hospitality and Technology sectors. Apply online today."
+        canonical="/jobs"
+        keywords="care jobs UK, education jobs, security jobs, FM jobs, hospitality jobs, staffing vacancies UK, Chelmark jobs"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Job Opportunities', url: '/jobs' },
+        ]}
+        faqs={[
+          { question: 'What types of jobs does Chelmark Staffing offer?', answer: 'Chelmark Staffing offers roles across Care, Education, Facilities Management, Security, Hospitality, and Technology sectors, including full-time, part-time, temporary, and contract positions.' },
+          { question: 'How do I apply for a job at Chelmark Staffing?', answer: 'You can browse current vacancies on our jobs page and apply directly online, or contact us at info@chelmark.co.uk or call 0121 269 0130 to speak with a consultant.' },
+          { question: 'Does Chelmark Staffing offer temporary and permanent positions?', answer: 'Yes, Chelmark Staffing offers both temporary and permanent placements across all our specialist sectors.' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

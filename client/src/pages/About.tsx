@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { Award, Users, Zap, Shield, TrendingUp, Clock, CheckCircle, ArrowRight } from 'lucide-react';
 
 /**
@@ -126,6 +127,16 @@ const testimonials: Testimonial[] = [
 export default function About() {
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="About Chelmark Staffing | UK Recruitment Agency"
+        description="Learn about Chelmark Staffing Ltd — a UK recruitment agency headquartered in Hounslow, London, specialising in Care, Education, FM, Security, Hospitality and Technology staffing since our founding."
+        canonical="/about"
+        keywords="about Chelmark Staffing, UK recruitment agency history, staffing company London, Hounslow recruitment"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'About Us', url: '/about' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

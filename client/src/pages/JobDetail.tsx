@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { MapPin, Briefcase, Clock, CheckCircle, ArrowLeft, Share2, Loader2 } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { useLocation } from 'wouter';
@@ -895,6 +896,40 @@ export default function JobDetail() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title={`${job.title} | ${job.sectorLabel} Jobs UK`}
+        description={`${job.title} vacancy in ${job.location}. ${job.type} role in ${job.sectorLabel}. ${job.description.slice(0, 100)}... Apply now with Chelmark Staffing.`}
+        canonical={`/job/${job.id}`}
+        keywords={`${job.title} job UK, ${job.sectorLabel.toLowerCase()} jobs, ${job.location} jobs, Chelmark Staffing vacancies`}
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Job Opportunities', url: '/jobs' },
+          { name: job.title, url: `/job/${job.id}` },
+        ]}
+        jsonLd={[{
+          '@context': 'https://schema.org',
+          '@type': 'JobPosting',
+          title: job.title,
+          description: job.description,
+          hiringOrganization: {
+            '@type': 'Organization',
+            name: 'Chelmark Staffing Ltd',
+            sameAs: 'https://www.chelmark.co.uk',
+          },
+          jobLocation: {
+            '@type': 'Place',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: job.location,
+              addressCountry: 'GB',
+            },
+          },
+          employmentType: job.type.toUpperCase().replace('-', '_'),
+          datePosted: '2026-01-06',
+          validThrough: '2026-12-31',
+          url: `https://www.chelmark.co.uk/job/${job.id}`,
+        }]}
+      />
       <Header />
 
       <div className="bg-[#F2F3F5] border-b border-gray-200 pt-32 md:pt-36">

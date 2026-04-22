@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, Briefcase, TrendingUp, ArrowRight, ArrowLeft, Phone, Mail } from 'lucide-react';
 import { useParams } from 'wouter';
 
@@ -219,8 +220,56 @@ export default function SectorDetail() {
     );
   }
 
+  const sectorFaqs: Record<string, { question: string; answer: string }[]> = {
+    care: [
+      { question: 'How quickly can Chelmark Care provide care staff?', answer: 'Chelmark Care can typically place qualified care workers within 24–48 hours for urgent requirements. Our pre-vetted pool of care professionals means we can respond rapidly to staffing needs.' },
+      { question: 'Are Chelmark Care workers DBS checked?', answer: 'Yes. All care professionals placed by Chelmark Care hold an Enhanced DBS certificate and are checked against the barred list before any placement.' },
+      { question: 'What types of care roles does Chelmark fill?', answer: 'We fill a wide range of care roles including Care Workers, Nurses (RN and LPN), Healthcare Assistants, Support Workers, Care Coordinators, and Residential Managers.' },
+    ],
+    education: [
+      { question: 'Can Chelmark Education provide same-day supply teachers?', answer: 'Yes, Chelmark Education offers same-day supply teacher cover for schools across the UK. Our extensive network of qualified, DBS-checked teachers allows us to respond to urgent requests.' },
+      { question: 'Are all Chelmark Education teachers DBS checked?', answer: 'Absolutely. Every teacher and teaching assistant placed by Chelmark Education holds a current Enhanced DBS certificate and meets all safeguarding requirements.' },
+      { question: 'What education roles does Chelmark recruit for?', answer: 'We recruit Primary and Secondary Teachers, Supply Teachers, Teaching Assistants, Learning Support Assistants, School Administrators, and Exam Invigilators.' },
+    ],
+    fm: [
+      { question: 'What facilities management roles does Chelmark FM cover?', answer: 'Chelmark FM covers Facilities Managers, Cleaners and Housekeeping staff, Maintenance Technicians, Catering Staff, and Receptionists for corporate and commercial environments.' },
+      { question: 'Does Chelmark FM provide both temporary and permanent FM staff?', answer: 'Yes, Chelmark FM offers both temporary and permanent placement solutions to suit your operational requirements and budget.' },
+      { question: 'How does Chelmark FM ensure health and safety compliance?', answer: 'All FM professionals placed by Chelmark hold relevant health and safety certifications and are vetted for compliance with current H&S legislation before placement.' },
+    ],
+    security: [
+      { question: 'Are all Chelmark Security staff SIA licensed?', answer: 'Yes. Every security professional placed by Chelmark Security holds a valid SIA (Security Industry Authority) licence, which is verified before any placement.' },
+      { question: 'Can Chelmark Security provide event security at short notice?', answer: 'Yes, Chelmark Security can deploy event security personnel with as little as 2 hours notice, subject to availability. We maintain a ready pool of SIA-licensed event security staff.' },
+      { question: 'What security roles does Chelmark recruit for?', answer: 'We recruit Security Guards, Security Supervisors, Event Security Staff, Door Supervisors, Control Room Operators, and Mobile Patrol Officers.' },
+    ],
+    hospitality: [
+      { question: 'Can Chelmark Hospitality provide staff for large events?', answer: 'Yes, Chelmark Hospitality specialises in event staffing for large-scale functions, providing Waitstaff, Chefs, Bartenders, and Event Coordinators at scale.' },
+      { question: 'What hospitality roles does Chelmark recruit for?', answer: 'We recruit Chefs and Kitchen Staff, Waitstaff and Servers, Bartenders, Hotel Housekeeping, Front Desk Staff, and Event Coordinators.' },
+      { question: 'How does Chelmark ensure hospitality staff meet service standards?', answer: 'All hospitality professionals are interviewed and assessed for customer service skills, presentation, and relevant experience before being added to our talent pool.' },
+    ],
+    technology: [
+      { question: 'Does Chelmark Technology provide contract or permanent IT staff?', answer: 'Chelmark Technology provides both contract and permanent technology placements, from short-term project-based contracts to full-time permanent hires.' },
+      { question: 'What technology roles does Chelmark recruit for?', answer: 'We recruit Software Developers, Full Stack Engineers, Systems Administrators, IT Support Specialists, Database Administrators, and Cloud Engineers.' },
+      { question: 'How quickly can Chelmark Technology fill an IT vacancy?', answer: 'For contract roles, Chelmark Technology can typically present shortlisted candidates within 48–72 hours. Permanent placements typically take 1–2 weeks depending on requirements.' },
+    ],
+  };
+
+  const faqs = sectorFaqs[sector.id] || [];
+
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title={`${sector.name} | ${sector.tagline} | Chelmark Staffing`}
+        noSuffix={true}
+        description={`${sector.description} Chelmark Staffing provides rapid, compliant ${sector.name.replace('Chelmark ', '')} staffing solutions across the UK. Call 0121 269 0130.`}
+        canonical={`/sectors/${sector.id}`}
+        keywords={`${sector.name.toLowerCase()} agency UK, ${sector.tagline.toLowerCase()}, ${sector.roles.slice(0, 3).join(', ').toLowerCase()}, chelmark staffing`}
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: sector.name, url: `/sectors/${sector.id}` },
+        ]}
+        faqs={faqs}
+      />
       <Header />
 
       <main>

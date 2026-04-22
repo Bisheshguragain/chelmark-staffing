@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
 
 /**
@@ -66,6 +67,18 @@ export default function ComplianceEducation() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Education Sector Compliance Requirements | Chelmark Education Staffing"
+        description="Chelmark Education's compliance standards for teachers and education staff: Enhanced DBS, Barred List checks, Qualified Teacher Status, Right to Work, and Ofsted safeguarding requirements for UK schools."
+        canonical="/compliance/education"
+        keywords="education compliance UK, teacher DBS check, QTS requirements, school safeguarding compliance, supply teacher compliance"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: 'Chelmark Education', url: '/sectors/education' },
+          { name: 'Compliance', url: '/compliance/education' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
 
 /**
@@ -66,6 +67,18 @@ export default function ComplianceSecurity() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Security Sector Compliance Requirements | Chelmark Security Staffing"
+        description="Chelmark Security's compliance standards: SIA licence verification, Enhanced DBS, First Aid, Right to Work, and all regulatory requirements for professional security staff across the UK."
+        canonical="/compliance/security"
+        keywords="SIA licence compliance, security guard compliance UK, DBS check security staff, security staffing requirements"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: 'Chelmark Security', url: '/sectors/security' },
+          { name: 'Compliance', url: '/compliance/security' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

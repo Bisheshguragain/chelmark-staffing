@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
 
 /**
@@ -66,6 +67,18 @@ export default function ComplianceTechnology() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Technology Sector Compliance Requirements | Chelmark Technology Staffing"
+        description="Chelmark Technology's compliance standards for IT professionals: DBS checks, Right to Work, GDPR/data protection training, cybersecurity certifications, and professional reference requirements for UK technology roles."
+        canonical="/compliance/technology"
+        keywords="technology staffing compliance UK, IT contractor compliance, GDPR training IT staff, cybersecurity compliance UK"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: 'Chelmark Technology', url: '/sectors/technology' },
+          { name: 'Compliance', url: '/compliance/technology' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

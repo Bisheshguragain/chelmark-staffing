@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, Users, Briefcase, TrendingUp } from 'lucide-react';
 
 /**
@@ -139,6 +140,16 @@ export default function Sectors() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Our Sectors | Care, Education, FM, Security, Hospitality & Technology Staffing"
+        description="Chelmark Staffing provides specialist recruitment across six sectors: Care, Education, Facilities Management, Security, Hospitality, and Technology. Find qualified staff across the UK."
+        canonical="/sectors"
+        keywords="care staffing UK, education recruitment, facilities management staffing, security staffing agency, hospitality recruitment, technology recruitment UK"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}

@@ -1,10 +1,21 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { Cookie, Shield, Settings, Info } from 'lucide-react';
 
 export default function CookiePolicy() {
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Cookie Policy | Chelmark Staffing"
+        description="Read Chelmark Staffing's Cookie Policy. Learn how we use cookies on our website, your choices, and how to manage your cookie preferences in compliance with UK GDPR and PECR."
+        canonical="/cookie-policy"
+        keywords="Chelmark Staffing cookie policy, cookies GDPR, manage cookies UK"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Cookie Policy', url: '/cookie-policy' },
+        ]}
+      />
       <Header />
 
       <main className="pt-32 md:pt-40 pb-16 md:pb-24">

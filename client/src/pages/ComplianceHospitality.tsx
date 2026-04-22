@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEOHead from '@/components/SEOHead';
 import { CheckCircle, AlertCircle, FileText, Shield } from 'lucide-react';
 
 /**
@@ -66,6 +67,18 @@ export default function ComplianceHospitality() {
 
   return (
     <div className="min-h-screen bg-white">
+      <SEOHead
+        title="Hospitality Sector Compliance Requirements | Chelmark Hospitality Staffing"
+        description="Chelmark Hospitality's compliance standards: Food Hygiene Level 2, DBS checks, Right to Work, alcohol licensing, and health and safety requirements for hospitality professionals across the UK."
+        canonical="/compliance/hospitality"
+        keywords="hospitality compliance UK, food hygiene certificate, hospitality staffing requirements, DBS check hospitality"
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Our Sectors', url: '/sectors' },
+          { name: 'Chelmark Hospitality', url: '/sectors/hospitality' },
+          { name: 'Compliance', url: '/compliance/hospitality' },
+        ]}
+      />
       <Header />
 
       {/* Hero Section */}
