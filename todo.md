@@ -358,3 +358,12 @@
 - [x] Update robots.txt with correct Sitemap URL and explicit bot directives
 - [x] Update index.html with enhanced LocalBusiness and WebSite JSON-LD schemas
 - [x] Verify canonical URLs inject correctly per-page
+
+## LLMs.txt + AI Crawler Optimisation - User Requested
+- [x] Research llms.txt standard format and best practices
+- [x] Create /llms.txt with structured site overview for AI/LLM consumption
+- [x] Create /llms-full.txt with full page content for AI deep indexing
+- [x] Update robots.txt to explicitly allow all major AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Googlebot-Extended, etc.)
+- [x] Generate clean sitemap.xml for Google Search Console submission
+- [x] Expose llms.txt and llms-full.txt via server routes
+- [x] Test all files accessible at correct URLs

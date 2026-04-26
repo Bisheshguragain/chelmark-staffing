@@ -1,0 +1,48 @@
+# Chelmark Staffing
+
+> Chelmark Staffing Ltd is a premier UK recruitment agency headquartered in Hounslow, London. We specialise in six sectors: Care, Education, Facilities Management (FM), Security, Hospitality, and Technology. We provide rapid, compliant staffing solutions to employers across the United Kingdom, combining rigorous candidate vetting with fast placement turnaround.
+
+Chelmark Staffing was founded to bridge the gap between qualified professionals and organisations that need them quickly and compliantly. Every candidate is thoroughly vetted, background-checked, and matched to the specific compliance requirements of their sector. We operate nationwide across the UK with a dedicated team for each of our six specialist sectors.
+
+**Contact:** 0121 269 0130 | info@chelmark.co.uk
+**Address:** Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ
+**Website:** https://www.chelmark.co.uk
+
+## Company Overview
+
+- [About Chelmark Staffing](https://www.chelmark.co.uk/about): Company history, mission, values, leadership team, and why employers and candidates choose Chelmark Staffing.
+- [Contact Us](https://www.chelmark.co.uk/contact): Get in touch with our team — employer enquiries, candidate registrations, and general contact information.
+
+## Specialist Sectors
+
+- [Chelmark Care](https://www.chelmark.co.uk/sectors/care): Healthcare and elderly care staffing — Care Workers, Nurses (RN/LPN), Healthcare Assistants, Support Workers, Care Coordinators, and Residential Managers. CQC-compliant placements for care homes, hospitals, and community health services.
+- [Chelmark Education](https://www.chelmark.co.uk/sectors/education): Educational staffing — qualified Teachers (Primary & Secondary), Supply Teachers, Teaching Assistants, Learning Support Assistants, Administrators, and Exam Invigilators. DBS-checked, safeguarding-compliant.
+- [Chelmark FM](https://www.chelmark.co.uk/sectors/fm): Facilities Management staffing — Facilities Managers, Cleaners, Maintenance Technicians, HVAC Engineers, and Grounds Maintenance staff for corporate and commercial environments.
+- [Chelmark Security](https://www.chelmark.co.uk/sectors/security): Professional security staffing — SIA-licensed Security Guards, Door Supervisors, CCTV Operators, Event Security, and Security Supervisors for corporate, retail, and events.
+- [Chelmark Hospitality](https://www.chelmark.co.uk/sectors/hospitality): Hospitality staffing — Chefs, Waitstaff, Bartenders, Hotel Receptionists, Event Coordinators, and Kitchen Porters for hotels, restaurants, and events.
+- [Chelmark Technology](https://www.chelmark.co.uk/sectors/technology): Technology and IT staffing — Software Developers, IT Support Engineers, Systems Architects, Data Analysts, Cybersecurity Specialists, and Project Managers.
+- [All Sectors Overview](https://www.chelmark.co.uk/sectors): Full overview of all six recruitment sectors with role listings and sector-specific information.
+
+## Job Listings
+
+- [Current Vacancies](https://www.chelmark.co.uk/jobs): Browse all current job listings across all six sectors. Includes permanent, temporary, and contract roles across the UK.
+
+## Compliance & Regulatory Information
+
+- [Care Sector Compliance](https://www.chelmark.co.uk/compliance/care): CQC standards, DBS checks, safeguarding requirements, and regulatory compliance for care sector placements.
+- [Education Sector Compliance](https://www.chelmark.co.uk/compliance/education): DBS enhanced checks, safeguarding policies, Ofsted compliance, and teacher qualification verification.
+- [Facilities Management Compliance](https://www.chelmark.co.uk/compliance/fm): Health & Safety at Work Act compliance, COSHH, risk assessments, and FM-specific regulatory requirements.
+- [Security Sector Compliance](https://www.chelmark.co.uk/compliance/security): SIA licensing, BS 7858 screening, vetting procedures, and Security Industry Authority regulatory compliance.
+- [Hospitality Sector Compliance](https://www.chelmark.co.uk/compliance/hospitality): Food hygiene certifications, right-to-work checks, allergen awareness, and hospitality industry compliance.
+- [Technology Sector Compliance](https://www.chelmark.co.uk/compliance/technology): GDPR data handling, IR35 assessment, professional certifications, and technology sector vetting standards.
+
+## Legal & Policies
+
+- [Privacy Policy](https://www.chelmark.co.uk/privacy): How Chelmark Staffing collects, processes, and protects personal data under UK GDPR.
+- [Terms of Business](https://www.chelmark.co.uk/terms): Terms and conditions for employer and candidate engagements with Chelmark Staffing Ltd.
+- [Cookie Policy](https://www.chelmark.co.uk/cookie-policy): Information about cookies used on the Chelmark Staffing website and how to manage preferences.
+
+## Optional
+
+- [Sitemap](https://www.chelmark.co.uk/sitemap.xml): Full XML sitemap listing all pages on the Chelmark Staffing website.
+- [Robots.txt](https://www.chelmark.co.uk/robots.txt): Crawler access policy for the Chelmark Staffing website.
