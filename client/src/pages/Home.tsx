@@ -397,32 +397,32 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section id="contact" className="py-16 md:py-24 bg-[#0A1F44] text-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-[#C1121F] opacity-5 rounded-full -mr-48 -mt-48"></div>
+      <section id="contact" className="py-16 md:py-24 bg-[#C1121F] text-white relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-white opacity-5 rounded-full -mr-48 -mt-48"></div>
         
         <div className="container relative z-10 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Ready to Find Your Next Team Member?
           </h2>
           
-          <p className="text-lg text-gray-300 max-w-2xl mx-auto mb-8">
+          <p className="text-lg text-white/80 max-w-2xl mx-auto mb-8">
             Contact Chelmark Staffing today. We're committed to rapid delivery and institutional compliance.
           </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-            <a href="/contact" className="btn-secondary">
+            <a href="/contact" className="px-8 py-3 bg-white text-[#C1121F] font-semibold rounded-sm transition-all duration-300 hover:bg-[#0A1F44] hover:text-white focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2">
               Get in Touch
             </a>
             <a
               href="tel:01212690130"
-              className="btn-outline text-white border-white hover:bg-white hover:text-[#0A1F44]"
+              className="px-8 py-3 border-2 border-white text-white font-semibold rounded-sm transition-all duration-300 hover:bg-white hover:text-[#C1121F] focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2"
             >
               Call: 0121 269 0130
             </a>
           </div>
 
-          <p className="text-gray-400 text-lg">
-            Email: <a href="mailto:info@chelmark.co.uk" className="text-[#C1121F] hover:underline text-xl font-semibold">info@chelmark.co.uk</a>
+          <p className="text-white/80 text-lg">
+            Email: <a href="mailto:info@chelmark.co.uk" className="text-white font-semibold hover:underline text-xl">info@chelmark.co.uk</a>
           </p>
         </div>
       </section>
