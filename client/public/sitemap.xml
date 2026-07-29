@@ -192,6 +192,82 @@
   </url>
 
   <!-- ================================================ -->
+  <!-- Blog Pages                                        -->
+  <!-- ================================================ -->
+
+  <!-- Blog Listing -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Blog Post: How to Hire Care Workers -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/how-to-hire-care-workers-uk-2024</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: Supply Teacher Agency UK Guide -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/supply-teacher-agency-uk-guide</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: SIA Licence Requirements -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/sia-licence-requirements-uk-security-guards</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: Facilities Management Staffing UK -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/facilities-management-staffing-uk</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: Hospitality Staffing Agency UK -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/hospitality-staffing-agency-uk</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: IT Recruitment Agency UK -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/it-recruitment-agency-uk-tech-staffing</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: Right to Work Checks UK -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/right-to-work-checks-uk-employers-guide</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog Post: DBS Check Guide UK -->
+  <url>
+    <loc>https://www.chelmark.co.uk/blog/dbs-check-guide-uk-employers</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ================================================ -->
   <!-- Legal & Policy Pages                             -->
   <!-- ================================================ -->
 

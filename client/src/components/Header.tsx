@@ -14,6 +14,7 @@ export default function Header() {
     { label: 'Sectors', href: '/sectors' },
     { label: 'About', href: '/about' },
     { label: 'Jobs', href: '/jobs' },
+    { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ];
 

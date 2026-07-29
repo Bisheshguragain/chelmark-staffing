@@ -367,3 +367,12 @@
 - [x] Generate clean sitemap.xml for Google Search Console submission
 - [x] Expose llms.txt and llms-full.txt via server routes
 - [x] Test all files accessible at correct URLs
+
+## SEO Audit + Meta Titles + Blog System - User Requested
+- [ ] Audit all page meta titles and descriptions against Google best practices
+- [ ] Fix meta titles (50-60 chars) and descriptions (120-160 chars) on every page
+- [ ] Build /seo-audit page with live per-page SEO health scores
+- [ ] Design and implement blog system with categories, slugs, SEO-optimised post pages
+- [ ] Create initial blog posts targeting high-value keywords for each sector
+- [ ] Update sitemap.xml with all blog URLs
+- [ ] Add blog link to navigation and footer
