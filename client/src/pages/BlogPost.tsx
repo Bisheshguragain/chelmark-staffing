@@ -87,7 +87,7 @@ export default function BlogPost() {
       />
 
       {/* Hero */}
-      <section className="pt-40 pb-12 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
+      <section className="pt-48 md:pt-52 pb-12 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
         <div className="container max-w-4xl mx-auto">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-1 text-xs text-gray-400 mb-6">

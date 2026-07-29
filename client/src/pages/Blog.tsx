@@ -119,7 +119,7 @@ export default function Blog() {
       />
 
       {/* Hero */}
-      <section className="pt-40 pb-16 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
+      <section className="pt-48 md:pt-52 pb-16 bg-gradient-to-br from-[#0A1F44] to-[#1A1A1A] text-white">
         <div className="container">
           <div className="inline-block px-3 py-1 bg-[#C1121F] text-white text-xs font-semibold rounded-sm mb-4">
             Insights & Advice

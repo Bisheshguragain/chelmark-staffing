@@ -369,10 +369,19 @@
 - [x] Test all files accessible at correct URLs
 
 ## SEO Audit + Meta Titles + Blog System - User Requested
-- [ ] Audit all page meta titles and descriptions against Google best practices
-- [ ] Fix meta titles (50-60 chars) and descriptions (120-160 chars) on every page
-- [ ] Build /seo-audit page with live per-page SEO health scores
-- [ ] Design and implement blog system with categories, slugs, SEO-optimised post pages
-- [ ] Create initial blog posts targeting high-value keywords for each sector
-- [ ] Update sitemap.xml with all blog URLs
-- [ ] Add blog link to navigation and footer
+- [x] Audit all page meta titles and descriptions against Google best practices
+- [x] Fix meta titles (50-60 chars) and descriptions (120-160 chars) on every page
+- [x] Build /seo-audit page with live per-page SEO health scores
+- [x] Design and implement blog system with categories, slugs, SEO-optimised post pages
+- [x] Create initial blog posts targeting high-value keywords for each sector
+- [x] Update sitemap.xml with all blog URLs
+- [x] Add blog link to navigation and footer
+
+## Premium Legal Pages Redesign - User Requested
+- [x] Redesign Terms of Business page with premium layout and back button
+- [x] Redesign Privacy Policy page with premium layout and back button
+- [x] Redesign Cookie Policy page with premium layout and back button
+- [x] Add sticky table of contents sidebar to all legal pages
+- [x] Add branded hero header with icon to all legal pages
+- [x] Add cross-links between legal pages
+- [x] Test all three legal pages on dev server
