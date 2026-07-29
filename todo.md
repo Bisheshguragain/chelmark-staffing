@@ -385,3 +385,15 @@
 - [x] Add branded hero header with icon to all legal pages
 - [x] Add cross-links between legal pages
 - [x] Test all three legal pages on dev server
+
+## Blog Post Layout Redesign - User Requested
+- [x] Widen blog post layout to max-w-6xl full-width container
+- [x] Add sticky TOC sidebar with active heading highlighting (xl screens only)
+- [x] Add mobile TOC accordion toggle
+- [x] Improve typography with custom markdown components (larger text, better spacing)
+- [x] Add author card below article body
+- [x] Improve related posts to 3-column card grid
+- [x] Add share button with Web Share API and clipboard fallback
+- [x] Improve CTA block with gradient background and sector link
+- [x] Standardise template — all future blog posts automatically use same design
+- [x] Create BLOG_GUIDE.md with full authoring instructions for future posts
