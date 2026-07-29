@@ -397,3 +397,41 @@
 - [x] Improve CTA block with gradient background and sector link
 - [x] Standardise template — all future blog posts automatically use same design
 - [x] Create BLOG_GUIDE.md with full authoring instructions for future posts
+
+## Google Search Console Indexing Fixes - User Reported
+- [ ] Diagnose 16 "Page with redirect" issues (likely www vs non-www canonical split)
+- [ ] Fix www/non-www redirect — ensure chelmark.co.uk permanently redirects to www.chelmark.co.uk
+- [ ] Fix canonical URLs — ensure all pages use https://www.chelmark.co.uk/ (with www)
+- [ ] Diagnose and fix 1 "Soft 404" page
+- [ ] Diagnose 15 "Crawled - currently not indexed" pages (thin content, no internal links)
+- [ ] Strengthen thin content pages with more body text and internal links
+- [ ] Update sitemap to only include www.chelmark.co.uk URLs
+- [ ] Test all redirects and canonical tags after fix
+
+## Keyword Strategy Implementation - User Requested
+- [ ] Research and define site-wide primary keywords for UK staffing/recruitment
+- [ ] Define page-specific keyword sets for all 25+ pages
+- [ ] Apply keywords prop to SEOHead on every page
+- [ ] Update meta titles and descriptions to include primary keywords naturally
+- [ ] Ensure blog posts target long-tail keywords per sector
+- [ ] Update sitemap with non-www canonical URLs
+- [ ] Fix all www.chelmark.co.uk references in llms.txt and llms-full.txt
+
+## GSC Indexing + Keyword Consistency Fixes - Completed 2026-07-29
+- [x] Add noIndex prop to SEOHead component for internal/utility pages
+- [x] Add noindex,nofollow meta tag to /seo-audit page (internal tool, should not be indexed)
+- [x] Add FAQPage JSON-LD schema (faqs prop) to ComplianceCare SEOHead
+- [x] Add FAQPage JSON-LD schema (faqs prop) to ComplianceEducation SEOHead
+- [x] Add FAQPage JSON-LD schema (faqs prop) to ComplianceFM SEOHead
+- [x] Add FAQPage JSON-LD schema (faqs prop) to ComplianceSecurity SEOHead
+- [x] Add FAQPage JSON-LD schema (faqs prop) to ComplianceHospitality SEOHead
+- [x] Add FAQPage JSON-LD schema (faqs prop) to ComplianceTechnology SEOHead
+- [x] Fix footer sector links to point to /sectors/:id detail pages (not generic /sectors)
+- [x] Update sitemap.xml: remove 5 individual job detail URLs (thin/volatile content)
+- [x] Update sitemap.xml: remove /llms.txt entry (not an HTML page)
+- [x] Update sitemap.xml: update all stale lastmod dates from 2026-04-26 to 2026-07-29
+- [x] Fix About page keywords to start with primary trio: UK recruitment agency, staffing agency UK, Chelmark Staffing
+- [x] Fix BlogPost page keywords to prepend primary trio before post.tags
+- [x] Fix JobDetail page keywords to prepend primary trio before job-specific keywords
+- [x] Fix SectorDetail page keywords to start with primary trio before sector-specific keywords
+- [x] All pages now consistently use: "UK recruitment agency, staffing agency UK, Chelmark Staffing" as first three keywords

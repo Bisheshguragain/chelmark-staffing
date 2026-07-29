@@ -71,12 +71,19 @@ export default function ComplianceEducation() {
         title="Education Sector Compliance Requirements | Chelmark Education Staffing"
         description="Chelmark Education's compliance standards for teachers and education staff: Enhanced DBS, Barred List checks, Qualified Teacher Status, Right to Work, and Ofsted safeguarding requirements for UK schools."
         canonical="/compliance/education"
-        keywords="education compliance UK, teacher DBS check, QTS requirements, school safeguarding compliance, supply teacher compliance"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, education staffing compliance UK, teacher DBS check, QTS requirements, school safeguarding compliance, supply teacher compliance, Ofsted compliance staffing UK"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },
           { name: 'Chelmark Education', url: '/sectors/education' },
           { name: 'Compliance', url: '/compliance/education' },
+        ]}
+        faqs={[
+          { question: 'How long does the education compliance process take?', answer: 'The compliance process typically takes 2–4 weeks from initial application to final approval. This includes Enhanced DBS checks (5–10 working days), QTS verification (2–3 days), reference verification (3–5 days), and safeguarding training confirmation (1–2 days).' },
+          { question: 'Do I need QTS (Qualified Teacher Status) to teach through Chelmark?', answer: 'Yes, QTS is required for most teaching positions in schools. We verify your QTS status through the Teaching Regulation Agency (TRA) database. If you are a newly qualified teacher or from overseas, we can guide you through the QTS application process.' },
+          { question: 'Can I teach while my DBS check is pending?', answer: 'No. Enhanced DBS clearance must be completed and verified before you can begin teaching in schools. This is a regulatory requirement to protect children. We can sometimes arrange supply work in other sectors while your DBS is being processed.' },
+          { question: 'Do I need to complete Prevent Duty training for education roles?', answer: 'Yes, Prevent Duty training is mandatory for all school staff. If you have not completed it, we can provide guidance on accredited online courses. Most courses take 1–2 hours. Schools will often provide this training during induction if you have not completed it beforehand.' },
+          { question: 'What if I have a previous conviction and want to work in education?', answer: 'Having a conviction does not automatically exclude you from teaching. Each case is assessed individually based on the nature, severity, and time elapsed since the offence. Some convictions may be filtered under the Rehabilitation of Offenders Act. We encourage full disclosure upfront so we can advise you properly.' },
         ]}
       />
       <Header />

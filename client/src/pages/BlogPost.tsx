@@ -234,7 +234,7 @@ export default function BlogPost() {
         description={post.metaDescription}
         canonical={`/blog/${post.slug}`}
         ogType="article"
-        keywords={post.tags.join(', ')}
+        keywords={`UK recruitment agency, staffing agency UK, Chelmark Staffing, ${post.tags.join(', ')}`}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Blog', url: '/blog' },

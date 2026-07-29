@@ -375,6 +375,7 @@ export default function SEOAudit() {
         description="Internal SEO audit dashboard for Chelmark Staffing — showing meta titles, descriptions, canonical URLs, structured data, and indexing status for all pages."
         canonical="/seo-audit"
         keywords="Chelmark Staffing SEO audit, internal SEO dashboard"
+        noIndex
       />
 
       <div className="pt-40 pb-16 container">

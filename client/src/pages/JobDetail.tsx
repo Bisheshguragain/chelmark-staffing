@@ -900,7 +900,7 @@ export default function JobDetail() {
         title={`${job.title} | ${job.sectorLabel} Jobs UK`}
         description={`${job.title} vacancy in ${job.location}. ${job.type} role in ${job.sectorLabel}. ${job.description.slice(0, 100)}... Apply now with Chelmark Staffing.`}
         canonical={`/job/${job.id}`}
-        keywords={`${job.title} job UK, ${job.sectorLabel.toLowerCase()} jobs, ${job.location} jobs, Chelmark Staffing vacancies`}
+        keywords={`UK recruitment agency, staffing agency UK, Chelmark Staffing, ${job.title} job UK, ${job.sectorLabel.toLowerCase()} jobs, ${job.location} jobs, Chelmark Staffing vacancies`}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Job Opportunities', url: '/jobs' },

@@ -87,7 +87,7 @@ export default function Contact() {
         title="Contact Chelmark Staffing | UK Recruitment Agency"
         description="Contact Chelmark Staffing Ltd for recruitment solutions across Care, Education, FM, Security, Hospitality and Technology. Call 0121 269 0130 or email info@chelmark.co.uk."
         canonical="/contact"
-        keywords="contact Chelmark Staffing, recruitment agency contact, staffing enquiry UK, 0121 269 0130"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, contact Chelmark Staffing, recruitment agency contact UK, staffing enquiry UK, 0121 269 0130, hire staff UK, employer staffing enquiry, Hounslow recruitment agency"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Contact', url: '/contact' },

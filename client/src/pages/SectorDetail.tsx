@@ -262,7 +262,7 @@ export default function SectorDetail() {
         noSuffix={true}
         description={`${sector.description} Chelmark Staffing provides rapid, compliant ${sector.name.replace('Chelmark ', '')} staffing solutions across the UK. Call 0121 269 0130.`}
         canonical={`/sectors/${sector.id}`}
-        keywords={`${sector.name.toLowerCase()} agency UK, ${sector.tagline.toLowerCase()}, ${sector.roles.slice(0, 3).join(', ').toLowerCase()}, chelmark staffing`}
+        keywords={`UK recruitment agency, staffing agency UK, Chelmark Staffing, ${sector.name.toLowerCase()} agency UK, ${sector.tagline.toLowerCase()}, ${sector.roles.slice(0, 3).join(', ').toLowerCase()}`}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },

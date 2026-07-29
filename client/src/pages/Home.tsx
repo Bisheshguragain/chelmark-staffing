@@ -88,8 +88,8 @@ export default function Home() {
       '@context': 'https://schema.org',
       '@type': 'Organization',
       name: 'Chelmark Staffing Ltd',
-      url: 'https://www.chelmark.co.uk',
-      logo: 'https://www.chelmark.co.uk/chelmark-logo.png',
+      url: 'https://chelmark.co.uk',
+      logo: 'https://chelmark.co.uk/chelmark-logo.png',
       description: 'UK recruitment agency specialising in Care, Education, Facilities Management, Security, Hospitality, and Technology staffing across the UK.',
       telephone: '+44-121-269-0130',
       email: 'info@chelmark.co.uk',
@@ -123,10 +123,10 @@ export default function Home() {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
       name: 'Chelmark Staffing',
-      url: 'https://www.chelmark.co.uk',
+      url: 'https://chelmark.co.uk',
       potentialAction: {
         '@type': 'SearchAction',
-        target: 'https://www.chelmark.co.uk/jobs?search={search_term_string}',
+        target: 'https://chelmark.co.uk/jobs?search={search_term_string}',
         'query-input': 'required name=search_term_string',
       },
     },
@@ -139,7 +139,7 @@ export default function Home() {
         noSuffix
         description="Chelmark Staffing is a premier UK recruitment agency specialising in Care, Education, Facilities Management, Security, Hospitality and Technology. Rapid, compliant placements nationwide. Call 0121 269 0130."
         canonical="/"
-        keywords="UK recruitment agency, staffing solutions UK, care staffing agency, education recruitment UK, security staffing, FM staffing, hospitality recruitment, technology recruitment"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, UK staffing solutions, temporary and permanent staffing UK, care staffing agency UK, education staffing agency, security staffing UK, facilities management staffing, hospitality staffing agency, IT staffing agency UK, multi-sector recruitment agency, rapid placements UK, Hounslow staffing agency"
         jsonLd={homeJsonLd}
       />
       <Header />

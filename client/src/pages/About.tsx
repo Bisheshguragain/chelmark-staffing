@@ -131,7 +131,7 @@ export default function About() {
         title="About Chelmark Staffing | UK Recruitment Agency"
         description="Learn about Chelmark Staffing Ltd — a UK recruitment agency headquartered in Hounslow, London, specialising in Care, Education, FM, Security, Hospitality and Technology staffing since our founding."
         canonical="/about"
-        keywords="about Chelmark Staffing, UK recruitment agency history, staffing company London, Hounslow recruitment"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, about Chelmark Staffing, UK staffing solutions, Chelmark Staffing history, staffing company London, Hounslow recruitment agency, professional staffing solutions UK, trusted UK staffing agency"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'About Us', url: '/about' },

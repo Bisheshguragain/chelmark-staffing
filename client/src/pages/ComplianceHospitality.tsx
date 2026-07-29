@@ -71,12 +71,19 @@ export default function ComplianceHospitality() {
         title="Hospitality Sector Compliance Requirements | Chelmark Hospitality Staffing"
         description="Chelmark Hospitality's compliance standards: Food Hygiene Level 2, DBS checks, Right to Work, alcohol licensing, and health and safety requirements for hospitality professionals across the UK."
         canonical="/compliance/hospitality"
-        keywords="hospitality compliance UK, food hygiene certificate, hospitality staffing requirements, DBS check hospitality"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, hospitality staffing compliance UK, food hygiene certificate staff, allergen awareness hospitality, right to work hospitality, DBS check hospitality, compliant hospitality staffing UK"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },
           { name: 'Chelmark Hospitality', url: '/sectors/hospitality' },
           { name: 'Compliance', url: '/compliance/hospitality' },
+        ]}
+        faqs={[
+          { question: 'How long does the hospitality compliance process take?', answer: 'The compliance process typically takes 1–3 weeks from initial application to final approval. This includes Standard DBS checks (5–10 working days), reference verification (3–5 days), and right to work confirmation (1–2 days).' },
+          { question: 'Do I need food safety certification to work in hospitality?', answer: 'Food safety certification is required for kitchen and food handling roles. If you do not have it, we can provide guidance on accredited online courses. Most courses take 2–4 hours and cost between £10–30. Some employers may provide this training as part of induction.' },
+          { question: 'Can I start hospitality work while my DBS check is pending?', answer: 'Yes, for most hospitality roles you can often start work pending DBS completion, especially for front-of-house positions. However, kitchen and sensitive roles may require DBS clearance before starting. We will advise you on a case-by-case basis, and your employer will make the final decision.' },
+          { question: 'What is allergen awareness training and is it required for hospitality?', answer: 'Allergen awareness training covers the 14 major food allergens and how to handle allergen queries from customers. It is required for all food service staff under UK food safety law. We provide guidance on accredited online courses, which typically take 1–2 hours to complete.' },
+          { question: 'What documents do I need to start a hospitality role through Chelmark?', answer: 'You will need proof of identity (passport or driving licence), proof of your right to work in the UK, National Insurance number, and bank details for payroll. For food handling roles, you will also need food safety certification. We will provide a full checklist when you register with us.' },
         ]}
       />
       <Header />

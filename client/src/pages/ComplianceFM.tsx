@@ -71,12 +71,19 @@ export default function ComplianceFM() {
         title="Facilities Management Compliance Requirements | Chelmark FM Staffing"
         description="Chelmark FM's compliance standards for facilities management professionals: IOSH, NEBOSH, CSCS, Right to Work, and HSE regulatory requirements for safe workplace management across the UK."
         canonical="/compliance/fm"
-        keywords="FM compliance UK, facilities management compliance, IOSH NEBOSH requirements, CSCS card, HSE compliance staffing"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, facilities management compliance UK, FM contractor vetting, IOSH NEBOSH requirements, CSCS card requirements, HSE compliance staffing UK, health and safety FM staffing"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },
           { name: 'Chelmark FM', url: '/sectors/fm' },
           { name: 'Compliance', url: '/compliance/fm' },
+        ]}
+        faqs={[
+          { question: 'How long does the FM compliance process take?', answer: 'The compliance process typically takes 2–4 weeks from initial application to final approval. This includes DBS checks (5–10 working days), health and safety certification verification (2–3 days), reference verification (3–5 days), and right to work confirmation (1–2 days).' },
+          { question: 'Do I need IOSH Managing Safely certification for FM roles?', answer: 'IOSH Managing Safely is required for supervisory and management FM roles. If you do not have it, we can provide guidance on accredited training providers. The course typically takes 3–5 days and costs between £300–500. Some employers may provide this training as part of induction.' },
+          { question: 'Can I start FM work while my DBS check is pending?', answer: 'For most FM roles, DBS clearance should be completed before starting. However, some lower-risk positions may allow you to begin work pending DBS completion. We will advise you on a case-by-case basis, and your client will make the final decision on whether to allow a conditional start.' },
+          { question: 'What health and safety qualifications are needed for facilities management?', answer: 'Common requirements include IOSH Managing Safely, NEBOSH General Certificate, and CSCS card for site-based roles. First Aid at Work certification is also frequently required. We will advise on the specific requirements for each placement based on the client and role type.' },
+          { question: 'What if I have a previous conviction and want to work in facilities management?', answer: 'Having a conviction does not automatically exclude you from FM work. Each case is assessed individually based on the nature, severity, and time elapsed since the offence. Some convictions may be filtered under the Rehabilitation of Offenders Act. We encourage full disclosure upfront so we can advise you properly.' },
         ]}
       />
       <Header />

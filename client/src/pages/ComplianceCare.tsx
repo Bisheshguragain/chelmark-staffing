@@ -71,12 +71,19 @@ export default function ComplianceCare() {
         title="Care Sector Compliance Requirements | Chelmark Care Staffing"
         description="Chelmark Care's compliance standards for care professionals: Enhanced DBS, Care Certificate, Right to Work, professional references, and regulatory requirements for working with vulnerable adults and children in the UK."
         canonical="/compliance/care"
-        keywords="care compliance UK, DBS check care workers, care certificate requirements, care staffing compliance"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, care staffing compliance UK, CQC compliance care workers, DBS check care workers, care certificate requirements, right to work care sector, CQC compliant care staffing agency UK"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },
           { name: 'Chelmark Care', url: '/sectors/care' },
           { name: 'Compliance', url: '/compliance/care' },
+        ]}
+        faqs={[
+          { question: 'How long does the care compliance process take?', answer: 'The compliance process typically takes 2–4 weeks from initial application to final approval, including DBS checks (5–10 working days), reference verification (3–5 days), and health screening (2–3 days). Some checks run in parallel to expedite the process.' },
+          { question: 'Can I start care work while my DBS check is pending?', answer: 'No. DBS clearance must be completed and verified before you can begin any care role. This is a regulatory requirement to protect vulnerable individuals. However, we can sometimes arrange temporary assignments in other sectors while your DBS is being processed.' },
+          { question: 'What qualifications do I need to work in care through Chelmark?', answer: 'At minimum, you will need a Care Certificate or equivalent care qualification. First Aid at Work certification is also required. If you do not have these, we can advise on training opportunities to help you meet the requirements.' },
+          { question: 'How often do I need to renew my DBS check for care work?', answer: 'Enhanced DBS Checks are valid for 3 years. Chelmark will remind you when renewal is due. Some clients may require more frequent checks depending on their specific requirements, and we will inform you of any additional requirements at the time of placement.' },
+          { question: 'Does a previous conviction prevent me from working in care?', answer: 'Having a conviction does not automatically exclude you from care work. Each case is assessed individually based on the nature, severity, and time elapsed since the offence. Some convictions may be filtered under the Rehabilitation of Offenders Act. We encourage full disclosure upfront so we can advise you properly.' },
         ]}
       />
       <Header />

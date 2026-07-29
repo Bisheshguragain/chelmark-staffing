@@ -71,12 +71,19 @@ export default function ComplianceTechnology() {
         title="Technology Sector Compliance Requirements | Chelmark Technology Staffing"
         description="Chelmark Technology's compliance standards for IT professionals: DBS checks, Right to Work, GDPR/data protection training, cybersecurity certifications, and professional reference requirements for UK technology roles."
         canonical="/compliance/technology"
-        keywords="technology staffing compliance UK, IT contractor compliance, GDPR training IT staff, cybersecurity compliance UK"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, IT staffing compliance UK, IT contractor compliance, IR35 IT contractors, GDPR training IT staff, cybersecurity compliance UK, technology staffing vetting UK"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },
           { name: 'Chelmark Technology', url: '/sectors/technology' },
           { name: 'Compliance', url: '/compliance/technology' },
+        ]}
+        faqs={[
+          { question: 'How long does the technology compliance process take?', answer: 'The compliance process typically takes 2–4 weeks from initial application to final approval. This includes Standard DBS checks (5–10 working days), security clearance verification (2–3 days), reference verification (3–5 days), and right to work confirmation (1–2 days).' },
+          { question: 'Do I need specific IT certifications to work through Chelmark Technology?', answer: 'Certification requirements depend on your role. Common certifications include CompTIA Security+, CISSP, AWS, Azure, or Google Cloud credentials. We can discuss which certifications are most valuable for your target roles. Some employers provide certification training as part of employment.' },
+          { question: 'Can I start technology work while my DBS check is pending?', answer: 'Yes, for most technology roles you can often start work pending DBS completion. However, roles with access to sensitive systems or classified information may require DBS clearance before starting. We will advise you on a case-by-case basis, and your employer will make the final decision.' },
+          { question: 'What is IR35 and how does it affect IT contractors placed by Chelmark?', answer: 'IR35 is UK tax legislation that determines whether an IT contractor should be taxed as an employee. Chelmark Technology provides guidance on IR35 status for all contractor placements. We work with clients and contractors to ensure correct IR35 assessments and compliant working arrangements.' },
+          { question: 'Do you help technology professionals with professional development and upskilling?', answer: 'Yes, we can guide you on relevant certifications and training to enhance your career prospects. We maintain relationships with training providers and can often negotiate discounted rates for our candidates. Continuous professional development is essential in technology, and we encourage all our professionals to stay current with industry trends.' },
         ]}
       />
       <Header />

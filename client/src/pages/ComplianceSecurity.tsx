@@ -71,12 +71,19 @@ export default function ComplianceSecurity() {
         title="Security Sector Compliance Requirements | Chelmark Security Staffing"
         description="Chelmark Security's compliance standards: SIA licence verification, Enhanced DBS, First Aid, Right to Work, and all regulatory requirements for professional security staff across the UK."
         canonical="/compliance/security"
-        keywords="SIA licence compliance, security guard compliance UK, DBS check security staff, security staffing requirements"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, SIA licence compliance UK, security guard compliance UK, DBS check security staff, BS7858 vetting security, door supervisor compliance, security industry authority UK"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },
           { name: 'Chelmark Security', url: '/sectors/security' },
           { name: 'Compliance', url: '/compliance/security' },
+        ]}
+        faqs={[
+          { question: 'How long does the security compliance process take?', answer: 'The compliance process typically takes 2–4 weeks from initial application to final approval. This includes Enhanced DBS checks (5–10 working days), security certification verification (2–3 days), reference verification (3–5 days), and right to work confirmation (1–2 days).' },
+          { question: 'Do I need a Security Industry Authority (SIA) licence to work in security?', answer: 'SIA licensing requirements depend on the specific security role. Door supervisors and security guards require SIA licences. If you do not have one, we can provide guidance on accredited training providers. The course typically takes 3–5 days and costs between £300–600. Some employers may provide this as part of employment.' },
+          { question: 'Can I start security work while my DBS check is pending?', answer: 'No. Enhanced DBS clearance must be completed and verified before you can begin security work. This is a regulatory requirement to protect public safety. However, we can often arrange administrative or training roles while your DBS is being processed.' },
+          { question: 'What is BS7858 vetting and is it required for security roles?', answer: 'BS7858 is the British Standard for vetting of individuals in security environments. It requires a 5-year employment history check, identity verification, financial background check, and character references. It is required for most professional security positions and is part of our standard vetting process.' },
+          { question: 'Does a previous conviction prevent me from working in security?', answer: 'Having a conviction may impact your eligibility for security work, particularly for SIA-licensed roles. Each case is assessed individually based on the nature, severity, and time elapsed since the offence. Some convictions may be filtered under the Rehabilitation of Offenders Act. We encourage full disclosure upfront so we can advise you properly.' },
         ]}
       />
       <Header />

@@ -10,40 +10,40 @@
 
   <!-- Homepage -->
   <url>
-    <loc>https://www.chelmark.co.uk/</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- About -->
   <url>
-    <loc>https://www.chelmark.co.uk/about</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/about</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Sectors Overview -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Jobs / Vacancies -->
   <url>
-    <loc>https://www.chelmark.co.uk/jobs</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/jobs</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- Contact -->
   <url>
-    <loc>https://www.chelmark.co.uk/contact</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/contact</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -54,48 +54,48 @@
 
   <!-- Care Sector -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors/care</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors/care</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Education Sector -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors/education</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors/education</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Facilities Management Sector -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors/fm</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors/fm</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Security Sector -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors/security</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors/security</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Hospitality Sector -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors/hospitality</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors/hospitality</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- Technology Sector -->
   <url>
-    <loc>https://www.chelmark.co.uk/sectors/technology</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/sectors/technology</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -106,89 +106,50 @@
 
   <!-- Care Compliance -->
   <url>
-    <loc>https://www.chelmark.co.uk/compliance/care</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/compliance/care</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Education Compliance -->
   <url>
-    <loc>https://www.chelmark.co.uk/compliance/education</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/compliance/education</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Facilities Management Compliance -->
   <url>
-    <loc>https://www.chelmark.co.uk/compliance/fm</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/compliance/fm</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Security Compliance -->
   <url>
-    <loc>https://www.chelmark.co.uk/compliance/security</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/compliance/security</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Hospitality Compliance -->
   <url>
-    <loc>https://www.chelmark.co.uk/compliance/hospitality</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/compliance/hospitality</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- Technology Compliance -->
   <url>
-    <loc>https://www.chelmark.co.uk/compliance/technology</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/compliance/technology</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-
-  <!-- ================================================ -->
-  <!-- Job Listings                                      -->
-  <!-- ================================================ -->
-
-  <url>
-    <loc>https://www.chelmark.co.uk/job/care-001</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.chelmark.co.uk/job/education-002</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.chelmark.co.uk/job/fm-001</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.chelmark.co.uk/job/security-001</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.chelmark.co.uk/job/hospitality-001</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
 
   <!-- ================================================ -->
@@ -197,7 +158,7 @@
 
   <!-- Blog Listing -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog</loc>
+    <loc>https://chelmark.co.uk/blog</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -205,7 +166,7 @@
 
   <!-- Blog Post: How to Hire Care Workers -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/how-to-hire-care-workers-uk-2024</loc>
+    <loc>https://chelmark.co.uk/blog/how-to-hire-care-workers-uk-2024</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -213,7 +174,7 @@
 
   <!-- Blog Post: Supply Teacher Agency UK Guide -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/supply-teacher-agency-uk-guide</loc>
+    <loc>https://chelmark.co.uk/blog/supply-teacher-agency-uk-guide</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -221,7 +182,7 @@
 
   <!-- Blog Post: SIA Licence Requirements -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/sia-licence-requirements-uk-security-guards</loc>
+    <loc>https://chelmark.co.uk/blog/sia-licence-requirements-uk-security-guards</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -229,7 +190,7 @@
 
   <!-- Blog Post: Facilities Management Staffing UK -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/facilities-management-staffing-uk</loc>
+    <loc>https://chelmark.co.uk/blog/facilities-management-staffing-uk</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -237,7 +198,7 @@
 
   <!-- Blog Post: Hospitality Staffing Agency UK -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/hospitality-staffing-agency-uk</loc>
+    <loc>https://chelmark.co.uk/blog/hospitality-staffing-agency-uk</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -245,7 +206,7 @@
 
   <!-- Blog Post: IT Recruitment Agency UK -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/it-recruitment-agency-uk-tech-staffing</loc>
+    <loc>https://chelmark.co.uk/blog/it-recruitment-agency-uk-tech-staffing</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -253,7 +214,7 @@
 
   <!-- Blog Post: Right to Work Checks UK -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/right-to-work-checks-uk-employers-guide</loc>
+    <loc>https://chelmark.co.uk/blog/right-to-work-checks-uk-employers-guide</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -261,7 +222,7 @@
 
   <!-- Blog Post: DBS Check Guide UK -->
   <url>
-    <loc>https://www.chelmark.co.uk/blog/dbs-check-guide-uk-employers</loc>
+    <loc>https://chelmark.co.uk/blog/dbs-check-guide-uk-employers</loc>
     <lastmod>2026-07-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -272,35 +233,24 @@
   <!-- ================================================ -->
 
   <url>
-    <loc>https://www.chelmark.co.uk/privacy</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/privacy</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://www.chelmark.co.uk/terms</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/terms</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://www.chelmark.co.uk/cookie-policy</loc>
-    <lastmod>2026-04-26</lastmod>
+    <loc>https://chelmark.co.uk/cookie-policy</loc>
+    <lastmod>2026-07-29</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-
-  <!-- ================================================ -->
-  <!-- AI / LLM Discovery Files                         -->
-  <!-- ================================================ -->
-
-  <url>
-    <loc>https://www.chelmark.co.uk/llms.txt</loc>
-    <lastmod>2026-04-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 
 </urlset>

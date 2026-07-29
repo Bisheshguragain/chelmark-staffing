@@ -144,7 +144,7 @@ export default function Sectors() {
         title="Our Sectors | Care, Education, FM, Security, Hospitality & Technology Staffing"
         description="Chelmark Staffing provides specialist recruitment across six sectors: Care, Education, Facilities Management, Security, Hospitality, and Technology. Find qualified staff across the UK."
         canonical="/sectors"
-        keywords="care staffing UK, education recruitment, facilities management staffing, security staffing agency, hospitality recruitment, technology recruitment UK"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, UK staffing solutions, care staffing UK, education recruitment UK, facilities management staffing, security staffing agency UK, hospitality recruitment, technology recruitment UK, specialist staffing agency UK"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Our Sectors', url: '/sectors' },

@@ -365,7 +365,7 @@ export default function JobListings() {
         title="Jobs & Vacancies | Care, Education, Security & FM Jobs UK"
         description="Browse current job vacancies at Chelmark Staffing across Care, Education, Facilities Management, Security, Hospitality and Technology sectors. Apply online today."
         canonical="/jobs"
-        keywords="care jobs UK, education jobs, security jobs, FM jobs, hospitality jobs, staffing vacancies UK, Chelmark jobs"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, care jobs UK, education jobs UK, security jobs UK, FM jobs UK, hospitality jobs UK, IT jobs UK, staffing vacancies UK, apply for jobs Chelmark Staffing"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Job Opportunities', url: '/jobs' },

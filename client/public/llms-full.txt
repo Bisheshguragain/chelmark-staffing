@@ -4,7 +4,7 @@
 
 **Contact:** 0121 269 0130 | info@chelmark.co.uk
 **Address:** Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ
-**Website:** https://www.chelmark.co.uk
+**Website:** https://chelmark.co.uk
 **Email:** info@chelmark.co.uk
 **Phone:** 0121 269 0130
 
@@ -49,7 +49,7 @@ Our team brings decades of combined experience across our six specialist sectors
 
 ## Sector: Chelmark Care
 
-**URL:** https://www.chelmark.co.uk/sectors/care
+**URL:** https://chelmark.co.uk/sectors/care
 **Tagline:** Healthcare & Elderly Care Staffing
 
 Chelmark Care specialises in recruiting compassionate healthcare professionals for care homes, hospitals, and community health services across the UK. We are dedicated to connecting healthcare organisations with skilled, compassionate professionals who make a real difference in people's lives.
@@ -97,7 +97,7 @@ A: Absolutely. All Chelmark Care placements are made in full compliance with Car
 
 ## Sector: Chelmark Education
 
-**URL:** https://www.chelmark.co.uk/sectors/education
+**URL:** https://chelmark.co.uk/sectors/education
 **Tagline:** Educational Staffing Solutions
 
 Chelmark Education provides qualified educators and support staff to schools, colleges, and educational institutions nationwide, supporting learning excellence. We understand that quality teaching is the foundation of every great school.
@@ -139,7 +139,7 @@ A: Yes. We provide staffing for primary schools, secondary schools, sixth forms,
 
 ## Sector: Chelmark FM (Facilities Management)
 
-**URL:** https://www.chelmark.co.uk/sectors/fm
+**URL:** https://chelmark.co.uk/sectors/fm
 **Tagline:** Facilities Management Staffing
 
 Chelmark FM provides skilled Facilities Management professionals for corporate offices, commercial buildings, and industrial sites across the UK. We understand that well-maintained facilities are essential to business operations.
@@ -171,7 +171,7 @@ Our FM team connects organisations with experienced facilities professionals who
 
 ## Sector: Chelmark Security
 
-**URL:** https://www.chelmark.co.uk/sectors/security
+**URL:** https://chelmark.co.uk/sectors/security
 **Tagline:** Professional Security Staffing
 
 Chelmark Security provides vetted, SIA-licensed security professionals for corporate, retail, events, and residential security requirements across the UK. We understand that security staffing is mission-critical.
@@ -210,7 +210,7 @@ A: Yes. We provide event security personnel for concerts, corporate events, spor
 
 ## Sector: Chelmark Hospitality
 
-**URL:** https://www.chelmark.co.uk/sectors/hospitality
+**URL:** https://chelmark.co.uk/sectors/hospitality
 **Tagline:** Hospitality & Service Staffing
 
 Chelmark Hospitality connects hotels, restaurants, event venues, and catering companies with skilled hospitality professionals across the UK. We understand the fast-paced, customer-focused nature of the hospitality industry.
@@ -240,7 +240,7 @@ Chelmark Hospitality connects hotels, restaurants, event venues, and catering co
 
 ## Sector: Chelmark Technology
 
-**URL:** https://www.chelmark.co.uk/sectors/technology
+**URL:** https://chelmark.co.uk/sectors/technology
 **Tagline:** IT & Technology Staffing
 
 Chelmark Technology provides skilled IT and technology professionals for software development, infrastructure, cybersecurity, and digital transformation projects across the UK.
@@ -270,7 +270,7 @@ Chelmark Technology provides skilled IT and technology professionals for softwar
 
 ## Job Listings
 
-**URL:** https://www.chelmark.co.uk/jobs
+**URL:** https://chelmark.co.uk/jobs
 
 Chelmark Staffing advertises current vacancies across all six sectors. Candidates can browse and apply for roles directly through the website. All applications are reviewed by our specialist sector teams.
 
@@ -286,7 +286,7 @@ Chelmark Staffing advertises current vacancies across all six sectors. Candidate
 
 ## Contact Information
 
-**URL:** https://www.chelmark.co.uk/contact
+**URL:** https://chelmark.co.uk/contact
 
 **Phone:** 0121 269 0130
 **Email:** info@chelmark.co.uk
@@ -307,35 +307,35 @@ Chelmark Staffing advertises current vacancies across all six sectors. Candidate
 
 Chelmark Staffing takes regulatory compliance extremely seriously. Every sector has specific compliance requirements, and we ensure all placements meet or exceed these standards.
 
-**Care Compliance (https://www.chelmark.co.uk/compliance/care):**
+**Care Compliance (https://chelmark.co.uk/compliance/care):**
 CQC registration, Enhanced DBS checks, safeguarding training (Level 1 & 2), manual handling, first aid, infection control, medication administration training.
 
-**Education Compliance (https://www.chelmark.co.uk/compliance/education):**
+**Education Compliance (https://chelmark.co.uk/compliance/education):**
 Enhanced DBS checks, qualified teacher status verification, safeguarding training, Ofsted-compliant documentation, right-to-work checks.
 
-**FM Compliance (https://www.chelmark.co.uk/compliance/fm):**
+**FM Compliance (https://chelmark.co.uk/compliance/fm):**
 Health & Safety at Work Act, COSHH compliance, IOSH/NEBOSH certification, risk assessment training, manual handling, working at height certification.
 
-**Security Compliance (https://www.chelmark.co.uk/compliance/security):**
+**Security Compliance (https://chelmark.co.uk/compliance/security):**
 SIA licence verification, BS 7858 screening, criminal record checks, first aid certification, conflict management training.
 
-**Hospitality Compliance (https://www.chelmark.co.uk/compliance/hospitality):**
+**Hospitality Compliance (https://chelmark.co.uk/compliance/hospitality):**
 Level 2 Food Hygiene certification, allergen awareness training, right-to-work verification, DBS checks where required.
 
-**Technology Compliance (https://www.chelmark.co.uk/compliance/technology):**
+**Technology Compliance (https://chelmark.co.uk/compliance/technology):**
 GDPR awareness, IR35 assessment, professional certification verification, right-to-work checks, reference verification.
 
 ---
 
 ## Legal Information
 
-**Privacy Policy (https://www.chelmark.co.uk/privacy):**
+**Privacy Policy (https://chelmark.co.uk/privacy):**
 Chelmark Staffing Ltd processes personal data in accordance with UK GDPR and the Data Protection Act 2018. We collect data from candidates (CVs, contact details, employment history) and employers (contact details, company information) solely for the purpose of providing recruitment services.
 
-**Terms of Business (https://www.chelmark.co.uk/terms):**
+**Terms of Business (https://chelmark.co.uk/terms):**
 Our terms of business govern the relationship between Chelmark Staffing Ltd and client employers. They cover fee structures, payment terms, guarantee periods, and the obligations of both parties.
 
-**Cookie Policy (https://www.chelmark.co.uk/cookie-policy):**
+**Cookie Policy (https://chelmark.co.uk/cookie-policy):**
 We use necessary cookies for site functionality, analytics cookies (with consent) to improve our service, and marketing cookies (with consent) for relevant advertising.
 
 ---
@@ -358,7 +358,7 @@ A: All candidates undergo a rigorous vetting process that includes identity veri
 A: We provide temporary, permanent, and contract staffing solutions. We also offer managed service arrangements for organisations with high-volume or ongoing staffing requirements.
 
 **Q: How do I register as a candidate with Chelmark Staffing?**
-A: You can register by sending your CV to info@chelmark.co.uk, calling us on 0121 269 0130, or applying directly through a vacancy on our jobs page at https://www.chelmark.co.uk/jobs.
+A: You can register by sending your CV to info@chelmark.co.uk, calling us on 0121 269 0130, or applying directly through a vacancy on our jobs page at https://chelmark.co.uk/jobs.
 
 **Q: How do I contact Chelmark Staffing as an employer?**
-A: Employers can contact us by phone on 0121 269 0130, by email at info@chelmark.co.uk, or through our contact form at https://www.chelmark.co.uk/contact. We offer a free initial consultation to discuss your staffing requirements.
+A: Employers can contact us by phone on 0121 269 0130, by email at info@chelmark.co.uk, or through our contact form at https://chelmark.co.uk/contact. We offer a free initial consultation to discuss your staffing requirements.

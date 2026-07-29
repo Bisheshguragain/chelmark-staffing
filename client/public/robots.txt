@@ -1,5 +1,5 @@
 # robots.txt for Chelmark Staffing Ltd
-# https://www.chelmark.co.uk
+# https://chelmark.co.uk
 # Last updated: 2026-04-26
 
 # -------------------------------------------------------
@@ -145,7 +145,7 @@ Disallow: /_core/
 # Sitemaps
 # -------------------------------------------------------
 
-Sitemap: https://www.chelmark.co.uk/sitemap.xml
+Sitemap: https://chelmark.co.uk/sitemap.xml
 
 # -------------------------------------------------------
 # LLMs.txt — AI/LLM Optimised Content Index
@@ -153,5 +153,5 @@ Sitemap: https://www.chelmark.co.uk/sitemap.xml
 # See https://llmstxt.org for the specification
 # -------------------------------------------------------
 
-# LLMs.txt: https://www.chelmark.co.uk/llms.txt
-# LLMs Full: https://www.chelmark.co.uk/llms-full.txt
+# LLMs.txt: https://chelmark.co.uk/llms.txt
+# LLMs Full: https://chelmark.co.uk/llms-full.txt

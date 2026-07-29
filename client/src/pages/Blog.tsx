@@ -110,7 +110,7 @@ export default function Blog() {
         title="Recruitment Blog | Staffing Insights, Compliance & Employer Guides"
         description="Expert recruitment advice, compliance guides, and sector insights for UK employers and candidates across Care, Education, FM, Security, Hospitality, and Technology staffing."
         canonical="/blog"
-        keywords="UK recruitment blog, staffing advice, compliance guides, care recruitment, education staffing, security staffing"
+        keywords="UK recruitment agency, staffing agency UK, Chelmark Staffing, UK staffing solutions, UK recruitment blog, staffing advice UK, compliance guides recruitment, care recruitment blog, education staffing blog, security staffing advice"
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Blog', url: '/blog' },

@@ -1,7 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 
 const SITE_NAME = 'Chelmark Staffing';
-const BASE_URL = 'https://www.chelmark.co.uk';
+const BASE_URL = 'https://chelmark.co.uk';
 const DEFAULT_OG_IMAGE = `${BASE_URL}/chelmark-logo.png`;
 
 interface BreadcrumbItem {
@@ -35,6 +35,8 @@ interface SEOHeadProps {
   jsonLd?: object[];
   /** Keywords meta tag */
   keywords?: string;
+  /** Set to true to add noindex,nofollow robots meta tag (for internal/utility pages) */
+  noIndex?: boolean;
 }
 
 export default function SEOHead({
@@ -48,6 +50,7 @@ export default function SEOHead({
   faqs,
   jsonLd = [],
   keywords,
+  noIndex = false,
 }: SEOHeadProps) {
   const fullTitle = noSuffix ? title : `${title} | ${SITE_NAME}`;
   const canonicalUrl = `${BASE_URL}${canonical}`;
@@ -93,6 +96,7 @@ export default function SEOHead({
       {/* Primary */}
       <title>{fullTitle}</title>
       <meta name="description" content={description} />
+      {noIndex && <meta name="robots" content="noindex,nofollow" />}
       {keywords && <meta name="keywords" content={keywords} />}
       <link rel="canonical" href={canonicalUrl} />
 
