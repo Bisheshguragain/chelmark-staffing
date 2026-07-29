@@ -435,3 +435,11 @@
 - [x] Fix JobDetail page keywords to prepend primary trio before job-specific keywords
 - [x] Fix SectorDetail page keywords to start with primary trio before sector-specific keywords
 - [x] All pages now consistently use: "UK recruitment agency, staffing agency UK, Chelmark Staffing" as first three keywords
+
+## AI Crawler Optimisation — 2026-07-29
+- [x] Update robots.txt with 2026 AI crawler list (Grok, Mistral, Brave, Bytespider, MicrosoftPreview, Twitterbot, LinkedInBot, etc.)
+- [x] Update robots.txt date to 2026-07-29 and add www sitemap reference
+- [x] Rewrite llms.txt following official llmstxt.org specification with H1, blockquote summary, H2 sections, and descriptive link lines
+- [x] Write llms-full.txt with complete embedded page content for AI agent single-fetch ingestion (all 6 sectors, all 6 compliance pages, jobs, contact, about, key facts)
+- [x] Add explicit Express routes for /llms.txt and /llms-full.txt in server/_core/index.ts
+- [x] Verify all three files served correctly at localhost:3000 (robots.txt, llms.txt, llms-full.txt)

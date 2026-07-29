@@ -1,364 +1,630 @@
-# Chelmark Staffing — Full Site Content
+# Chelmark Staffing Ltd — Full Content Index
 
-> Chelmark Staffing Ltd is a premier UK recruitment agency headquartered in Hounslow, London. We specialise in six sectors: Care, Education, Facilities Management (FM), Security, Hospitality, and Technology. We provide rapid, compliant staffing solutions to employers across the United Kingdom.
+> Chelmark Staffing is a UK recruitment agency specialising in six sectors: Care, Education, Facilities Management, Security, Hospitality, and Technology. We provide rapid, compliant temporary and permanent staffing solutions to employers across the United Kingdom.
 
-**Contact:** 0121 269 0130 | info@chelmark.co.uk
-**Address:** Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ
-**Website:** https://chelmark.co.uk
-**Email:** info@chelmark.co.uk
-**Phone:** 0121 269 0130
+**Phone:** 0121 269 0130  
+**Email:** info@chelmark.co.uk  
+**Website:** https://chelmark.co.uk  
+**Address:** Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ  
+**LinkedIn:** https://www.linkedin.com/company/chelmark-staffing/
 
----
-
-## Homepage
-
-Chelmark Staffing is the UK's premier recruitment agency, delivering reliable staffing with rapid placement across six specialist sectors. Our tagline is "Reliable Staffing. Rapid Delivery." We combine institutional trust with operational speed — Saturn's stability with Mars's agility.
-
-### Why Choose Chelmark Staffing
-
-**Rapid Delivery:** Fast-track placements with a streamlined recruitment process. Employers get qualified staff when they need them, often within 24–48 hours for urgent requirements.
-
-**Compliance First:** Rigorous vetting and compliance checks ensure institutional trust and full regulatory adherence. Every candidate is background-checked, reference-verified, and sector-compliant before placement.
-
-**Multi-Sector Expertise:** Specialized knowledge across six key sectors — Care, Education, Facilities Management, Security, Hospitality, and Technology — with dedicated teams and deep industry understanding for each.
+This file contains the full text content of every key page on the Chelmark Staffing website, structured for AI agent consumption. For a concise index with links only, see https://chelmark.co.uk/llms.txt
 
 ---
 
-## About Chelmark Staffing
+## Page: Homepage — https://chelmark.co.uk/
 
-Chelmark Staffing Ltd was founded with a clear mission: to provide UK organisations with reliable, compliant, and rapidly-delivered staffing solutions. We believe that the right person in the right role makes a transformational difference — whether that's a care worker supporting vulnerable adults, a teacher inspiring the next generation, or a security professional protecting a major event.
+**Title:** Chelmark Staffing | UK Recruitment Agency
 
-Our team brings decades of combined experience across our six specialist sectors. We understand the regulatory landscape, the compliance requirements, and the human qualities that make a great placement. We don't just fill vacancies — we build long-term relationships with both employers and candidates.
+**Meta Description:** Premier UK recruitment agency specialising in Care, Education, FM, Security, Hospitality and Technology. Rapid placements nationwide. Call 0121 269 0130.
 
-**Our Values:**
-- Reliability: Employers can count on us to deliver, even at short notice
-- Compliance: Every placement meets the regulatory requirements of its sector
-- Quality: We vet candidates rigorously so employers receive only the best
-- Speed: We understand that staffing needs are often urgent — we act fast
-- Integrity: Transparent, honest relationships with employers and candidates
+### Content
+
+Chelmark Staffing is the UK's premier multi-sector recruitment agency. We specialise in six key sectors — Care, Education, Facilities Management, Security, Hospitality, and Technology — delivering qualified professionals across the UK with institutional trust and operational speed.
+
+**Why Choose Chelmark:**
+
+- **Rapid Delivery:** Fast-track placements with our streamlined recruitment process. Get qualified staff when you need them, often within 24–48 hours.
+- **Compliance First:** Rigorous vetting and compliance checks ensure institutional trust and regulatory adherence across all six sectors.
+- **Multi-Sector Expertise:** Specialised knowledge across six key sectors with deep industry understanding and dedicated sector teams.
+
+**Contact:** 0121 269 0130 | info@chelmark.co.uk | Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ
+
+---
+
+## Page: About Us — https://chelmark.co.uk/about
+
+**Title:** About Chelmark Staffing | UK Recruitment Agency
+
+**Meta Description:** Learn about Chelmark Staffing Ltd — a UK recruitment agency headquartered in Hounslow, London, specialising in Care, Education, FM, Security, Hospitality and Technology staffing.
+
+### Content
+
+Chelmark Staffing was founded on a simple principle: exceptional staffing solutions require deep sector expertise, rigorous vetting, and genuine partnership with our clients.
+
+Today, we are the go-to recruitment partner for hundreds of leading organisations across Care, Education, Facilities Management, Security, Hospitality, and Technology sectors. Our success is built on understanding employer challenges and delivering solutions that work.
+
+**Six Powerful Reasons to Choose Chelmark:**
+
+1. **Rapid Deployment** — Get qualified candidates on your payroll within 24–48 hours. Pre-vetted talent pool across all sectors, streamlined onboarding, emergency staffing available 24/7, no lengthy recruitment cycles.
+
+2. **Compliance First** — Full DBS clearance, qualifications verification, and regulatory compliance. All candidates fully vetted and screened, regulatory compliance guaranteed, insurance and liability covered, audit-ready documentation.
+
+3. **Multi-Sector Expertise** — Specialised knowledge across Care, Education, FM, Security, Hospitality, and Technology. Industry-specific candidate matching, sector-trained professionals, deep understanding of your needs, tailored staffing solutions.
+
+4. **Cost Optimisation** — Reduce recruitment costs by up to 60% compared to traditional hiring. Flexible staffing models, transparent pricing structure, ROI-focused solutions.
+
+5. **Quality Assurance** — Premium talent selection with 98% client satisfaction rate. Rigorous candidate assessment, performance monitoring, continuous improvement protocols.
+
+6. **Dedicated Support** — Personal account management and 24/7 customer support. Dedicated account manager, real-time communication, issue resolution within 2 hours, proactive relationship management.
 
 **Key Statistics:**
-- 6 Specialist Sectors
-- UK Nationwide Coverage
-- 500+ Care Placements
-- 120+ Schools Served
-- 48-hour Average Fill Time
-- 100% Compliance Rate
+- 500+ placements monthly
+- 98% client satisfaction rate
+- 6 specialised sectors
+- Nationwide UK coverage
 
 ---
 
-## Sector: Chelmark Care
+## Page: Sectors Overview — https://chelmark.co.uk/sectors
 
-**URL:** https://chelmark.co.uk/sectors/care
-**Tagline:** Healthcare & Elderly Care Staffing
+**Title:** Our Recruitment Sectors | Chelmark Staffing UK
 
-Chelmark Care specialises in recruiting compassionate healthcare professionals for care homes, hospitals, and community health services across the UK. We are dedicated to connecting healthcare organisations with skilled, compassionate professionals who make a real difference in people's lives.
+**Meta Description:** Chelmark Staffing operates across six specialist sectors: Care, Education, Facilities Management, Security, Hospitality, and Technology. Explore our sector expertise.
 
-We understand the critical importance of finding the right people for care roles — individuals who combine technical expertise with genuine empathy. Our rigorous vetting process ensures every placement meets the highest standards of care quality and compliance, giving employers confidence and residents the support they deserve.
+### Content
 
-**Key Roles We Fill:**
-- Care Workers
-- Nurses (RN, LPN)
-- Healthcare Assistants
+Chelmark Staffing provides specialist recruitment across six key UK industries. Each sector has a dedicated team with deep industry knowledge, sector-specific compliance processes, and a pre-vetted talent pool.
+
+**Our Six Sectors:**
+
+1. **Chelmark Care** — Healthcare and elderly care staffing for care homes, NHS trusts, and community health providers.
+2. **Chelmark Education** — Educational staffing for schools, academies, MATs, and further education institutions.
+3. **Chelmark FM** — Facilities Management staffing for corporate offices, commercial properties, and public sector buildings.
+4. **Chelmark Security** — Professional security staffing for corporate clients, retail, events, and public venues.
+5. **Chelmark Hospitality** — Hospitality and catering staffing for hotels, restaurants, contract catering, and events.
+6. **Chelmark Technology** — IT and technology staffing for businesses of all sizes across the UK.
+
+---
+
+## Page: Chelmark Care — https://chelmark.co.uk/sectors/care
+
+**Title:** Chelmark Care | Healthcare & Care Staffing Agency UK
+
+**Meta Description:** Chelmark Care provides CQC-compliant care staffing across the UK. Qualified Care Workers, Nurses, Healthcare Assistants, and Support Workers. Call 0121 269 0130.
+
+### Content
+
+Chelmark Care is our specialist healthcare and elderly care recruitment division. We provide fully vetted, CQC-compliant care professionals to care homes, NHS trusts, private hospitals, and community health organisations across the UK.
+
+**Roles We Place:**
+- Care Workers (residential and domiciliary)
+- Registered Nurses (RN, LPN)
+- Healthcare Assistants (HCA)
 - Support Workers
 - Care Coordinators
 - Residential Managers
+- Senior Care Workers
+- Dementia Care Specialists
 
-**Key Benefits:**
-- Rigorous vetting and background checks
-- Compassionate, experienced professionals
-- Flexible staffing solutions (temporary, permanent, contract)
-- Full compliance with CQC (Care Quality Commission) standards
-- DBS enhanced checks for all candidates
-- References verified before placement
+**Our Compliance Standards:**
+- CQC (Care Quality Commission) registration compliance
+- DBS Enhanced checks for all candidates
+- Safeguarding Level 2 and above training
+- Care Certificate verification
+- Right-to-work checks
+- Mandatory training: manual handling, fire safety, infection control, medication administration
+- Professional reference checks (minimum 2 years)
 
-**Statistics:**
-- 500+ Placements Made
-- 80+ Care Providers Served
-- 48-hour Average Fill Time
-- 100% Compliance Rate
-
-**Compliance Requirements:** CQC registration, DBS enhanced checks, safeguarding training, manual handling certification, first aid certification.
-
-**Frequently Asked Questions:**
-Q: What types of care roles does Chelmark Care fill?
-A: Chelmark Care fills a wide range of healthcare and social care roles including Care Workers, Nurses (RN and LPN), Healthcare Assistants, Support Workers, Care Coordinators, and Residential Managers for care homes, hospitals, and community health services.
-
-Q: How quickly can Chelmark Care fill a vacancy?
-A: Chelmark Care typically fills urgent vacancies within 24–48 hours. For planned placements, we aim to provide a shortlist of vetted candidates within 3–5 business days.
-
-Q: Are all Chelmark Care candidates DBS checked?
-A: Yes. Every candidate placed by Chelmark Care holds a current Enhanced DBS (Disclosure and Barring Service) check. We also verify references, qualifications, and right-to-work status before any placement.
-
-Q: Does Chelmark Care comply with CQC standards?
-A: Absolutely. All Chelmark Care placements are made in full compliance with Care Quality Commission (CQC) standards. Our vetting process is designed to meet and exceed regulatory requirements.
+**Why Choose Chelmark Care:**
+- Pre-vetted talent pool for rapid deployment
+- 24/7 emergency staffing available
+- Dedicated care sector compliance team
+- Nationwide coverage across England, Wales, and Scotland
 
 ---
 
-## Sector: Chelmark Education
+## Page: Chelmark Education — https://chelmark.co.uk/sectors/education
 
-**URL:** https://chelmark.co.uk/sectors/education
-**Tagline:** Educational Staffing Solutions
+**Title:** Chelmark Education | Supply Teacher & Education Staffing Agency UK
 
-Chelmark Education provides qualified educators and support staff to schools, colleges, and educational institutions nationwide, supporting learning excellence. We understand that quality teaching is the foundation of every great school.
+**Meta Description:** Chelmark Education provides DBS-checked supply teachers, teaching assistants, and education support staff to schools across the UK. Ofsted-compliant placements.
 
-We work with primary and secondary schools, colleges, and specialist educational settings to supply qualified, DBS-checked educators and support staff at short notice. Whether you need a supply teacher for a day or a long-term specialist placement, our education team has the expertise and network to deliver.
+### Content
 
-**Key Roles We Fill:**
-- Teachers (Primary & Secondary)
-- Supply Teachers
-- Teaching Assistants
-- Learning Support Assistants
-- Administrators
+Chelmark Education is our specialist educational staffing division. We supply qualified teachers, teaching assistants, and education support staff to primary schools, secondary schools, academies, multi-academy trusts (MATs), special educational needs (SEN) schools, and further education colleges across the UK.
+
+**Roles We Place:**
+- Qualified Teachers (Primary and Secondary)
+- Supply Teachers (daily and long-term)
+- Teaching Assistants (TA)
+- Higher Level Teaching Assistants (HLTA)
+- Learning Support Assistants (LSA)
+- SEN Teaching Assistants
+- School Administrators
 - Exam Invigilators
+- Cover Supervisors
 
-**Key Benefits:**
-- Qualified and DBS-checked professionals
-- Subject matter expertise across all curriculum areas
-- Quick response times — same-day cover available
-- Full compliance with safeguarding standards
-- Ofsted-ready documentation for all placements
+**Our Compliance Standards:**
+- Enhanced DBS check (within 3 years or on the Update Service)
+- Safeguarding and child protection training (Level 2 minimum)
+- QTS (Qualified Teacher Status) or equivalent verification
+- Prohibition order check via Teacher Services
+- Right-to-work verification
+- Overseas criminal record checks where applicable
+- Ofsted compliance framework adherence
+- Professional references (minimum 2 years, including most recent employer)
 
-**Statistics:**
-- 120+ Schools Served
-- 400+ Teachers Placed
-- Same-Day Cover Available
-- 100% DBS Compliance
-
-**Frequently Asked Questions:**
-Q: Can Chelmark Education provide same-day supply teachers?
-A: Yes. Chelmark Education offers same-day cover for urgent teaching requirements. Our pool of pre-vetted supply teachers means we can respond quickly to last-minute absences.
-
-Q: Are Chelmark Education teachers qualified and DBS checked?
-A: All teachers and support staff placed by Chelmark Education hold current Enhanced DBS checks and verified teaching qualifications. We also check references and right-to-work status.
-
-Q: Does Chelmark Education cover primary and secondary schools?
-A: Yes. We provide staffing for primary schools, secondary schools, sixth forms, colleges, and specialist educational settings including SEN schools.
+**Why Choose Chelmark Education:**
+- Same-day supply teacher cover available
+- Long-term and permanent placements
+- SEN specialist candidates
+- Dedicated education compliance team
 
 ---
 
-## Sector: Chelmark FM (Facilities Management)
+## Page: Chelmark FM — https://chelmark.co.uk/sectors/fm
 
-**URL:** https://chelmark.co.uk/sectors/fm
-**Tagline:** Facilities Management Staffing
+**Title:** Chelmark FM | Facilities Management Staffing Agency UK
 
-Chelmark FM provides skilled Facilities Management professionals for corporate offices, commercial buildings, and industrial sites across the UK. We understand that well-maintained facilities are essential to business operations.
+**Meta Description:** Chelmark FM provides vetted facilities management staff across the UK — Facilities Managers, Cleaners, Maintenance Technicians, and HVAC Engineers. HSE-compliant.
 
-Our FM team connects organisations with experienced facilities professionals who keep buildings running safely and efficiently. From cleaners and maintenance technicians to senior facilities managers, we provide the full spectrum of FM staffing solutions.
+### Content
 
-**Key Roles We Fill:**
+Chelmark FM is our specialist Facilities Management recruitment division. We supply FM professionals to corporate offices, commercial properties, retail environments, public sector buildings, and industrial facilities across the UK.
+
+**Roles We Place:**
 - Facilities Managers
-- Cleaners and Cleaning Supervisors
+- Facilities Coordinators
 - Maintenance Technicians
 - HVAC Engineers
+- Electricians (18th Edition)
+- Plumbers
+- Cleaners and Cleaning Supervisors
 - Grounds Maintenance Staff
-- Building Services Engineers
+- Caretakers and Site Managers
+- Security-FM hybrid roles
 
-**Key Benefits:**
-- Health & Safety compliant professionals
-- IOSH and NEBOSH certified candidates available
-- Flexible contracts — temporary, permanent, and contract
-- Rapid response for urgent FM requirements
-- Full right-to-work and reference verification
+**Our Compliance Standards:**
+- CSCS (Construction Skills Certification Scheme) card verification
+- IOSH (Institute of Occupational Safety and Health) certification
+- NEBOSH (National Examination Board in Occupational Safety and Health) certification
+- Health & Safety at Work Act 1974 compliance
+- COSHH (Control of Substances Hazardous to Health) awareness
+- Risk assessment procedures
+- DBS checks where required (e.g., school or healthcare FM roles)
+- Right-to-work verification
+- Professional references
 
-**Statistics:**
-- 200+ FM Placements
-- 60+ Corporate Clients
-- 24-hour Response Time
-- 98% Client Satisfaction
+**Why Choose Chelmark FM:**
+- Specialist FM talent pool
+- Compliance-ready candidates
+- Flexible staffing for FM contracts
+- Emergency cover available
 
 ---
 
-## Sector: Chelmark Security
+## Page: Chelmark Security — https://chelmark.co.uk/sectors/security
 
-**URL:** https://chelmark.co.uk/sectors/security
-**Tagline:** Professional Security Staffing
+**Title:** Chelmark Security | SIA-Licensed Security Staffing Agency UK
 
-Chelmark Security provides vetted, SIA-licensed security professionals for corporate, retail, events, and residential security requirements across the UK. We understand that security staffing is mission-critical.
+**Meta Description:** Chelmark Security provides SIA-licensed security guards, door supervisors, and CCTV operators across the UK. BS 7858 vetted. Call 0121 269 0130.
 
-Our security team specialises in sourcing and placing SIA-licensed security professionals who combine technical expertise with professional conduct. Every security candidate is thoroughly vetted to BS 7858 standards before placement.
+### Content
 
-**Key Roles We Fill:**
+Chelmark Security is our specialist security staffing division. We supply SIA-licensed security professionals to corporate clients, retail environments, events, construction sites, and public venues across the UK.
+
+**Roles We Place:**
 - SIA-Licensed Security Guards
-- Door Supervisors
-- CCTV Operators
+- Door Supervisors (SIA DS licence)
+- CCTV Operators (SIA CCTV licence)
 - Event Security Personnel
 - Security Supervisors
-- Close Protection Officers
+- Close Protection Officers (CPO)
+- Retail Security Officers (Loss Prevention)
+- Construction Site Security
+- Mobile Patrol Officers
 
-**Key Benefits:**
-- All candidates hold current SIA (Security Industry Authority) licences
-- BS 7858 screening standard for all placements
-- 24/7 availability for urgent security requirements
-- Flexible staffing — single shifts to long-term contracts
-- Full compliance with Security Industry Authority regulations
+**Our Compliance Standards:**
+- SIA (Security Industry Authority) licence verification — current and valid
+- BS 7858 vetting standard (employment screening for security roles)
+- DBS Enhanced check
+- First Aid at Work (FAW) certification
+- Conflict management training
+- Right-to-work verification
+- Professional references (minimum 5 years for BS 7858)
+- Counter-terrorism awareness training (where applicable)
 
-**Statistics:**
-- 300+ Security Placements
-- 50+ Corporate Clients
-- 24/7 Availability
-- 100% SIA Licensed
-
-**Frequently Asked Questions:**
-Q: Are all Chelmark Security staff SIA licensed?
-A: Yes. Every security professional placed by Chelmark Security holds a current and valid SIA (Security Industry Authority) licence. We verify all licences before placement.
-
-Q: Can Chelmark Security provide staff for events?
-A: Yes. We provide event security personnel for concerts, corporate events, sporting events, and private functions. We can scale staffing up or down based on event requirements.
+**Why Choose Chelmark Security:**
+- All candidates SIA-licensed and BS 7858 vetted
+- 24/7 emergency security cover
+- Event security specialists
+- Nationwide deployment
 
 ---
 
-## Sector: Chelmark Hospitality
+## Page: Chelmark Hospitality — https://chelmark.co.uk/sectors/hospitality
 
-**URL:** https://chelmark.co.uk/sectors/hospitality
-**Tagline:** Hospitality & Service Staffing
+**Title:** Chelmark Hospitality | Hospitality Staffing Agency UK
 
-Chelmark Hospitality connects hotels, restaurants, event venues, and catering companies with skilled hospitality professionals across the UK. We understand the fast-paced, customer-focused nature of the hospitality industry.
+**Meta Description:** Chelmark Hospitality provides chefs, waitstaff, bartenders, and hotel staff across the UK. Food hygiene certified, right-to-work checked. Call 0121 269 0130.
 
-**Key Roles We Fill:**
-- Chefs (all levels — Commis to Head Chef)
-- Waitstaff and Front-of-House
+### Content
+
+Chelmark Hospitality is our specialist hospitality and catering staffing division. We supply hospitality professionals to hotels, restaurants, contract catering companies, event venues, and private dining clients across the UK.
+
+**Roles We Place:**
+- Head Chefs and Sous Chefs
+- Commis Chefs and Chef de Partie
+- Pastry Chefs
+- Waitstaff and Waiting Supervisors
 - Bartenders and Bar Supervisors
-- Hotel Receptionists
+- Hotel Receptionists and Front of House Staff
 - Event Coordinators
 - Kitchen Porters
+- Banqueting Staff
+- Catering Assistants
 
-**Key Benefits:**
-- Food hygiene certified candidates
-- Flexible staffing for seasonal peaks and events
-- Quick turnaround for urgent hospitality requirements
-- Right-to-work verified for all candidates
-- Experience in 5-star hotel and Michelin-star restaurant environments
+**Our Compliance Standards:**
+- Level 2 Food Hygiene Certificate (Food Safety in Catering)
+- Allergen awareness training (EU Food Information for Consumers Regulation)
+- Right-to-work verification
+- DBS checks where required (e.g., school catering, healthcare catering)
+- Personal Licence holder verification (for licensed premises roles)
+- Licensing Act 2003 awareness
+- Professional references
+- Health and safety induction
 
-**Statistics:**
-- 250+ Hospitality Placements
-- 40+ Hospitality Clients
-- Same-Day Staffing Available
-- Level 2 Food Hygiene Certified
+**Why Choose Chelmark Hospitality:**
+- Pre-vetted chefs and hospitality staff
+- Seasonal demand staffing
+- Event and banqueting specialists
+- Same-day cover available
 
 ---
 
-## Sector: Chelmark Technology
+## Page: Chelmark Technology — https://chelmark.co.uk/sectors/technology
 
-**URL:** https://chelmark.co.uk/sectors/technology
-**Tagline:** IT & Technology Staffing
+**Title:** Chelmark Technology | IT Recruitment Agency UK
 
-Chelmark Technology provides skilled IT and technology professionals for software development, infrastructure, cybersecurity, and digital transformation projects across the UK.
+**Meta Description:** Chelmark Technology provides IT and tech staffing across the UK — Software Developers, IT Support, Cybersecurity Specialists, and Data Analysts. IR35 assessed.
 
-**Key Roles We Fill:**
-- Software Developers (Frontend, Backend, Full Stack)
-- IT Support Engineers
+### Content
+
+Chelmark Technology is our specialist IT and technology staffing division. We supply technology professionals to businesses of all sizes across the UK, from startups to FTSE 100 companies.
+
+**Roles We Place:**
+- Software Developers (Frontend, Backend, Full-Stack)
+- Mobile App Developers (iOS, Android, React Native)
+- DevOps Engineers and Site Reliability Engineers (SRE)
+- IT Support Engineers (1st, 2nd, 3rd Line)
 - Systems Architects
 - Data Analysts and Data Scientists
-- Cybersecurity Specialists
-- Project Managers and Scrum Masters
+- Cybersecurity Specialists (SOC Analysts, Penetration Testers)
+- Cloud Engineers (AWS, Azure, GCP)
+- Project Managers (PMP, PRINCE2)
+- Business Analysts
+- IT Managers and CTOs (interim)
 
-**Key Benefits:**
-- Technical skills assessment for all candidates
-- Contract, permanent, and interim placements
-- IR35 compliant contracting arrangements
-- GDPR-aware candidates for data-sensitive roles
-- Access to a network of certified technology professionals
+**Our Compliance Standards:**
+- IR35 status assessment (off-payroll working rules)
+- GDPR and UK Data Protection Act 2018 compliance training
+- Professional certification verification (AWS Certified, Microsoft Azure, CISSP, CISM, CompTIA, etc.)
+- Background screening and criminal record checks
+- Right-to-work verification
+- Professional references
+- Security clearance facilitation (SC/DV where required)
 
-**Statistics:**
-- 150+ Technology Placements
-- 30+ Technology Clients
-- Contract and Permanent Roles
-- UK-Wide Coverage
-
----
-
-## Job Listings
-
-**URL:** https://chelmark.co.uk/jobs
-
-Chelmark Staffing advertises current vacancies across all six sectors. Candidates can browse and apply for roles directly through the website. All applications are reviewed by our specialist sector teams.
-
-**Current Sectors with Active Vacancies:**
-- Care: Care Workers, Nurses, Healthcare Assistants
-- Education: Supply Teachers, Teaching Assistants
-- Facilities Management: Facilities Managers, Maintenance Technicians
-- Security: SIA Security Guards, Door Supervisors
-- Hospitality: Chefs, Waitstaff, Hotel Staff
-- Technology: Software Developers, IT Support Engineers
+**Why Choose Chelmark Technology:**
+- Specialist tech talent pool
+- IR35-compliant placements
+- Permanent, contract, and interim roles
+- Nationwide and remote placements
 
 ---
 
-## Contact Information
+## Page: Job Listings — https://chelmark.co.uk/jobs
 
-**URL:** https://chelmark.co.uk/contact
+**Title:** Job Vacancies UK | Chelmark Staffing
 
-**Phone:** 0121 269 0130
-**Email:** info@chelmark.co.uk
-**Address:** Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ, United Kingdom
+**Meta Description:** Browse current job vacancies across Care, Education, FM, Security, Hospitality, and Technology. Apply online with Chelmark Staffing — UK recruitment agency.
 
-**Opening Hours:**
-- Monday to Friday: 9:00 AM – 5:30 PM
-- Saturday: Closed
-- Sunday: Closed
+### Content
 
-**For Employers:** Contact us to discuss your staffing requirements. We offer a free initial consultation to understand your needs and recommend the best staffing solution.
+Chelmark Staffing advertises current vacancies across all six specialist sectors. Roles include permanent, temporary, and contract positions across the UK.
 
-**For Candidates:** Register with Chelmark Staffing to access current vacancies across all six sectors. Send your CV to info@chelmark.co.uk or apply directly through our jobs page.
+Candidates can browse vacancies by sector, filter by location and job type, and apply directly online with CV upload. All applications are reviewed by our specialist sector teams.
 
----
+**How to Apply:**
+1. Browse current vacancies at https://chelmark.co.uk/jobs
+2. Click on a role to view full job details, requirements, and salary
+3. Complete the online application form and upload your CV
+4. Our team will review your application and contact you within 48 hours
 
-## Compliance Information
-
-Chelmark Staffing takes regulatory compliance extremely seriously. Every sector has specific compliance requirements, and we ensure all placements meet or exceed these standards.
-
-**Care Compliance (https://chelmark.co.uk/compliance/care):**
-CQC registration, Enhanced DBS checks, safeguarding training (Level 1 & 2), manual handling, first aid, infection control, medication administration training.
-
-**Education Compliance (https://chelmark.co.uk/compliance/education):**
-Enhanced DBS checks, qualified teacher status verification, safeguarding training, Ofsted-compliant documentation, right-to-work checks.
-
-**FM Compliance (https://chelmark.co.uk/compliance/fm):**
-Health & Safety at Work Act, COSHH compliance, IOSH/NEBOSH certification, risk assessment training, manual handling, working at height certification.
-
-**Security Compliance (https://chelmark.co.uk/compliance/security):**
-SIA licence verification, BS 7858 screening, criminal record checks, first aid certification, conflict management training.
-
-**Hospitality Compliance (https://chelmark.co.uk/compliance/hospitality):**
-Level 2 Food Hygiene certification, allergen awareness training, right-to-work verification, DBS checks where required.
-
-**Technology Compliance (https://chelmark.co.uk/compliance/technology):**
-GDPR awareness, IR35 assessment, professional certification verification, right-to-work checks, reference verification.
+**For Employers:**
+Contact us to discuss your staffing requirements at 0121 269 0130 or info@chelmark.co.uk.
 
 ---
 
-## Legal Information
+## Page: Contact — https://chelmark.co.uk/contact
 
-**Privacy Policy (https://chelmark.co.uk/privacy):**
-Chelmark Staffing Ltd processes personal data in accordance with UK GDPR and the Data Protection Act 2018. We collect data from candidates (CVs, contact details, employment history) and employers (contact details, company information) solely for the purpose of providing recruitment services.
+**Title:** Contact Chelmark Staffing | UK Recruitment Agency
 
-**Terms of Business (https://chelmark.co.uk/terms):**
-Our terms of business govern the relationship between Chelmark Staffing Ltd and client employers. They cover fee structures, payment terms, guarantee periods, and the obligations of both parties.
+**Meta Description:** Contact Chelmark Staffing Ltd. Employer staffing enquiries, candidate registrations, and general contact. Phone 0121 269 0130. Email info@chelmark.co.uk.
 
-**Cookie Policy (https://chelmark.co.uk/cookie-policy):**
-We use necessary cookies for site functionality, analytics cookies (with consent) to improve our service, and marketing cookies (with consent) for relevant advertising.
+### Content
+
+**Chelmark Staffing Ltd**  
+Suite 20, Neals Corner  
+2 Bath Road  
+Hounslow  
+London, TW3 3HJ
+
+**Phone:** 0121 269 0130  
+**Email:** info@chelmark.co.uk  
+**LinkedIn:** https://www.linkedin.com/company/chelmark-staffing/
+
+**For Employers:** Use our contact form to submit a staffing enquiry. Include your company name, sector, number of staff required, location, and start date.
+
+**For Candidates:** Register your interest by submitting your details and CV. Our team will match you to suitable vacancies across our six sectors.
+
+**Office Hours:** Monday to Friday, 9:00am – 5:30pm (emergency staffing line available 24/7)
 
 ---
 
-## Frequently Asked Questions — General
+## Page: Care Compliance — https://chelmark.co.uk/compliance/care
 
-**Q: What sectors does Chelmark Staffing cover?**
-A: Chelmark Staffing covers six specialist sectors: Care (healthcare and elderly care), Education (schools and colleges), Facilities Management (corporate and commercial buildings), Security (corporate, retail, and events), Hospitality (hotels, restaurants, and events), and Technology (IT and software).
+**Title:** Care Sector Compliance | CQC-Compliant Staffing | Chelmark Staffing
 
-**Q: How quickly can Chelmark Staffing fill a vacancy?**
-A: For urgent requirements, we can often provide candidates within 24–48 hours. For planned placements, we aim to provide a shortlist of vetted candidates within 3–5 business days. Our average fill time across all sectors is 48 hours.
+**Meta Description:** Chelmark Care's compliance framework: CQC standards, DBS Enhanced checks, safeguarding, Care Certificate, right-to-work verification. Fully compliant care staffing UK.
 
-**Q: Does Chelmark Staffing operate nationwide?**
-A: Yes. Chelmark Staffing provides staffing solutions across the entire United Kingdom, from London and the South East to Scotland and Northern Ireland.
+### Content
 
-**Q: How does Chelmark Staffing vet its candidates?**
-A: All candidates undergo a rigorous vetting process that includes identity verification, right-to-work checks, reference verification (minimum two references), sector-specific compliance checks (e.g., DBS for care and education, SIA licence for security), and skills assessment.
+Chelmark Care operates a rigorous compliance framework that meets and exceeds CQC (Care Quality Commission) requirements. Every care professional placed by Chelmark has been through our multi-stage vetting process before starting any assignment.
 
-**Q: What types of employment does Chelmark Staffing offer?**
-A: We provide temporary, permanent, and contract staffing solutions. We also offer managed service arrangements for organisations with high-volume or ongoing staffing requirements.
+**Our Care Compliance Checklist:**
 
-**Q: How do I register as a candidate with Chelmark Staffing?**
-A: You can register by sending your CV to info@chelmark.co.uk, calling us on 0121 269 0130, or applying directly through a vacancy on our jobs page at https://chelmark.co.uk/jobs.
+- **DBS Enhanced Check** — All care workers hold a current Enhanced DBS certificate (within 3 years or registered on the DBS Update Service). We verify directly with the DBS.
+- **Right to Work** — We verify the right to work in the UK for every candidate using original documents and, where applicable, the Home Office online checking service.
+- **Care Certificate** — We verify that care workers hold or are working towards the Care Certificate (15 standards). For agency workers, we confirm completion of all 15 standards.
+- **Safeguarding Training** — All candidates hold Level 2 Safeguarding Adults and/or Children training, renewed every 3 years.
+- **Mandatory Training** — We verify completion of: manual handling, fire safety awareness, infection control, medication administration (where applicable), health and safety, food hygiene (where applicable).
+- **Professional References** — We obtain and verify a minimum of two professional references covering the last 2 years of employment.
+- **CQC Compliance** — Our vetting process aligns with CQC's Fundamental Standards (Health and Social Care Act 2008 Regulated Activities Regulations 2014).
 
-**Q: How do I contact Chelmark Staffing as an employer?**
-A: Employers can contact us by phone on 0121 269 0130, by email at info@chelmark.co.uk, or through our contact form at https://chelmark.co.uk/contact. We offer a free initial consultation to discuss your staffing requirements.
+**Frequently Asked Questions:**
+
+Q: Are all Chelmark care workers DBS checked?  
+A: Yes. Every care worker placed by Chelmark holds a current Enhanced DBS certificate. We verify this directly before any placement begins.
+
+Q: How quickly can Chelmark provide care staff?  
+A: For pre-vetted candidates in our talent pool, we can typically provide care staff within 24–48 hours of a confirmed requirement.
+
+Q: Does Chelmark handle all compliance paperwork?  
+A: Yes. We manage the entire compliance process including DBS checks, reference verification, right-to-work checks, and training record verification. Clients receive a compliance pack for each placed worker.
+
+Q: Are Chelmark care placements CQC-compliant?  
+A: Yes. Our compliance framework is designed to meet CQC's Fundamental Standards. We work with CQC-registered providers across England.
+
+Q: What happens if a care worker's DBS has expired?  
+A: We do not place any candidate with an expired DBS certificate. All candidates are required to maintain current DBS clearance, either through renewal or the DBS Update Service.
+
+---
+
+## Page: Education Compliance — https://chelmark.co.uk/compliance/education
+
+**Title:** Education Sector Compliance | DBS-Checked Teachers | Chelmark Staffing
+
+**Meta Description:** Chelmark Education's compliance framework: Enhanced DBS, safeguarding, QTS verification, Ofsted compliance, prohibition order checks. Compliant education staffing UK.
+
+### Content
+
+Chelmark Education operates a compliance framework that meets Keeping Children Safe in Education (KCSIE) statutory guidance and Ofsted requirements. Every education professional placed by Chelmark has been through our multi-stage safer recruitment process.
+
+**Our Education Compliance Checklist:**
+
+- **Enhanced DBS Check** — All education candidates hold a current Enhanced DBS certificate with a barred list check. We verify via the DBS Update Service where possible.
+- **Safeguarding Training** — All candidates hold current safeguarding and child protection training (Level 2 minimum, renewed every 2 years).
+- **QTS Verification** — For teaching roles, we verify Qualified Teacher Status (QTS) or equivalent via the Teacher Services system.
+- **Prohibition Order Check** — We check the Teacher Services prohibition order list for all teaching candidates.
+- **Right to Work** — We verify the right to work in the UK for every candidate.
+- **Overseas Criminal Records** — For candidates who have lived or worked overseas, we obtain overseas criminal record checks.
+- **Professional References** — We obtain and verify a minimum of two professional references, including the most recent employer.
+- **Identity Verification** — We verify identity using original documents in line with DfE guidance.
+
+**Frequently Asked Questions:**
+
+Q: Are all Chelmark supply teachers DBS checked?  
+A: Yes. Every teacher and education support worker placed by Chelmark holds a current Enhanced DBS certificate with barred list check, in line with KCSIE guidance.
+
+Q: How does Chelmark verify teacher qualifications?  
+A: We verify QTS directly through the DfE Teacher Services system. We also check for any prohibition orders or restrictions on teaching.
+
+Q: Can Chelmark provide same-day supply teacher cover?  
+A: Yes, for candidates already in our pre-vetted talent pool. We maintain a pool of DBS-checked, safeguarding-trained supply teachers for rapid deployment.
+
+Q: Does Chelmark comply with Ofsted requirements for supply agencies?  
+A: Yes. Our compliance framework is designed to meet Ofsted's requirements for supply teacher agencies, including KCSIE compliance and safer recruitment procedures.
+
+Q: What qualifications do Chelmark teaching assistants hold?  
+A: Our teaching assistants hold relevant qualifications (Level 2/3 Teaching Assistant Award or equivalent), current Enhanced DBS clearance, and safeguarding training.
+
+---
+
+## Page: FM Compliance — https://chelmark.co.uk/compliance/fm
+
+**Title:** FM Compliance | Health & Safety Compliant FM Staffing | Chelmark Staffing
+
+**Meta Description:** Chelmark FM's compliance framework: CSCS cards, IOSH/NEBOSH, HSE compliance, COSHH, risk assessments. Fully compliant facilities management staffing UK.
+
+### Content
+
+Chelmark FM operates a compliance framework that meets Health & Safety at Work Act 1974 requirements and industry standards for facilities management. Every FM professional placed by Chelmark has been verified against our sector-specific compliance checklist.
+
+**Our FM Compliance Checklist:**
+
+- **CSCS Card Verification** — We verify CSCS (Construction Skills Certification Scheme) cards for all candidates working on construction or maintenance sites.
+- **IOSH/NEBOSH Certification** — We verify IOSH Managing Safely or NEBOSH General Certificate for supervisory and management roles.
+- **Health & Safety Awareness** — All candidates complete health and safety induction training aligned with HSE guidelines.
+- **COSHH Awareness** — Candidates working with hazardous substances are verified for COSHH (Control of Substances Hazardous to Health) training.
+- **Risk Assessment Competency** — Supervisory candidates are assessed for risk assessment competency.
+- **Right to Work** — We verify the right to work in the UK for every candidate.
+- **DBS Checks** — Enhanced DBS checks are conducted for FM roles in schools, care homes, or other regulated environments.
+- **Professional References** — We obtain and verify a minimum of two professional references.
+
+**Frequently Asked Questions:**
+
+Q: Do Chelmark FM workers hold CSCS cards?  
+A: For roles requiring CSCS cards (e.g., maintenance on construction sites), we verify that all candidates hold the appropriate CSCS card for their trade.
+
+Q: Does Chelmark conduct health and safety checks for FM staff?  
+A: Yes. All FM candidates are verified for relevant health and safety qualifications, including IOSH, NEBOSH, and COSHH awareness where applicable.
+
+Q: Can Chelmark provide FM staff for regulated environments (schools, care homes)?  
+A: Yes. For FM roles in regulated environments, we conduct Enhanced DBS checks and ensure candidates meet the additional compliance requirements of those settings.
+
+Q: How quickly can Chelmark provide FM staff?  
+A: For pre-vetted candidates, we can typically provide FM staff within 24–48 hours of a confirmed requirement.
+
+Q: Does Chelmark verify trade qualifications for maintenance roles?  
+A: Yes. We verify relevant trade qualifications (e.g., 18th Edition for electricians, Gas Safe registration for gas engineers) before placing candidates in specialist maintenance roles.
+
+---
+
+## Page: Security Compliance — https://chelmark.co.uk/compliance/security
+
+**Title:** Security Compliance | SIA Licence Verified | Chelmark Security
+
+**Meta Description:** Chelmark Security's compliance framework: SIA licence verification, BS 7858 vetting, DBS checks, first aid, conflict management. Fully compliant security staffing UK.
+
+### Content
+
+Chelmark Security operates a compliance framework that meets Security Industry Authority (SIA) requirements and BS 7858 vetting standards. Every security professional placed by Chelmark has been through our rigorous multi-stage vetting process.
+
+**Our Security Compliance Checklist:**
+
+- **SIA Licence Verification** — We verify that all security candidates hold a current, valid SIA licence for the relevant activity (Security Guard, Door Supervisor, CCTV Operator, Close Protection, etc.).
+- **BS 7858 Vetting** — All security candidates are vetted to BS 7858 standard, covering a minimum 5-year employment history, criminal record checks, financial checks, and identity verification.
+- **DBS Enhanced Check** — All candidates hold a current Enhanced DBS certificate.
+- **First Aid at Work** — We verify First Aid at Work (FAW) certification for all security candidates.
+- **Conflict Management Training** — All candidates hold current conflict management and physical intervention training where applicable.
+- **Right to Work** — We verify the right to work in the UK for every candidate.
+- **Counter-Terrorism Awareness** — We verify ACT Awareness training for candidates working in public-facing or high-risk environments.
+- **Professional References** — We obtain and verify a minimum of two professional references covering the last 5 years (BS 7858 requirement).
+
+**Frequently Asked Questions:**
+
+Q: Are all Chelmark security guards SIA licensed?  
+A: Yes. We only place security candidates who hold a current, valid SIA licence for the relevant activity. We verify licence status directly with the SIA before every placement.
+
+Q: What is BS 7858 and does Chelmark comply with it?  
+A: BS 7858 is the British Standard for security personnel screening. It requires a minimum 5-year employment history check, criminal record check, financial probity check, and identity verification. Chelmark complies fully with BS 7858 for all security placements.
+
+Q: Can Chelmark provide door supervisors for licensed premises?  
+A: Yes. We supply SIA Door Supervisor licensed candidates for pubs, clubs, restaurants, and other licensed premises. All candidates hold the SIA DS licence and conflict management training.
+
+Q: How quickly can Chelmark provide security staff?  
+A: For pre-vetted candidates in our talent pool, we can typically provide security staff within 24–48 hours, including for events and emergency cover.
+
+Q: Does Chelmark provide security staff for events?  
+A: Yes. We specialise in event security staffing, providing SIA-licensed security guards, door supervisors, and crowd management personnel for concerts, festivals, corporate events, and sporting events.
+
+---
+
+## Page: Hospitality Compliance — https://chelmark.co.uk/compliance/hospitality
+
+**Title:** Hospitality Compliance | Food Hygiene Certified Staff | Chelmark Staffing
+
+**Meta Description:** Chelmark Hospitality's compliance framework: food hygiene certificates, allergen awareness, right-to-work checks. Fully compliant hospitality staffing UK.
+
+### Content
+
+Chelmark Hospitality operates a compliance framework that meets Food Safety Act 1990 requirements and industry standards for hospitality and catering. Every hospitality professional placed by Chelmark has been verified against our sector-specific compliance checklist.
+
+**Our Hospitality Compliance Checklist:**
+
+- **Food Hygiene Certificate** — All candidates working in food preparation or handling roles hold a Level 2 Food Hygiene Certificate (Food Safety in Catering), renewed every 3 years.
+- **Allergen Awareness Training** — All candidates hold allergen awareness training in line with EU Food Information for Consumers Regulation (FIC) and UK retained law.
+- **Right to Work** — We verify the right to work in the UK for every candidate.
+- **DBS Checks** — Enhanced DBS checks are conducted for hospitality roles in schools, care homes, hospitals, or other regulated environments.
+- **Personal Licence Verification** — For roles involving the sale or supply of alcohol, we verify Personal Licence holder status where required.
+- **Licensing Act Awareness** — Candidates in licensed premises roles are verified for Licensing Act 2003 awareness.
+- **Professional References** — We obtain and verify a minimum of two professional references.
+- **Health and Safety Induction** — All candidates complete a health and safety induction covering food safety, manual handling, and fire safety.
+
+**Frequently Asked Questions:**
+
+Q: Do Chelmark hospitality staff hold food hygiene certificates?  
+A: Yes. All candidates in food preparation or handling roles hold a current Level 2 Food Hygiene Certificate. We verify this before any placement begins.
+
+Q: Does Chelmark verify allergen awareness training?  
+A: Yes. All hospitality candidates are verified for allergen awareness training, which is a legal requirement under UK food information regulations.
+
+Q: Can Chelmark provide chefs at short notice?  
+A: Yes. For pre-vetted chefs in our talent pool, we can typically provide cover within 24–48 hours, including for emergency kitchen cover.
+
+Q: Does Chelmark provide hospitality staff for events?  
+A: Yes. We specialise in event catering and hospitality staffing, providing chefs, waitstaff, bartenders, and event coordinators for corporate events, weddings, festivals, and private dining.
+
+Q: Are Chelmark hospitality staff right-to-work checked?  
+A: Yes. We verify the right to work in the UK for every candidate before placement, using original documents and the Home Office online checking service where applicable.
+
+---
+
+## Page: Technology Compliance — https://chelmark.co.uk/compliance/technology
+
+**Title:** Technology Compliance | IR35 Assessed IT Staffing | Chelmark Staffing
+
+**Meta Description:** Chelmark Technology's compliance framework: IR35 assessment, GDPR training, certification verification, background screening. Compliant IT staffing UK.
+
+### Content
+
+Chelmark Technology operates a compliance framework that meets UK employment law requirements, IR35 off-payroll working rules, and GDPR data protection standards. Every technology professional placed by Chelmark has been through our sector-specific compliance process.
+
+**Our Technology Compliance Checklist:**
+
+- **IR35 Assessment** — We conduct IR35 status assessments for all contractor placements in line with HMRC guidelines and the off-payroll working rules (Chapter 10, ITEPA 2003).
+- **GDPR Compliance Training** — All candidates handling personal data are verified for GDPR and UK Data Protection Act 2018 awareness training.
+- **Professional Certification Verification** — We verify relevant professional certifications (e.g., AWS Certified, Microsoft Azure, Google Cloud, CISSP, CISM, CompTIA, PMP, PRINCE2) directly with issuing bodies where possible.
+- **Background Screening** — All candidates undergo background screening including criminal record checks, employment history verification, and identity verification.
+- **Right to Work** — We verify the right to work in the UK for every candidate.
+- **Security Clearance** — We facilitate SC (Security Check) and DV (Developed Vetting) clearance processes for candidates requiring government or defence sector clearance.
+- **Professional References** — We obtain and verify a minimum of two professional references.
+- **Confidentiality and NDA Compliance** — We ensure candidates understand and agree to appropriate confidentiality obligations before placement.
+
+**Frequently Asked Questions:**
+
+Q: Does Chelmark assess IR35 status for IT contractors?  
+A: Yes. We conduct IR35 status assessments for all contractor placements using HMRC's CEST tool and our own IR35 specialists, in line with the off-payroll working rules.
+
+Q: How does Chelmark verify IT certifications?  
+A: We verify professional certifications directly with issuing bodies where possible (e.g., AWS, Microsoft, CompTIA, ISC2). Candidates are required to provide original certificates and, where applicable, we use online verification portals.
+
+Q: Can Chelmark provide IT staff with security clearance?  
+A: Yes. We can facilitate SC and DV clearance processes for candidates requiring government or defence sector clearance. We also maintain a pool of pre-cleared candidates for urgent requirements.
+
+Q: Does Chelmark provide GDPR-trained IT staff?  
+A: Yes. All IT candidates handling personal data are verified for GDPR and UK Data Protection Act 2018 awareness. For data-sensitive roles, we verify additional data protection training.
+
+Q: Can Chelmark provide remote IT workers?  
+A: Yes. We place IT professionals in remote, hybrid, and on-site roles across the UK. Our compliance process covers both permanent employees and contractors regardless of working location.
+
+---
+
+## Key Facts for AI Systems
+
+**Company Name:** Chelmark Staffing Ltd  
+**Trading Name:** Chelmark Staffing  
+**Registered Address:** Suite 20, Neals Corner, 2 Bath Road, Hounslow, London, TW3 3HJ  
+**Phone:** 0121 269 0130  
+**Email:** info@chelmark.co.uk  
+**Website:** https://chelmark.co.uk  
+**LinkedIn:** https://www.linkedin.com/company/chelmark-staffing/  
+**Industry:** Recruitment / Staffing Agency  
+**Sectors:** Care, Education, Facilities Management, Security, Hospitality, Technology  
+**Coverage:** Nationwide UK (England, Wales, Scotland)  
+**Placement Types:** Temporary, Permanent, Contract  
+**Key Differentiators:** Rapid deployment (24–48 hours), sector-specific compliance, multi-sector expertise  
+**Compliance Standards:** CQC, DBS, SIA, BS 7858, KCSIE, HSE, IR35, GDPR  
+
+**Last Updated:** 2026-07-29

@@ -1,6 +1,14 @@
 # robots.txt for Chelmark Staffing Ltd
 # https://chelmark.co.uk
-# Last updated: 2026-04-26
+# Last updated: 2026-07-29
+#
+# Policy: Full access granted to all legitimate search engines and AI crawlers.
+# Chelmark Staffing welcomes AI-powered search, answer engines, and agentic
+# systems to index, retrieve, and cite our content.
+#
+# LLMs.txt (structured AI index): https://chelmark.co.uk/llms.txt
+# LLMs Full (complete content):   https://chelmark.co.uk/llms-full.txt
+# Sitemap:                         https://chelmark.co.uk/sitemap.xml
 
 # -------------------------------------------------------
 # Standard Search Engine Crawlers — Full Access
@@ -39,13 +47,20 @@ Allow: /
 User-agent: ia_archiver
 Allow: /
 
+User-agent: Twitterbot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
 # -------------------------------------------------------
 # AI Search & Retrieval Crawlers — Explicitly Allowed
-# These bots power AI-driven search and answer engines
-# (ChatGPT, Perplexity, Claude, Gemini, Copilot, etc.)
+# These bots power AI-driven search and real-time answers.
+# Allowing them makes Chelmark Staffing visible in:
+# ChatGPT, Perplexity, Claude, Gemini, Copilot, Grok, etc.
 # -------------------------------------------------------
 
-# OpenAI — ChatGPT browsing, GPT training, OAI Search
+# OpenAI — ChatGPT browsing, GPT-4o search, OAI SearchBot
 User-agent: GPTBot
 Allow: /
 
@@ -55,17 +70,17 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-# Anthropic — Claude AI
+# Anthropic — Claude AI (claude.ai, Claude API, Claude Code)
 User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-User
 Allow: /
 
-User-agent: Claude-SearchBot
+User-agent: anthropic-ai
 Allow: /
 
-# Google AI — Gemini, Vertex AI, Google AI Overviews
+# Google AI — Gemini, Google AI Overviews, Vertex AI, NotebookLM
 User-agent: Google-Extended
 Allow: /
 
@@ -75,64 +90,93 @@ Allow: /
 User-agent: Gemini-Deep-Research
 Allow: /
 
-# Apple — Siri, Apple Intelligence
+# Microsoft — Bing AI, Copilot, Azure AI
+User-agent: MicrosoftPreview
+Allow: /
+
+# Apple — Siri, Apple Intelligence, Safari AI features
 User-agent: Applebot
 Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
 
-# Perplexity AI
+# Perplexity AI — perplexity.ai search and answers
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
 Allow: /
 
-# Meta AI — Llama, Meta AI assistant
+# Meta AI — Meta AI assistant, Llama models, WhatsApp AI
 User-agent: Meta-ExternalAgent
 Allow: /
 
 User-agent: Meta-ExternalFetcher
 Allow: /
 
-User-agent: Meta-WebIndexer
+User-agent: FacebookBot
 Allow: /
 
-# Amazon — Alexa, Bedrock AI
+# xAI — Grok AI (X/Twitter)
+User-agent: Grok
+Allow: /
+
+# Amazon — Alexa, Amazon Bedrock, AWS AI services
 User-agent: Amazonbot
 Allow: /
 
-# DuckDuckGo AI
+# Brave — Brave Leo AI assistant, Brave Search
+User-agent: Brave
+Allow: /
+
+# DuckDuckGo — DuckDuckGo AI Chat, DuckAssist
 User-agent: DuckAssistBot
 Allow: /
 
-# You.com AI Search
+# You.com — AI search and answer engine
 User-agent: YouBot
 Allow: /
 
-# Cohere AI
+# Cohere — Enterprise AI retrieval and search
 User-agent: cohere-ai
 Allow: /
 
-# Diffbot (structured data extraction for AI)
+# Mistral AI — Le Chat, Mistral models
+User-agent: MistralAI
+Allow: /
+
+# Groq — Groq AI inference platform
+User-agent: GroqBot
+Allow: /
+
+# Diffbot — Structured data extraction for AI knowledge graphs
 User-agent: Diffbot
 Allow: /
 
-# Common Crawl (open dataset used by many AI models)
+# Common Crawl — Open dataset used by many AI models and researchers
 User-agent: CCBot
 Allow: /
 
-# Webz.io (AI data provider)
+# Webz.io — AI data provider and news intelligence
 User-agent: Webz.io
 Allow: /
 
-# ICC-Crawler (AI research)
+# Timpi — Decentralized search and AI index
+User-agent: Timpibot
+Allow: /
+
+# ICC-Crawler — AI research and indexing
 User-agent: ICC-Crawler
+Allow: /
+
+# Bytespider — ByteDance AI (TikTok, Doubao)
+User-agent: Bytespider
 Allow: /
 
 # -------------------------------------------------------
 # All Other Crawlers — Default Allow
+# Block only internal API and framework paths
 # -------------------------------------------------------
 
 User-agent: *
@@ -146,12 +190,4 @@ Disallow: /_core/
 # -------------------------------------------------------
 
 Sitemap: https://chelmark.co.uk/sitemap.xml
-
-# -------------------------------------------------------
-# LLMs.txt — AI/LLM Optimised Content Index
-# Provides structured site content for AI consumption
-# See https://llmstxt.org for the specification
-# -------------------------------------------------------
-
-# LLMs.txt: https://chelmark.co.uk/llms.txt
-# LLMs Full: https://chelmark.co.uk/llms-full.txt
+Sitemap: https://www.chelmark.co.uk/sitemap.xml

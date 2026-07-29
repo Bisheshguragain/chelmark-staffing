@@ -118,6 +118,32 @@ async function startServer() {
       res.status(500).send("Robots.txt not found");
     }
   });
+
+  // Serve llms.txt — structured AI/LLM content index (llmstxt.org specification)
+  app.get("/llms.txt", async (_req, res) => {
+    try {
+      const llmsPath = path.resolve(import.meta.dirname, "../..", "client", "public", "llms.txt");
+      const llms = await fs.promises.readFile(llmsPath, "utf-8");
+      res.header("Content-Type", "text/plain; charset=utf-8");
+      res.send(llms);
+    } catch (error) {
+      console.error("[LLMs.txt] Error reading llms.txt file:", error);
+      res.status(404).send("llms.txt not found");
+    }
+  });
+
+  // Serve llms-full.txt — full embedded content for AI agent single-fetch ingestion
+  app.get("/llms-full.txt", async (_req, res) => {
+    try {
+      const llmsFullPath = path.resolve(import.meta.dirname, "../..", "client", "public", "llms-full.txt");
+      const llmsFull = await fs.promises.readFile(llmsFullPath, "utf-8");
+      res.header("Content-Type", "text/plain; charset=utf-8");
+      res.send(llmsFull);
+    } catch (error) {
+      console.error("[LLMs-full.txt] Error reading llms-full.txt file:", error);
+      res.status(404).send("llms-full.txt not found");
+    }
+  });
   
   // development mode uses Vite, production mode uses static files
   if (process.env.NODE_ENV === "development") {
